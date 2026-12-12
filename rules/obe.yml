@@ -1,0 +1,15 @@
+version: 1
+required_course_fields:
+  - course_id
+  - title
+  - credits
+  - cpl_mapping
+  - cpmk
+  - assessments
+alignment_rules:
+  - id: OBE-01
+    requirement: Each CPMK maps to at least one CPL, indicator, learning activity, assessment, and evidence_id.
+  - id: OBE-02
+    requirement: Each assessment declares a rubric or scoring method and a CPMK weight.
+human_approval:
+  required_for: [cpl_mapping, cpmk, assessment_release, final_grade]

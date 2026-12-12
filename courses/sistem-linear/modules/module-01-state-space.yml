@@ -1,0 +1,18 @@
+lesson_id: SL-M01
+title: Model state-space sistem linear
+cpmk: [CPMK-1]
+indicators: [IND-1.1, IND-1.2]
+prerequisites: [matriks, persamaan diferensial orde satu]
+estimated_minutes: 150
+learning_activities:
+  - Identifikasi state, input, output, dan asumsi linearisasi.
+  - Turunkan x_dot = Ax + Bu dan y = Cx + Du dari sistem massa-pegas-redam.
+  - Bandingkan model fisik dan matriksnya melalui latihan terarah.
+assessment: AS-M1
+evidence_id: EV-M1
+accessibility:
+  transcript: required_for_video
+  alt_text: required_for_figures
+sources:
+  - Ogata, Modern Control Engineering, bagian state-space.
+status: draft

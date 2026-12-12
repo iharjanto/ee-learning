@@ -1,0 +1,17 @@
+version: 1
+gates:
+  - id: OBE-01
+    owner: course_coordinator
+    blocking: true
+  - id: TECH-01
+    owner: domain_reviewer
+    blocking: true
+  - id: ACCESS-01
+    owner: instructional_designer
+    blocking: true
+  - id: LICENSE-01
+    owner: course_owner
+    blocking: true
+  - id: REVIEW-01
+    owner: course_owner
+    blocking: true
