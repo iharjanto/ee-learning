@@ -1,4 +1,6 @@
 version: 1
+source_of_truth: references/fortei-2025/panduan-fortei-2025.pdf
+source_note: Bab 1 dan 4-5; aturan ini merupakan interpretasi operasional internal dan harus diverifikasi terhadap sumber.
 required_course_fields:
   - course_id
   - title

@@ -1,5 +1,9 @@
 # Workflow produksi mata kuliah
 
+Sumber acuan utama untuk workflow ini adalah `references/fortei-2025/panduan-fortei-2025.pdf`. Setiap rancangan harus mencatat halaman sumber dan membedakan rekomendasi FORTEI dari keputusan internal. Bab 1 dan 5 menjadi rujukan alignment dan perancangan, Bab 6–7 untuk capstone dan praktikum/K3 yang relevan, dan Bab 8 untuk pengukuran serta perbaikan. Tahapan di bawah merupakan operasionalisasi internal dan bukan kutipan wajib verbatim.
+
+Untuk mata kuliah Teknik Elektro dalam kurikulum ini, mulai dengan [acuan kurikulum 2025](acuan-kurikulum-2025.md), catat lokasi data sumber, dan selesaikan perbedaan data bersama pengampu sebelum menyetujui alignment.
+
 | Tahap | Aktivitas | Artefak | Gate keluar |
 | --- | --- | --- | --- |
 | 0. Brief | tetapkan target peserta, CPL, batasan | `course.yml` berstatus draft | ruang lingkup disetujui |

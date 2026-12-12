@@ -11,6 +11,8 @@ Framework modular untuk merancang, memproduksi, menilai, dan meningkatkan pembel
 
 Contoh yang dapat dipelajari tersedia di `courses/sistem-linear/`.
 
+Untuk penyusunan materi berbasis dokumen prodi, lihat [acuan kurikulum 2025](docs/acuan-kurikulum-2025.md). Contoh Sistem Linear masih merupakan draf konseptual dan belum disahkan terhadap kurikulum.
+
 ## Struktur
 
 | Direktori | Peran |
