@@ -1,0 +1,7 @@
+{
+  "name": "obe-elektro-materi",
+  "version": "0.1.0",
+  "description": "Menyusun RPS dan materi pembelajaran per pertemuan matakuliah Teknik Elektro berbasis OBE, terlacak dari PL, CPL, CPMK, Sub-CPMK sampai asesmen, mengacu dokumen kurikulum prodi, panduan FORTEI 2025, dan Permendiktisaintek 39/2025.",
+  "author": { "name": "Program Studi Teknik Elektro" },
+  "keywords": ["obe", "rps", "cpl", "cpmk", "teknik-elektro", "fortei"]
+}

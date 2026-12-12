@@ -1,0 +1,110 @@
+{
+ "kode_mk": "6625332606",
+ "minggu": 4,
+ "judul": "Respons waktu dan kestabilan sistem orde satu dan orde dua",
+ "cpl": [
+  "66251-CPL-4"
+ ],
+ "cpmk": [
+  "6625332606-2"
+ ],
+ "sub_cpmk": [
+  "6625332606-2-1"
+ ],
+ "indikator": [
+  {
+   "id": "I1",
+   "pernyataan": "Menghitung konstanta waktu dan respons step sistem orde satu",
+   "level": "C3",
+   "sub_cpmk": "6625332606-2-1"
+  },
+  {
+   "id": "I2",
+   "pernyataan": "Menghitung overshoot, waktu puncak, dan settling time sistem orde dua",
+   "level": "C3",
+   "sub_cpmk": "6625332606-2-1"
+  },
+  {
+   "id": "I3",
+   "pernyataan": "Menganalisis kestabilan dan bentuk respons dari letak pole",
+   "level": "C4",
+   "sub_cpmk": "6625332606-2-1"
+  }
+ ],
+ "prasyarat_pengetahuan": [
+  "Fungsi alih",
+  "Transformasi Laplace balik",
+  "Hukum Kirchhoff pada rangkaian RC"
+ ],
+ "pemantik": "Mengapa kecepatan motor konveyor tidak langsung mencapai nilai acuan, dan kadang melewatinya dahulu?",
+ "uraian": [
+  {
+   "judul": "Orde satu",
+   "isi": "G(s) = K/(tau*s + 1). Respons step satuan: y(t) = K(1 - e^(-t/tau)). Pada t = tau keluaran mencapai 63,2% nilai akhir; settling time 2% sekitar 4 tau.",
+   "indikator": [
+    "I1"
+   ]
+  },
+  {
+   "judul": "Orde dua",
+   "isi": "G(s) = wn^2/(s^2 + 2*z*wn*s + wn^2). Untuk 0 < z < 1 (teredam kurang): Mp = exp(-pi*z/sqrt(1-z^2)) x 100%; tp = pi/(wn*sqrt(1-z^2)); ts(2%) kira-kira 4/(z*wn).",
+   "indikator": [
+    "I2"
+   ]
+  },
+  {
+   "judul": "Pole dan kestabilan",
+   "isi": "Stabil bila seluruh pole berada di setengah bidang kiri. Pole kompleks menimbulkan osilasi; bagian real menentukan laju redaman. Pole di kanan sumbu imajiner membuat respons membesar.",
+   "indikator": [
+    "I3"
+   ]
+  }
+ ],
+ "contoh_soal": [
+  {
+   "soal": "RC seri R = 10 kohm, C = 100 uF diberi step 5 V. Tentukan tau dan vC pada t = 1 s.",
+   "penyelesaian": "tau = RC = 1 s; vC(1) = 5(1 - e^-1) = 3.16 V."
+  },
+  {
+   "soal": "G(s) = 25/(s^2 + 4s + 25). Tentukan z, wn, Mp, tp, ts.",
+   "penyelesaian": "wn = 5 rad/s, z = 0,4; Mp = 25.4%; tp = 0.686 s; ts(2%) = 2.0 s."
+  }
+ ],
+ "latihan": [
+  {
+   "soal": "G(s) = 4/(2s + 1). Tentukan tau, nilai akhir step satuan, dan ts(2%).",
+   "kunci": "tau = 2 s; nilai akhir 4; ts = 8 s.",
+   "indikator": [
+    "I1"
+   ]
+  },
+  {
+   "soal": "G(s) = 16/(s^2 + 4s + 16). Tentukan z, Mp, dan ts(2%).",
+   "kunci": "wn = 4, z = 0,5; Mp = 16.3%; ts = 2 s.",
+   "indikator": [
+    "I2"
+   ]
+  },
+  {
+   "soal": "Bandingkan kestabilan sistem dengan pole -2 +/- j3 dan +1 +/- j3, lalu jelaskan bentuk responsnya.",
+   "kunci": "Pertama stabil, osilasi teredam. Kedua tidak stabil, osilasi membesar.",
+   "indikator": [
+    "I3"
+   ]
+  }
+ ],
+ "praktikum": null,
+ "tugas_mandiri": [
+  "Gambar respons dua contoh soal di Octave/Scilab dan cocokkan dengan hitungan."
+ ],
+ "referensi": [
+  {
+   "teks": "Ogata, K. Modern Control Engineering.",
+   "terverifikasi": false
+  },
+  {
+   "teks": "Nise, N. S. Control Systems Engineering.",
+   "terverifikasi": false
+  }
+ ]
+}

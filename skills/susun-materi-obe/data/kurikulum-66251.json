@@ -1,0 +1,5542 @@
+{
+ "kode_kurikulum": "66251",
+ "pl": [
+  {
+   "kode": "66251-PL-1",
+   "nama": "Engineering Science",
+   "deskripsi": "Mampu menerapkan pengetahuan tentang prinsip-prinsip teknik elektro yang menjadi landasan praktik baik yang spesifik dalam yurisdiksi yang berlaku serta mendefinisikan, menyelidiki, dan menganalisis masalah teknik elektro yang kompleks menggunakan data dan teknologi informasi yang sesuai."
+  },
+  {
+   "kode": "66251-PL-2",
+   "nama": "Engineering Design",
+   "deskripsi": "Mampu merancang atau mengembangkan solusi untuk masalah teknik elektro yang kompleks dengan mempertimbangkan berbagai pandangan dan memperhatikan pandangan pemangku kepentingan, serta mengevaluasi hasil dan dampak dari kegiatan rekayasa yang\ndilakukan."
+  },
+  {
+   "kode": "66251-PL-3",
+   "nama": "Engineer Otomasi Industri",
+   "deskripsi": "Mampu merancang, mengembangkan, dan mengaplikasikan pengetahuan, kompetensi bidang elektro otomasi indutri"
+  }
+ ],
+ "cpl": [
+  {
+   "kode": "66251-CPL-1",
+   "aspek": "S",
+   "deskripsi": "Mampu menunjukkan karakter dan adab yang mencerminkan kemampuan beradaptasi, antusiasme dan integritas sebagai wujud ketaqwaan kepada Tuhan Yang Maha Esa",
+   "pl": [
+    "66251-PL-1",
+    "66251-PL-2",
+    "66251-PL-3"
+   ],
+   "padanan": {
+    "fortei": null,
+    "relasi": "kekhasan-prodi",
+    "catatan": "sikap dan karakter; padanan sebagian dengan PL02"
+   }
+  },
+  {
+   "kode": "66251-CPL-2",
+   "aspek": "PP",
+   "deskripsi": "Mampu menerapkan pengetahuan matematika, ilmu pengetahuan alam dan/atau material, teknologi informasi dan keteknikan untuk mendapatkan pemahaman menyeluruh tentang prinsip-prinsip teknik elektro",
+   "pl": [
+    "66251-PL-1",
+    "66251-PL-2",
+    "66251-PL-3"
+   ],
+   "padanan": {
+    "fortei": "CPL01",
+    "relasi": "setara",
+    "catatan": ""
+   }
+  },
+  {
+   "kode": "66251-CPL-3",
+   "aspek": "PP",
+   "deskripsi": "Mampu mendesain komponen, sistem dan/atau proses teknik elektro untuk memenuhi kebutuhan yang diharapkan di dalam batasan-batasan realistis, misalnya hukum, ekonomi, lingkungan, sosial, politik, kesehatan dan keselamatan, keberlanjutan, serta untuk mengenali dan/atau memanfaatkan potensi sumber daya lokal dan nasional dengan wawasan global dan semangat kewirausahaan berbasis teknologi",
+   "pl": [
+    "66251-PL-1",
+    "66251-PL-2",
+    "66251-PL-3"
+   ],
+   "padanan": {
+    "fortei": "CPL02",
+    "relasi": "setara",
+    "catatan": "prodi menambah kewirausahaan berbasis teknologi"
+   }
+  },
+  {
+   "kode": "66251-CPL-4",
+   "aspek": "KK",
+   "deskripsi": "Mampu mendesain dan melaksanakan eksperimen laboratorium dan/atau lapangan serta menganalisis dan mengartikan data untuk memperkuat penilaian teknik elektro.",
+   "pl": [
+    "66251-PL-1",
+    "66251-PL-2",
+    "66251-PL-3"
+   ],
+   "padanan": {
+    "fortei": "CPL03",
+    "relasi": "setara",
+    "catatan": ""
+   }
+  },
+  {
+   "kode": "66251-CPL-5",
+   "aspek": "KK",
+   "deskripsi": "Mampu mengidentifikasi, merumuskan, menganalisis dan menyelesaikan permasalahan teknik elektro.",
+   "pl": [
+    "66251-PL-1",
+    "66251-PL-2",
+    "66251-PL-3"
+   ],
+   "padanan": {
+    "fortei": "CPL04",
+    "relasi": "setara-dengan-perbedaan",
+    "catatan": "rumusan prodi tidak memuat kata 'kompleks'"
+   }
+  },
+  {
+   "kode": "66251-CPL-6",
+   "aspek": "KK",
+   "deskripsi": "Mampu menerapkan metode, keterampilan dan piranti teknik yang modern yang diperlukan untuk praktik teknik elektro.",
+   "pl": [
+    "66251-PL-1",
+    "66251-PL-2",
+    "66251-PL-3"
+   ],
+   "padanan": {
+    "fortei": "CPL05",
+    "relasi": "setara",
+    "catatan": ""
+   }
+  },
+  {
+   "kode": "66251-CPL-7",
+   "aspek": "KK",
+   "deskripsi": "Mampu berkomunikasi secara efektif baik lisan maupun tulisan",
+   "pl": [
+    "66251-PL-1",
+    "66251-PL-2",
+    "66251-PL-3"
+   ],
+   "padanan": {
+    "fortei": "CPL06",
+    "relasi": "setara",
+    "catatan": ""
+   }
+  },
+  {
+   "kode": "66251-CPL-8",
+   "aspek": "KK",
+   "deskripsi": "Mampu merencanakan, menyelesaikan dan mengevaluasi tugas di dalam batasan-batasan yang ada.",
+   "pl": [
+    "66251-PL-1",
+    "66251-PL-2",
+    "66251-PL-3"
+   ],
+   "padanan": {
+    "fortei": "CPL07",
+    "relasi": "setara",
+    "catatan": ""
+   }
+  },
+  {
+   "kode": "66251-CPL-9",
+   "aspek": "KTJ",
+   "deskripsi": "Mampu bekerja dalam tim lintas disiplin dan lintas budaya.",
+   "pl": [
+    "66251-PL-1",
+    "66251-PL-2",
+    "66251-PL-3"
+   ],
+   "padanan": {
+    "fortei": "CPL08",
+    "relasi": "setara",
+    "catatan": ""
+   }
+  },
+  {
+   "kode": "66251-CPL-10",
+   "aspek": "KTJ",
+   "deskripsi": "Mampu untuk bertanggung jawab kepada masyarakat dan mematuhi etika profesi dalam menyelesaikan permasalahan teknik.",
+   "pl": [
+    "66251-PL-1",
+    "66251-PL-2",
+    "66251-PL-3"
+   ],
+   "padanan": {
+    "fortei": "CPL09",
+    "relasi": "setara",
+    "catatan": ""
+   }
+  },
+  {
+   "kode": "66251-CPL-11",
+   "aspek": "PP",
+   "deskripsi": "Mampu memahami kebutuhan akan pembelajaran sepanjang hayat, termasuk akses terhadap pengetahuan terkait isu-isu kekinian yang relevan.",
+   "pl": [
+    "66251-PL-1",
+    "66251-PL-2",
+    "66251-PL-3"
+   ],
+   "padanan": {
+    "fortei": "CPL10",
+    "relasi": "setara-dengan-perbedaan",
+    "catatan": "FORTEI memuat 'secara mandiri'"
+   }
+  },
+  {
+   "kode": "66251-CPL-12",
+   "aspek": "KK",
+   "deskripsi": "Mampu merancang, mengoperasikan dan memelihara sistem otomasi industri",
+   "pl": [
+    "66251-PL-1",
+    "66251-PL-3"
+   ],
+   "padanan": {
+    "fortei": null,
+    "relasi": "kekhasan-prodi",
+    "catatan": "otomasi industri"
+   }
+  },
+  {
+   "kode": "66251-CPL-13",
+   "aspek": "PP",
+   "deskripsi": "Mengevaluasi dan mengintegrasikan konsep-konsep keagamaan, kebangsaan, konstitusi, kebahasaan, kewirausahaan berbasis teknologi dengan nilai-nilai 5A (anti kekerasan, anti narkoba, anti perundungan, anti intoleransi, dan anti korupsi) untuk mendukung pengembangan ilmu dan praktik profesional",
+   "pl": [
+    "66251-PL-1",
+    "66251-PL-2",
+    "66251-PL-3"
+   ],
+   "padanan": {
+    "fortei": null,
+    "relasi": "kekhasan-prodi",
+    "catatan": "nilai keagamaan, kebangsaan, kewirausahaan, 5A"
+   }
+  }
+ ],
+ "matakuliah": [
+  {
+   "kode": "6625321608",
+   "nama": "Dasar Telekomunikasi",
+   "semester": 1,
+   "sks": 2,
+   "sks_teori": 2,
+   "sks_praktik": 0,
+   "prasyarat": [
+    "Teknologi Informasi"
+   ],
+   "konsentrasi": null,
+   "cpl": [
+    "66251-CPL-2",
+    "66251-CPL-3"
+   ],
+   "cpmk": [
+    {
+     "kode": "6625321608-1",
+     "cpl": "66251-CPL-2",
+     "deskripsi": "Memahami konsep dasar sistem telekomunikasi, termasuk sinyal analog dan digital.",
+     "sub_cpmk": [
+      {
+       "kode": "6625321608-1-1",
+       "deskripsi": "Memahami konsep dasar sistem telekomunikasi, termasuk sinyal analog dan digital dan menjelaskan blok dasar sistem telekomunikasi (transmitter, channel, receiver).",
+       "jenis_nilai": "Kuis",
+       "bobot": 5
+      }
+     ]
+    },
+    {
+     "kode": "6625321608-2",
+     "cpl": "66251-CPL-3",
+     "deskripsi": "Menganalisis karakteristik dan parameter utama sistem transmisi telekomunikasi.",
+     "sub_cpmk": [
+      {
+       "kode": "6625321608-2-2",
+       "deskripsi": "Mengukur parameter sinyal (frekuensi, amplitudo, daya, SNR) menggunakan instrumen pengukuran (osiloskop, spectrum analyzer).",
+       "jenis_nilai": "Partisipasi",
+       "bobot": 10
+      },
+      {
+       "kode": "6625321608-2-3",
+       "deskripsi": "Menganalisis pengaruh media transmisi (kabel twisted pair, fiber optic, wireless) pada performa sistem otomasi.",
+       "jenis_nilai": "Tugas",
+       "bobot": 5
+      }
+     ]
+    },
+    {
+     "kode": "6625321608-3",
+     "cpl": "66251-CPL-3",
+     "deskripsi": "Mengaplikasikan konsep sistem telekomunikasi dalam analisis dan pengembangan solusi jaringan komunikasi.",
+     "sub_cpmk": [
+      {
+       "kode": "6625321608-3-4",
+       "deskripsi": "Mengimplementasikan integrasi komunikasi antara PLC, sensor, dan sistem kontrol menggunakan konsep telekomunikasi.",
+       "jenis_nilai": "UTS",
+       "bobot": 15
+      },
+      {
+       "kode": "6625321608-3-5",
+       "deskripsi": "Mengimplementasikan integrasi komunikasi antara PLC, sensor, dan sistem kontrol menggunakan konsep telekomunikasi.",
+       "jenis_nilai": "UAS",
+       "bobot": 20
+      }
+     ]
+    },
+    {
+     "kode": "6625321608-4",
+     "cpl": "66251-CPL-3",
+     "deskripsi": "Merancang dan melakukan eksperimen terkait modulasi, demodulasi, dan pengukuran sinyal telekomunikasi.",
+     "sub_cpmk": [
+      {
+       "kode": "6625321608-4-2",
+       "deskripsi": "Mendesain rangkaian sederhana untuk modulasi AM, FM, dan modulasi digital (ASK, FSK, PSK).\nMelakukan eksperimen demodulasi sinyal dan mengamati hasil pada layar osiloskop.",
+       "jenis_nilai": "Proyek",
+       "bobot": 45
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kode": "6625332615",
+   "nama": "Fisika Mekanika",
+   "semester": 1,
+   "sks": 3,
+   "sks_teori": 2,
+   "sks_praktik": 1,
+   "prasyarat": [],
+   "konsentrasi": null,
+   "cpl": [
+    "66251-CPL-2"
+   ],
+   "cpmk": [
+    {
+     "kode": "6625332615-1",
+     "cpl": "66251-CPL-2",
+     "deskripsi": "Menjelaskan konsep dasar kinematika dan dinamika partikel serta sistem partikel",
+     "sub_cpmk": [
+      {
+       "kode": "6625332615-1-1",
+       "deskripsi": "- Mengidentifikasi besaran fisika dalam kinematika (posisi, kecepatan, percepatan)",
+       "jenis_nilai": "Kuis",
+       "bobot": 5
+      },
+      {
+       "kode": "6625332615-1-2",
+       "deskripsi": "Menjelaskan hubungan antara gaya dan gerak berdasarkan hukum Newton",
+       "jenis_nilai": "Tugas",
+       "bobot": 5
+      }
+     ]
+    },
+    {
+     "kode": "6625332615-2",
+     "cpl": "66251-CPL-2",
+     "deskripsi": "Menganalisis hukum Newton dan penerapannya dalam sistem mekanik teknik elektro",
+     "sub_cpmk": [
+      {
+       "kode": "6625332615-2-1",
+       "deskripsi": "Menerapkan hukum Newton untuk menyelesaikan masalah gerak linear dan rotasi",
+       "jenis_nilai": "Tugas",
+       "bobot": 8
+      },
+      {
+       "kode": "6625332615-2-2",
+       "deskripsi": "Menganalisis konversi energi dan efisiensi dalam sistem mekanik sederhana",
+       "jenis_nilai": "UTS",
+       "bobot": 10
+      }
+     ]
+    },
+    {
+     "kode": "6625332615-3",
+     "cpl": "66251-CPL-2",
+     "deskripsi": "Menghitung energi kinetik, energi potensial, dan hukum kekekalan energi dalam sistem mekanik",
+     "sub_cpmk": [
+      {
+       "kode": "6625332615-3-2",
+       "deskripsi": "Menghitung energi dalam sistem partikel dan benda tegar",
+       "jenis_nilai": "Partisipasi",
+       "bobot": 12
+      },
+      {
+       "kode": "6625332615-3-5",
+       "deskripsi": "Menerapkan Hukum Coulomb dan Hukum Gauss untuk menganalisis medan listrik.",
+       "jenis_nilai": "Proyek",
+       "bobot": 20
+      }
+     ]
+    },
+    {
+     "kode": "6625332615-4",
+     "cpl": "66251-CPL-2",
+     "deskripsi": "Menerapkan konsep momentum dan impuls dalam analisis tabrakan dan sistem tertutup",
+     "sub_cpmk": [
+      {
+       "kode": "6625332615-4-1",
+       "deskripsi": "Menghitung momentum dan impuls dalam sistem satu dan dua dimensi",
+       "jenis_nilai": "Partisipasi",
+       "bobot": 20
+      },
+      {
+       "kode": "6625332615-4-2",
+       "deskripsi": "Menganalisis tabrakan elastis dan tidak elastis dalam konteks teknik",
+       "jenis_nilai": "UAS",
+       "bobot": 20
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kode": "6625331620",
+   "nama": "Kalkulus",
+   "semester": 1,
+   "sks": 3,
+   "sks_teori": 3,
+   "sks_praktik": 0,
+   "prasyarat": [],
+   "konsentrasi": null,
+   "cpl": [
+    "66251-CPL-2"
+   ],
+   "cpmk": [
+    {
+     "kode": "6625331620-1",
+     "cpl": "66251-CPL-2",
+     "deskripsi": "Mahasiswa dapat memahami konsep integral, baik integral tak tentu maupun tak hingga, serta aplikasi integral dalam berbagai masalah teknik.",
+     "sub_cpmk": [
+      {
+       "kode": "6625331620-1-1",
+       "deskripsi": "Mampu menyelesaikan integral tak tentu dan tentu dari fungsi dasar serta menerapkan untuk menghitung luas area",
+       "jenis_nilai": "Kuis",
+       "bobot": 5
+      },
+      {
+       "kode": "6625331620-1-4",
+       "deskripsi": "Mampu menyelesaikan integral tak tentu dan tentu dari fungsi dasar serta menerapkan untuk menghitung luas area",
+       "jenis_nilai": "UTS",
+       "bobot": 10
+      }
+     ]
+    },
+    {
+     "kode": "6625331620-2",
+     "cpl": "66251-CPL-2",
+     "deskripsi": "Mahasiswa dapat mengaplikasikan kalkulus dalam menganalisis pergerakan dan perubahan sistem teknik, termasuk sistem mekanik, termal, dan elektrik.",
+     "sub_cpmk": [
+      {
+       "kode": "6625331620-2-1",
+       "deskripsi": "Mampu menggunakan turunan untuk mencari nilai optimasi",
+       "jenis_nilai": "Partisipasi",
+       "bobot": 10
+      },
+      {
+       "kode": "6625331620-2-3",
+       "deskripsi": "Mampu menganalisis gerak partikel (posisi, kecepatan, percepatan) menggunakan diferensiasi dan integrasi.",
+       "jenis_nilai": "Partisipasi",
+       "bobot": 10
+      }
+     ]
+    },
+    {
+     "kode": "6625331620-3",
+     "cpl": "66251-CPL-2",
+     "deskripsi": "Mahasiswa dapat menggunakan kalkulus untuk menganalisis dan merancang sistem teknik, seperti sistem kontrol, sistem aliran fluida, dan sistem termodinamika.",
+     "sub_cpmk": [
+      {
+       "kode": "6625331620-3-1",
+       "deskripsi": "Mampu memodelkan fenomena fisis (misal: rangkaian RC) menggunakan persamaan diferensial orde satu.",
+       "jenis_nilai": "Tugas",
+       "bobot": 10
+      },
+      {
+       "kode": "6625331620-3-4",
+       "deskripsi": "Mampu menyelesaikan persamaan diferensial orde satu yang dapat dipisahkan variabelnya.",
+       "jenis_nilai": "UAS",
+       "bobot": 20
+      }
+     ]
+    },
+    {
+     "kode": "6625331620-4",
+     "cpl": "66251-CPL-2",
+     "deskripsi": "Memahami dan Mengaplikasikan Konsep Diferensiasi dalam Masalah Teknik",
+     "sub_cpmk": [
+      {
+       "kode": "6625331620-4-1",
+       "deskripsi": "Mampu menghitung turunan fungsi aljabar dan trigonometri.",
+       "jenis_nilai": "Partisipasi",
+       "bobot": 5
+      },
+      {
+       "kode": "6625331620-4-3",
+       "deskripsi": "Mampu menggunakan turunan untuk menentukan laju perubahan terkait",
+       "jenis_nilai": "Proyek",
+       "bobot": 30
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kode": "6625321637",
+   "nama": "Material Teknik Elektro",
+   "semester": 1,
+   "sks": 2,
+   "sks_teori": 2,
+   "sks_praktik": 0,
+   "prasyarat": [],
+   "konsentrasi": null,
+   "cpl": [
+    "66251-CPL-2"
+   ],
+   "cpmk": [
+    {
+     "kode": "6625321637-1",
+     "cpl": "66251-CPL-2",
+     "deskripsi": "Menjelaskan sifat-sifat dasar bahan listrik, menganalisis parameter kelistrikan material berdasarkan konsep ilmu dasar (fisika, kimia, matematika), mengidentifikasi faktor-faktor yang mempengaruhi sifat kelistrikan, serta menentukan material yang sesuai untuk aplikasi pada sistem tenaga listrik dan peralatan elektronik.",
+     "sub_cpmk": [
+      {
+       "kode": "6625321637-1-1",
+       "deskripsi": "Mampu menjelaskan sifat konduktor, isolator, semikonduktor, dielektrik, superkonduktor, dan bahan magnet.",
+       "jenis_nilai": "Partisipasi",
+       "bobot": 10
+      },
+      {
+       "kode": "6625321637-1-2",
+       "deskripsi": "Mampu menjelaskan sifat konduktor, isolator, semikonduktor, dielektrik, superkonduktor, dan bahan magnet.",
+       "jenis_nilai": "Tugas",
+       "bobot": 5
+      },
+      {
+       "kode": "6625321637-1-3",
+       "deskripsi": "Mampu menganalasisi parameter kelistrikan seperti resistivitas, konduktivitas, permitivitas, permeabilitas dan rugi rugi elektrik.",
+       "jenis_nilai": "Kuis",
+       "bobot": 5
+      },
+      {
+       "kode": "6625321637-1-4",
+       "deskripsi": "Mampu mengidentifikasi suhu, kelembaban, struktur kristal, kotoran/impurities yang dapat mempengaruhi sifat listrik.",
+       "jenis_nilai": "Proyek",
+       "bobot": 45
+      },
+      {
+       "kode": "6625321637-1-5",
+       "deskripsi": "Mampu membandingkan dan memilih material listrik berdasarkan sifat fisis, mekanis, dan kelistrikan.",
+       "jenis_nilai": "UTS",
+       "bobot": 15
+      },
+      {
+       "kode": "6625321637-1-6",
+       "deskripsi": "Mampu menerapkan konsep ilmu dasar (fisika, kimia, matematika) dalam memahami perilaku material bahan listrik",
+       "jenis_nilai": "UAS",
+       "bobot": 20
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kode": "6625322640",
+   "nama": "Pendidikan Agama Buddha",
+   "semester": 1,
+   "sks": 2,
+   "sks_teori": 1,
+   "sks_praktik": 1,
+   "prasyarat": [],
+   "konsentrasi": null,
+   "cpl": [
+    "66251-CPL-1",
+    "66251-CPL-13"
+   ],
+   "cpmk": [
+    {
+     "kode": "6625322640-1",
+     "cpl": "66251-CPL-1",
+     "deskripsi": "Mampu menunjukkan sikap beriman dan bertaqwa kepada Sangyang Adi Buddha melalui pembiasaan pelakasanaan ibadah seperti pujabakti, meditasi, melaksanakan sila, dan lain-lain",
+     "sub_cpmk": [
+      {
+       "kode": "6625322640-1-1",
+       "deskripsi": "Membiasakan diri dalam melaksanakan puja bakti, meditasi, dan pelaksanaan sila secara konsisten sebagai wujud nyata penghayatan terhadap keimanan dan ketakwaan kepada Sanghyang Adi Buddha.",
+       "jenis_nilai": "Partisipasi",
+       "bobot": 12
+      }
+     ]
+    },
+    {
+     "kode": "6625322640-2",
+     "cpl": "66251-CPL-13",
+     "deskripsi": "Mahasiswa mampu Mengabstrasi konsep sāddha dalam sutta dan sumber lain, makna Ketuhanan dalam perspektif Buddhis, serta spiritualitas dan problematika keagamaan kontemporer dalam kehidupan sehari-hari.",
+     "sub_cpmk": [
+      {
+       "kode": "6625322640-2-1",
+       "deskripsi": "Membangun model konseptual tentang sāddha berdasarkan kajian teks sutta dan sumber Buddhis lainnya sebagai dasar penguatan keyakinan umat.",
+       "jenis_nilai": "Kuis",
+       "bobot": 2
+      },
+      {
+       "kode": "6625322640-2-2",
+       "deskripsi": "Merancang solusi kontekstual berbasis ajaran Buddhis terhadap problematika spiritualitas dan isu Ketuhanan dalam kehidupan kontemporer.",
+       "jenis_nilai": "Tugas",
+       "bobot": 5
+      }
+     ]
+    },
+    {
+     "kode": "6625322640-3",
+     "cpl": "66251-CPL-13",
+     "deskripsi": "Mahasiswa mampu menyimpulkan konsepsi manusia dalam agama Buddha, tujuan dan martabat manusia, serta peran dan tanggung jawab sosial Buddhis termasuk kontribusi pembangunan nasional.",
+     "sub_cpmk": [
+      {
+       "kode": "6625322640-3-1",
+       "deskripsi": "Merancang kerangka konseptual tentang eksistensi manusia, martabat, dan tujuan hidup dalam perspektif Buddhis berdasarkan kajian sutta dan literatur Buddhis.",
+       "jenis_nilai": "UTS",
+       "bobot": 5
+      },
+      {
+       "kode": "6625322640-3-2",
+       "deskripsi": "Mengembangkan strategi kontribusi sosial umat Buddha dalam pembangunan nasional berdasarkan nilai-nilai Buddhis tentang tanggung jawab sosial dan partisipasi publik.",
+       "jenis_nilai": "UTS",
+       "bobot": 5
+      }
+     ]
+    },
+    {
+     "kode": "6625322640-4",
+     "cpl": "66251-CPL-13",
+     "deskripsi": "Mahasiswa mampu mengevaluasi kontribusi agama Buddha dalam sistem hukum, sosial, politik, dan budaya Indonesia, serta sinergi antara dāna pāramī, pajak, nasionalisme Buddhis, kekerasan terhadap perempuan, dan demokrasi dalam kehidupan bernegara.",
+     "sub_cpmk": [
+      {
+       "kode": "6625322640-4-1",
+       "deskripsi": "Merancang kerangka konseptual kontribusi nilai-nilai Buddhis dalam sistem hukum, sosial, politik, dan budaya Indonesia berdasarkan kajian historis dan kontekstual.",
+       "jenis_nilai": "Tugas",
+       "bobot": 5
+      },
+      {
+       "kode": "6625322640-4-2",
+       "deskripsi": "Mengembangkan model sinergi antara praktik dāna pāramī, kesadaran pajak, dan nasionalisme Buddhis dalam memperkuat partisipasi warga negara.",
+       "jenis_nilai": "UAS",
+       "bobot": 10
+      },
+      {
+       "kode": "6625322640-4-3",
+       "deskripsi": "Menciptakan kampanye atau gerakan edukatif berbasis ajaran Buddhis untuk mendorong keadilan gender, pencegahan kekerasan terhadap perempuan, dan penguatan demokrasi.",
+       "jenis_nilai": "Proyek",
+       "bobot": 40
+      }
+     ]
+    },
+    {
+     "kode": "6625322640-5",
+     "cpl": "66251-CPL-13",
+     "deskripsi": "Mahasiswa mampu mengkaji nilai-nilai moderasi beragama, pluralitas, dan inklusivisme dalam agama Buddha, serta dasar hukum kebebasan beragama dan praktik toleransi dalam sutta dan sejarah Buddhis.",
+     "sub_cpmk": [
+      {
+       "kode": "6625322640-5-1",
+       "deskripsi": "Merancang kerangka pemikiran tentang moderasi beragama, pluralitas, dan inklusivisme berdasarkan ajaran Buddha yang tertuang dalam sutta dan praktik sejarah Buddhis.",
+       "jenis_nilai": "Tugas",
+       "bobot": 5
+      },
+      {
+       "kode": "6625322640-5-2",
+       "deskripsi": "Mengembangkan model edukasi dan dialog lintas agama berbasis ajaran Buddhis untuk memperkuat toleransi dan menjamin kebebasan beragama dalam kehidupan masyarakat majemuk.",
+       "jenis_nilai": "UAS",
+       "bobot": 10
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kode": "6625322641",
+   "nama": "Pendidikan Agama Hindu",
+   "semester": 1,
+   "sks": 2,
+   "sks_teori": 1,
+   "sks_praktik": 1,
+   "prasyarat": [],
+   "konsentrasi": null,
+   "cpl": [
+    "66251-CPL-1",
+    "66251-CPL-13"
+   ],
+   "cpmk": [
+    {
+     "kode": "6625322641-1",
+     "cpl": "66251-CPL-1",
+     "deskripsi": "Mahasiswa mampu menunjukkan sikap beriman dan bertakwa kepada Sang Hyang Widhi Wasa melalui pembiasaan pelaksanaan yadnya, dhyana, brata, dan pelaksanaan dharma secara konsisten.",
+     "sub_cpmk": [
+      {
+       "kode": "6625322641-1-1",
+       "deskripsi": "Membiasakan diri dalam melaksanakan sembahyang, meditasi, upavasa, dan pelaksanaan dharma sebagai wujud nyata penghayatan terhadap keimanan dan ketakwaan kepada Sang Hyang Widhi Wasa.",
+       "jenis_nilai": "Partisipasi",
+       "bobot": 12
+      }
+     ]
+    },
+    {
+     "kode": "6625322641-2",
+     "cpl": "66251-CPL-13",
+     "deskripsi": "Mahasiswa mampu mengabstraksi konsep śraddhā dalam Veda dan pustaka suci lainnya, makna Ketuhanan dalam perspektif Hindu, serta spiritualitas dan problematika keagamaan kontemporer dalam kehidupan sehari-hari.",
+     "sub_cpmk": [
+      {
+       "kode": "6625322641-2-1",
+       "deskripsi": "Membangun model konseptual tentang śraddhā berdasarkan ajaran Veda dan Upanisad sebagai dasar penguatan keyakinan umat Hindu.",
+       "jenis_nilai": "Kuis",
+       "bobot": 2
+      },
+      {
+       "kode": "6625322641-2-2",
+       "deskripsi": "Merancang solusi kontekstual berbasis ajaran Hindu terhadap problematika spiritualitas dan isu Ketuhanan dalam kehidupan modern.",
+       "jenis_nilai": "Tugas",
+       "bobot": 5
+      }
+     ]
+    },
+    {
+     "kode": "6625322641-3",
+     "cpl": "66251-CPL-13",
+     "deskripsi": "Mahasiswa mampu menyimpulkan konsepsi manusia dalam ajaran Hindu, tujuan hidup, dan martabat manusia (puruṣārtha), serta peran dan tanggung jawab sosial umat Hindu dalam pembangunan nasional.",
+     "sub_cpmk": [
+      {
+       "kode": "6625322641-3-1",
+       "deskripsi": "Merancang kerangka konseptual tentang eksistensi manusia dan empat tujuan hidup (dharma, artha, kāma, mokṣa) berdasarkan literatur Hindu.",
+       "jenis_nilai": "UTS",
+       "bobot": 5
+      },
+      {
+       "kode": "6625322641-3-2",
+       "deskripsi": "Mengembangkan strategi kontribusi sosial umat Hindu dalam pembangunan nasional berdasarkan nilai-nilai dharma dan seva (pelayanan sosial).",
+       "jenis_nilai": "UTS",
+       "bobot": 5
+      }
+     ]
+    },
+    {
+     "kode": "6625322641-4",
+     "cpl": "66251-CPL-13",
+     "deskripsi": "Mahasiswa mampu mengevaluasi kontribusi ajaran Hindu dalam sistem hukum, sosial, politik, dan budaya Indonesia, serta sinergi antara yajña, kesadaran pajak, nasionalisme Hindu, kesetaraan gender, dan demokrasi.",
+     "sub_cpmk": [
+      {
+       "kode": "6625322641-4-1",
+       "deskripsi": "Merancang kerangka kontribusi nilai-nilai Hindu dalam pembentukan hukum dan sosial-budaya Indonesia melalui pendekatan dharma.",
+       "jenis_nilai": "Tugas",
+       "bobot": 5
+      },
+      {
+       "kode": "6625322641-4-2",
+       "deskripsi": "Mengembangkan model sinergi antara ajaran yajña, kontribusi finansial (pajak), dan semangat kebangsaan dalam penguatan partisipasi warga negara.",
+       "jenis_nilai": "UAS",
+       "bobot": 10
+      },
+      {
+       "kode": "6625322641-4-3",
+       "deskripsi": "Menciptakan kampanye edukatif berbasis ajaran ahimsa, strī-dharma, dan raja-dharma untuk mendorong keadilan gender dan demokrasi yang bermoral.",
+       "jenis_nilai": "Proyek",
+       "bobot": 40
+      }
+     ]
+    },
+    {
+     "kode": "6625322641-5",
+     "cpl": "66251-CPL-13",
+     "deskripsi": "Mahasiswa mampu mengkaji nilai-nilai moderasi, pluralitas, dan inklusivisme dalam ajaran Hindu, serta dasar hukum kebebasan beragama dan praktik toleransi dalam pustaka suci dan sejarah Hindu.",
+     "sub_cpmk": [
+      {
+       "kode": "6625322641-5-1",
+       "deskripsi": "Merancang kerangka pemikiran tentang moderasi, pluralitas, dan inklusivisme berdasarkan ajaran Veda dan Mahabharata.",
+       "jenis_nilai": "Tugas",
+       "bobot": 5
+      },
+      {
+       "kode": "6625322641-5-2",
+       "deskripsi": "Mengembangkan model dialog antaragama berbasis prinsip vasudhaiva kutumbakam dan ekam sat viprah bahudha vadanti untuk memperkuat toleransi dan kebebasan beragama.",
+       "jenis_nilai": "UAS",
+       "bobot": 10
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kode": "6625322642",
+   "nama": "Pendidikan Agama Islam",
+   "semester": 1,
+   "sks": 2,
+   "sks_teori": 1,
+   "sks_praktik": 1,
+   "prasyarat": [],
+   "konsentrasi": null,
+   "cpl": [
+    "66251-CPL-1",
+    "66251-CPL-13"
+   ],
+   "cpmk": [
+    {
+     "kode": "6625322642-1",
+     "cpl": "66251-CPL-1",
+     "deskripsi": "Mampu menunjukkan sikap beriman dan bertaqwa kepada Allah SWT melalui pembiasaan pelekasanaan ibadah seperti sholat, puasa, dan amar ma'ruf nahi mungkar",
+     "sub_cpmk": [
+      {
+       "kode": "6625322642-1-1",
+       "deskripsi": "Membiasakan diri dalam melaksanakan sholat, puasa, dan amar makruf nahi munkar secara konsisten sebagai wujud nyata  keimanan dan ketakwaan kepada Allah SWT.",
+       "jenis_nilai": "Partisipasi",
+       "bobot": 15
+      }
+     ]
+    },
+    {
+     "kode": "6625322642-2",
+     "cpl": "66251-CPL-1",
+     "deskripsi": "Mampu menunjukkan etika, moral dan akhlak (yang meliputi anti korupsi, anti bullying, anti toleransi, kekerasan seksual dan anti narkoba).",
+     "sub_cpmk": [
+      {
+       "kode": "6625322642-2-1",
+       "deskripsi": "Membiasakan diri dalam beretika, moral, dan akhlak baik yang meliputi anti korupsi, anti bullying, anti toleransi, kekerasan seksual dan anti narkoba",
+       "jenis_nilai": "Proyek",
+       "bobot": 40
+      }
+     ]
+    },
+    {
+     "kode": "6625322642-3",
+     "cpl": "66251-CPL-13",
+     "deskripsi": "Memahami konsep Islam di Indonesia, Islam dan keberagamaan, Islam dan modernisasi, dan Islam dalam pengembangan peradaban dunia serta mengimplementasikan prinsip-prinsipnya dalam mencapai keseimbangan antara kebutuhan duniawi dan ukhrawi dalam kehidupan pribadi dan sosial.",
+     "sub_cpmk": [
+      {
+       "kode": "6625322642-3-1",
+       "deskripsi": "Menjelaskan konsep tentang membumikan Islam di Indonesia dan menerangkan pentingnya ukhuwah (persaudaraan) dan toleransi dalam masyarakat majemuk Indonesia.",
+       "jenis_nilai": "UTS",
+       "bobot": 10
+      },
+      {
+       "kode": "6625322642-3-2",
+       "deskripsi": "Menelaah respons dan kontribusi Islam terhadap arus modernisasi, globalisasi, dan perubahan sosial dan menelusuri peran historis dan prespektif Islam dalam membangun peradaban dunia yang humanis, damai, dan inklusif.",
+       "jenis_nilai": "Tugas",
+       "bobot": 10
+      }
+     ]
+    },
+    {
+     "kode": "6625322642-4",
+     "cpl": "66251-CPL-13",
+     "deskripsi": "Memahami konsep demokrasi, hak asasi manusia, politik dan hukum dalam perpektif Islam, serta mengimplementasikan nilai-nilainya pada isu-isu kontemporer",
+     "sub_cpmk": [
+      {
+       "kode": "6625322642-4-1",
+       "deskripsi": "Mengupas konsep demokrasi dan hak asasi manusia yang sesuai dengan prinsip-prinsip Islam.",
+       "jenis_nilai": "Kuis",
+       "bobot": 5
+      },
+      {
+       "kode": "6625322642-4-2",
+       "deskripsi": "Menelaah pola dan peta politik serta hukum dalam sudut pandang Islam",
+       "jenis_nilai": "UAS",
+       "bobot": 20
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kode": "6625322643",
+   "nama": "Pendidikan Agama Katolik",
+   "semester": 1,
+   "sks": 2,
+   "sks_teori": 1,
+   "sks_praktik": 1,
+   "prasyarat": [],
+   "konsentrasi": null,
+   "cpl": [
+    "66251-CPL-1",
+    "66251-CPL-13"
+   ],
+   "cpmk": [
+    {
+     "kode": "6625322643-1",
+     "cpl": "66251-CPL-1",
+     "deskripsi": "Menunjukkan sikap empati, menghargai dalam kehidupan bersama, dan menganalisis peran gereja dan iman dalam bermasyarakat",
+     "sub_cpmk": [
+      {
+       "kode": "6625322643-1-1",
+       "deskripsi": "Mahasiswa mampu menunjukkan sikap empati, menghargai terhadap makna pluralitas agama dan pentingnya kerjasama antar umat beragama untuk pembangunan kehidupan seutuhnya.",
+       "jenis_nilai": "Tugas",
+       "bobot": 2
+      },
+      {
+       "kode": "6625322643-1-2",
+       "deskripsi": "Mahasiswa mampu menunjukkan sikap empati terhadap panggilan umat katolik dalam konteks pelestarian kehidupan dan peran sosialnya.",
+       "jenis_nilai": "Partisipasi",
+       "bobot": 20
+      }
+     ]
+    },
+    {
+     "kode": "6625322643-2",
+     "cpl": "66251-CPL-13",
+     "deskripsi": "Mengevaluasi dan mengintegrasikan konsep manusia dalam perspektif Katolik.",
+     "sub_cpmk": [
+      {
+       "kode": "6625322643-2-1",
+       "deskripsi": "Mahasiswa mampu mengevaluasi hakikat dan identitas manusia sebagai citra Allah berdasarkan Alkitab dan ajaran Katolik.",
+       "jenis_nilai": "Kuis",
+       "bobot": 2
+      },
+      {
+       "kode": "6625322643-2-2",
+       "deskripsi": "Mahasiswa mampu menguraikan, dan mengevaluasi terhadap panggilan iman dan tugas perutusan manusia sebagai citra Allah dalam konteks kehidupan sehari-hari.",
+       "jenis_nilai": "Tugas",
+       "bobot": 1
+      },
+      {
+       "kode": "6625322643-2-3",
+       "deskripsi": "Mahasiswa mampu menguraikan, dan mengevaluasi terhadap panggilan iman dan tugas perutusan manusia sebagai citra Allah dalam konteks kehidupan sehari-hari.",
+       "jenis_nilai": "UTS",
+       "bobot": 10
+      }
+     ]
+    },
+    {
+     "kode": "6625322643-3",
+     "cpl": "66251-CPL-13",
+     "deskripsi": "Mengevaluasi dan mengintegrasikan konsep Allah dalam agama Katolik.",
+     "sub_cpmk": [
+      {
+       "kode": "6625322643-3-1",
+       "deskripsi": "Mahasiswa mampu menjelaskan, menganalisis, dan mengevaluasi makna dan esensi Allah Tritunggal Maha Kudus dalam ajaran Katolik.",
+       "jenis_nilai": "Kuis",
+       "bobot": 2
+      },
+      {
+       "kode": "6625322643-3-2",
+       "deskripsi": "Mahasiswa mampu mengaitkan, dan mengintegrasikan konsep Allah Tritunggal dengan pemahaman makrokosmos dan mikrokosmos, menunjukkan peran agama sebagai penyempurna pemahaman tersebut.",
+       "jenis_nilai": "Proyek",
+       "bobot": 30
+      }
+     ]
+    },
+    {
+     "kode": "6625322643-4",
+     "cpl": "66251-CPL-13",
+     "deskripsi": "Mengevaluasi, dan mengintegrasikan ajaran Yesus Kristus dan Karya Penyelamatan-Nya.",
+     "sub_cpmk": [
+      {
+       "kode": "6625322643-4-1",
+       "deskripsi": "Mahasiswa mampu mengenali, mengevaluasi, dan mengintegrasikan pribadi Yesus Kristus berdasarkan Alkitab dan tradisi Gereja Katolik.",
+       "jenis_nilai": "Tugas",
+       "bobot": 2
+      },
+      {
+       "kode": "6625322643-4-2",
+       "deskripsi": "Mahasiswa mampu menguraikan, mengevaluasi makna teologis dari sengsara, wafat, dan kebangkitan Yesus Kristus sebagai inti karya keselamatan-Nya.",
+       "jenis_nilai": "Proyek",
+       "bobot": 10
+      },
+      {
+       "kode": "6625322643-4-3",
+       "deskripsi": "Mahasiswa mampu menguraikan, mengevaluasi makna teologis dari sengsara, wafat, dan kebangkitan Yesus Kristus sebagai inti karya keselamatan-Nya.",
+       "jenis_nilai": "UAS",
+       "bobot": 20
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kode": "6625322644",
+   "nama": "Pendidikan Agama Konghucu",
+   "semester": 1,
+   "sks": 2,
+   "sks_teori": 1,
+   "sks_praktik": 1,
+   "prasyarat": [],
+   "konsentrasi": null,
+   "cpl": [
+    "66251-CPL-1",
+    "66251-CPL-13"
+   ],
+   "cpmk": [
+    {
+     "kode": "6625322644-1",
+     "cpl": "66251-CPL-1",
+     "deskripsi": "Mahasiswa mampu menunjukkan sikap beriman dan bertakwa kepada Tian (Heaven) melalui pembiasaan pelaksanaan li, xiu shen, dan refleksi harian sebagai wujud aktualisasi iman dan kebajikan moral.",
+     "sub_cpmk": [
+      {
+       "kode": "6625322644-1-1",
+       "deskripsi": "Membiasakan diri dalam melaksanakan penghormatan leluhur, meditasi harian (jing zuo), dan latihan kebajikan (de) sebagai ekspresi penghayatan terhadap Tian.",
+       "jenis_nilai": "Partisipasi",
+       "bobot": 12
+      }
+     ]
+    },
+    {
+     "kode": "6625322644-2",
+     "cpl": "66251-CPL-13",
+     "deskripsi": "Mahasiswa mampu mengabstraksi konsep kepercayaan (xin) dalam ajaran Konghucu, pemahaman tentang Tian, serta isu spiritualitas dan keagamaan kontemporer dalam kehidupan modern.",
+     "sub_cpmk": [
+      {
+       "kode": "6625322644-2-1",
+       "deskripsi": "Membangun model konseptual tentang xin dan hubungan manusia-Tian berdasarkan kitab Lun Yu dan Zhong Yong sebagai dasar iman Konfusian.",
+       "jenis_nilai": "Kuis",
+       "bobot": 2
+      },
+      {
+       "kode": "6625322644-2-2",
+       "deskripsi": "Merancang solusi kontekstual berbasis ajaran Konfusianisme terhadap tantangan spiritual dan keagamaan masyarakat modern.",
+       "jenis_nilai": "Tugas",
+       "bobot": 5
+      }
+     ]
+    },
+    {
+     "kode": "6625322644-3",
+     "cpl": "66251-CPL-13",
+     "deskripsi": "Mahasiswa mampu menyimpulkan konsepsi manusia luhur (junzi) dalam ajaran Konghucu, martabat, dan peran sosialnya, serta kontribusi terhadap pembangunan nasional.",
+     "sub_cpmk": [
+      {
+       "kode": "6625322644-3-1",
+       "deskripsi": "Merancang kerangka konseptual tentang hakikat manusia (xing), moralitas, dan tujuan hidup berdasarkan ajaran Ren, Yi, dan Li.",
+       "jenis_nilai": "UTS",
+       "bobot": 5
+      },
+      {
+       "kode": "6625322644-3-2",
+       "deskripsi": "Mengembangkan strategi kontribusi umat Konfusian terhadap pembangunan nasional melalui penguatan etika keluarga dan kewarganegaraan.",
+       "jenis_nilai": "UTS",
+       "bobot": 5
+      }
+     ]
+    },
+    {
+     "kode": "6625322644-4",
+     "cpl": "66251-CPL-13",
+     "deskripsi": "Mahasiswa mampu mengevaluasi kontribusi ajaran Konghucu dalam sistem hukum, sosial, dan budaya Indonesia, serta sinergi antara Ren, kontribusi pajak, nasionalisme, keadilan gender, dan demokrasi.",
+     "sub_cpmk": [
+      {
+       "kode": "6625322644-4-1",
+       "deskripsi": "Merancang kerangka konseptual kontribusi nilai Ren, Yi, dan Li dalam pembentukan sistem nilai kebangsaan dan kebudayaan.",
+       "jenis_nilai": "Tugas",
+       "bobot": 5
+      },
+      {
+       "kode": "6625322644-4-2",
+       "deskripsi": "Mengembangkan model sinergi antara nilai moral Konfusian, kontribusi pajak, dan rasa cinta negara dalam memperkuat partisipasi warga.",
+       "jenis_nilai": "UAS",
+       "bobot": 10
+      },
+      {
+       "kode": "6625322644-4-3",
+       "deskripsi": "Menciptakan kampanye edukatif berbasis kebajikan Konfusian untuk keadilan gender, kesetaraan sosial, dan demokrasi yang beradab.",
+       "jenis_nilai": "Proyek",
+       "bobot": 40
+      }
+     ]
+    },
+    {
+     "kode": "6625322644-5",
+     "cpl": "66251-CPL-13",
+     "deskripsi": "Mahasiswa mampu mengkaji nilai-nilai moderasi, pluralitas, dan inklusivisme dalam ajaran Konghucu, serta dasar hukum kebebasan beragama dan praktik toleransi dalam sejarah dan doktrin Konfusian.",
+     "sub_cpmk": [
+      {
+       "kode": "6625322644-5-1",
+       "deskripsi": "Merancang kerangka pemikiran tentang inklusivisme dan keharmonisan sosial berdasarkan ajaran He, Zhong, dan Shu dalam teks klasik.",
+       "jenis_nilai": "Tugas",
+       "bobot": 5
+      },
+      {
+       "kode": "6625322644-5-2",
+       "deskripsi": "Mengembangkan model pendidikan moral dan dialog lintas iman berbasis nilai Ren untuk memperkuat kebebasan beragama dan solidaritas masyarakat majemuk.",
+       "jenis_nilai": "UAS",
+       "bobot": 10
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kode": "6625322645",
+   "nama": "Pendidikan Agama Kristen",
+   "semester": 1,
+   "sks": 2,
+   "sks_teori": 1,
+   "sks_praktik": 1,
+   "prasyarat": [],
+   "konsentrasi": null,
+   "cpl": [
+    "66251-CPL-1",
+    "66251-CPL-13"
+   ],
+   "cpmk": [
+    {
+     "kode": "6625322645-1",
+     "cpl": "66251-CPL-1",
+     "deskripsi": "Menunjukkan sikap menerima perbedaan dalam berinteraksi dengan sesama,menghargai saat diskusi, dan mampu mengaplikasikan nilai-nilai Kristen dalam Konteks kehidupan Sosial.",
+     "sub_cpmk": [
+      {
+       "kode": "6625322645-1-1",
+       "deskripsi": "Mahasiswa mampu menunjukkan sikap menerima perbedaan antara Agama Kristen dan Kebudayaan dalam kehidupan sosial didalam masyarakat.",
+       "jenis_nilai": "Partisipasi",
+       "bobot": 20
+      }
+     ]
+    },
+    {
+     "kode": "6625322645-2",
+     "cpl": "66251-CPL-1",
+     "deskripsi": "Menunjukkan sikap tanggung jawab Kristiani dalam kehidupan bermasyarakat.",
+     "sub_cpmk": [
+      {
+       "kode": "6625322645-2-1",
+       "deskripsi": "Mahasiswa mampu menunjukkan sikap tanggung jawab secara moral dari perspektif Kristen dan peran umat Kristen dalam kehidupan bermasyarakat.",
+       "jenis_nilai": "Proyek",
+       "bobot": 20
+      },
+      {
+       "kode": "6625322645-2-2",
+       "deskripsi": "Mahasiswa mampu menunjukkan sikap tanggung jawab yang berdasarkan semangat Kristen, saling mendukung dalam setiap apa yang dikerjakan bersama dalam bermasyarakat.",
+       "jenis_nilai": "Kuis",
+       "bobot": 5
+      }
+     ]
+    },
+    {
+     "kode": "6625322645-3",
+     "cpl": "66251-CPL-13",
+     "deskripsi": "Memahami, mengevaluasi, dan mengintegrasikan Konsep Dasar Agama Kristen dan Relevansinya.",
+     "sub_cpmk": [
+      {
+       "kode": "6625322645-3-1",
+       "deskripsi": "Mahasiswa mampu menjelaskan, mengevaluasi konsep Allah sebagai Pencipta, Penyelamat, dan Penyerta dalam perspektif Kristen.",
+       "jenis_nilai": "UTS",
+       "bobot": 10
+      },
+      {
+       "kode": "6625322645-3-2",
+       "deskripsi": "Mahasiswa mampu menguraikan, mengevaluasi hakikat manusia sebagai ciptaan Tuhan yang bermartabat.",
+       "jenis_nilai": "Proyek",
+       "bobot": 20
+      }
+     ]
+    },
+    {
+     "kode": "6625322645-4",
+     "cpl": "66251-CPL-13",
+     "deskripsi": "Mampu memahami, mengevaluasi, dan mengintegrasikan Ajaran Kristen tentang Manusia dan Etika.",
+     "sub_cpmk": [
+      {
+       "kode": "6625322645-4-1",
+       "deskripsi": "Mahasiswa mampu mengevaluasi dan mengintegrasikan prinsip-prinsip etika, moral, dan karakter Kristen sebagai landasan perilaku anti pelecehan seksual.",
+       "jenis_nilai": "Tugas",
+       "bobot": 5
+      },
+      {
+       "kode": "6625322645-4-2",
+       "deskripsi": "Mahasiswa mampu mengidentifikasi dan mengevaluasi hak serta kewajiban manusia dari perspektif Kristen.",
+       "jenis_nilai": "UAS",
+       "bobot": 20
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kode": "6625322646",
+   "nama": "Pendidikan Kewarganegaraan",
+   "semester": 1,
+   "sks": 2,
+   "sks_teori": 1,
+   "sks_praktik": 1,
+   "prasyarat": [],
+   "konsentrasi": null,
+   "cpl": [
+    "66251-CPL-1",
+    "66251-CPL-13"
+   ],
+   "cpmk": [
+    {
+     "kode": "6625322646-1",
+     "cpl": "66251-CPL-1",
+     "deskripsi": "Menunjukkan sikap bertanggung jawab, jujur, dan berkeadaban dalam bersikap sebagai warga negara Indonesia yang menjunjung tinggi nilai-nilai Pancasila dan UUD 1945.",
+     "sub_cpmk": [
+      {
+       "kode": "6625322646-1-1",
+       "deskripsi": "Menunjukkan sikap cinta tanah air, menjunjung tinggi identitas nasional, serta menolak segala bentuk intoleransi dengan mengedepankan nilai-nilai persatuan dan kesatuan dalam kehidupan berbangsa dan bernegara di tengah keberagaman.",
+       "jenis_nilai": "Partisipasi",
+       "bobot": 20
+      }
+     ]
+    },
+    {
+     "kode": "6625322646-2",
+     "cpl": "66251-CPL-13",
+     "deskripsi": "Memiliki moral, etika, kepribadian dan karakter kewarganegaraan yang toleran, antikorupsi, dan inklusif dalam lingkungan sosial dan akademik, serta mampu menjadi agen perubahan sosial di dalam menyelesaikan tugasnya",
+     "sub_cpmk": [
+      {
+       "kode": "6625322646-2-1",
+       "deskripsi": "Menjelaskan Pengantar Pendidikan Kewarganegaraan, Menganalisis Identitas Nasional Indonesia dan Mengevaluasi konsep, urgensi, faktor pembentuk dan tantangan dalam mencapai persatuan dan kesatuan bangsa",
+       "jenis_nilai": "Proyek",
+       "bobot": 25
+      },
+      {
+       "kode": "6625322646-2-2",
+       "deskripsi": "Membandingkan Perkembangan dan Pelaksanaan Ketatanegaraan Republik Indonesia dan Menjelaskan Kewarganegaraan Indonesia",
+       "jenis_nilai": "UTS",
+       "bobot": 15
+      }
+     ]
+    },
+    {
+     "kode": "6625322646-3",
+     "cpl": "66251-CPL-13",
+     "deskripsi": "Mampu bekerja sama serta memiliki kepekaan sosial dan kepedulian yang tinggi terhadap masyarakat dan lingkungannya, serta mampu menganalisis konsep-konsep dasar kewarganegaraan, demokrasi, konstitusi, hak asasi manusia, dan kebhinekaan dalam konteks kehidupan berbangsa dan bernegara.",
+     "sub_cpmk": [
+      {
+       "kode": "6625322646-3-1",
+       "deskripsi": "Menilai Demokrasi Indonesia",
+       "jenis_nilai": "UAS",
+       "bobot": 10
+      },
+      {
+       "kode": "6625322646-3-2",
+       "deskripsi": "Mengkritisi Hak Azazi Manusia (HAM), Anti Perundungan dan Anti Kekerasan Seksual",
+       "jenis_nilai": "Tugas",
+       "bobot": 10
+      }
+     ]
+    },
+    {
+     "kode": "6625322646-4",
+     "cpl": "66251-CPL-13",
+     "deskripsi": "Menjunjung tinggi penegakan hukum serta memiliki semangat untuk mendahulukan kepentingan bangsa dan masyarakat luas, dengan berpartisipasi aktif dalam kegiatan akademik dan sosial sebagai bentuk tanggung jawab warga negara yang sadar hukum dan hak-hak konstitusional",
+     "sub_cpmk": [
+      {
+       "kode": "6625322646-4-1",
+       "deskripsi": "Menelaah Pelanggaran Pengadilan dan Penegakan HAM dan Menjelaskan Wawasan Nusantara dan implementasikan dalam kehidupan nasional",
+       "jenis_nilai": "UAS",
+       "bobot": 10
+      },
+      {
+       "kode": "6625322646-4-2",
+       "deskripsi": "Menjelaskan Ketahanan Nasional dan  Menganalisis Otonomi Daerah dan Anti Korusi dan Anti Narkoba",
+       "jenis_nilai": "UAS",
+       "bobot": 10
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kode": "6625434654",
+   "nama": "Rangkaian Listrik Dasar",
+   "semester": 1,
+   "sks": 3,
+   "sks_teori": 2,
+   "sks_praktik": 1,
+   "prasyarat": [
+    "Fisika Mekanika"
+   ],
+   "konsentrasi": null,
+   "cpl": [
+    "66251-CPL-3",
+    "66251-CPL-5",
+    "66251-CPL-6"
+   ],
+   "cpmk": [
+    {
+     "kode": "6625434654-1",
+     "cpl": "66251-CPL-3",
+     "deskripsi": "Memahami prinsip dasar rangkaian listrik, hukum-hukum dasar (Ohm, Kirchhoff, dll.), serta analisis dasar rangkaian listrik.",
+     "sub_cpmk": [
+      {
+       "kode": "6625434654-1-2",
+       "deskripsi": "Mampu menerapkan Hukum Ohm dan Hukum Kirchhoff (KCL & KVL) untuk menyelesaikan permasalahan pada rangkaian seri dan paralel.",
+       "jenis_nilai": "Tugas",
+       "bobot": 5
+      },
+      {
+       "kode": "6625434654-1-3",
+       "deskripsi": "Mampu menghitung daya dan energi listrik pada komponen rangkaian.",
+       "jenis_nilai": "Partisipasi",
+       "bobot": 20
+      }
+     ]
+    },
+    {
+     "kode": "6625434654-2",
+     "cpl": "66251-CPL-5",
+     "deskripsi": "Mendesain dan merancang rangkaian listrik sesuai dengan kebutuhan aplikasi teknik elektro.",
+     "sub_cpmk": [
+      {
+       "kode": "6625434654-2-2",
+       "deskripsi": "Mampu merancang rangkaian pembagi tegangan dan pembagi arus untuk kebutuhan spesifik.",
+       "jenis_nilai": "Tugas",
+       "bobot": 10
+      },
+      {
+       "kode": "6625434654-2-3",
+       "deskripsi": "Mampu menggunakan Teorema Thevenin dan Norton untuk menyederhanakan dan merancang antarmuka antar bagian rangkaian.",
+       "jenis_nilai": "Partisipasi",
+       "bobot": 15
+      }
+     ]
+    },
+    {
+     "kode": "6625434654-3",
+     "cpl": "66251-CPL-6",
+     "deskripsi": "Melakukan eksperimen dan simulasi rangkaian listrik menggunakan alat ukur dan perangkat lunak seperti Multisim, MATLAB Simulink, atau PSpice.",
+     "sub_cpmk": [
+      {
+       "kode": "6625434654-3-1",
+       "deskripsi": "Mampu membuat skematik dan menjalankan simulasi DC & AC pada perangkat lunak.",
+       "jenis_nilai": "Proyek",
+       "bobot": 5
+      }
+     ]
+    },
+    {
+     "kode": "6625434654-4",
+     "cpl": "66251-CPL-6",
+     "deskripsi": "Menganalisis karakteristik rangkaian listrik sederhana dalam kondisi arus searah (DC) dan arus bolak-balik (AC).",
+     "sub_cpmk": [
+      {
+       "kode": "6625434654-4-1",
+       "deskripsi": "Mampu menerapkan Teorema Superposisi untuk analisis rangkaian dengan banyak sumber.",
+       "jenis_nilai": "Partisipasi",
+       "bobot": 10
+      },
+      {
+       "kode": "6625434654-4-3",
+       "deskripsi": "Mampu menganalisis rangkaian RLC seri/paralel pada kondisi tunak AC menggunakan fasor.",
+       "jenis_nilai": "Tugas",
+       "bobot": 5
+      }
+     ]
+    },
+    {
+     "kode": "6625434654-5",
+     "cpl": "66251-CPL-6",
+     "deskripsi": "Mengevaluasi hasil percobaan dan membandingkannya dengan teori serta hasil simulasi untuk memvalidasi konsep rangkaian listrik.",
+     "sub_cpmk": [
+      {
+       "kode": "6625434654-5-1",
+       "deskripsi": "Mampu membandingkan dan menganalisis perbedaan antara data hasil perhitungan, simulasi, dan pengukuran.",
+       "jenis_nilai": "Proyek",
+       "bobot": 10
+      },
+      {
+       "kode": "6625434654-5-3",
+       "deskripsi": "Mampu mengidentifikasi potensi sumber error dalam percobaan.",
+       "jenis_nilai": "UAS",
+       "bobot": 20
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kode": "6625121659",
+   "nama": "Teknologi Informasi",
+   "semester": 1,
+   "sks": 2,
+   "sks_teori": 2,
+   "sks_praktik": 0,
+   "prasyarat": [],
+   "konsentrasi": null,
+   "cpl": [
+    "66251-CPL-2",
+    "66251-CPL-4"
+   ],
+   "cpmk": [
+    {
+     "kode": "6625121659-1",
+     "cpl": "66251-CPL-2",
+     "deskripsi": "Mahasiswa mampu mengidentifikasi dan menerapkan konsep dasar teknologi informasi, termasuk sistem komputer, jaringan, dan perangkat lunak, untuk mendukung pemahaman prinsip-prinsip teknik elektro.",
+     "sub_cpmk": [
+      {
+       "kode": "6625121659-1-1",
+       "deskripsi": "Menjelaskan konsep dasar TI dan penerapannya dalam industri otomatis",
+       "jenis_nilai": "Kuis",
+       "bobot": 2
+      },
+      {
+       "kode": "6625121659-1-2",
+       "deskripsi": "Menjelaskan arsitektur komputer beserta komponen sistem IT yang digunakan dalam industri",
+       "jenis_nilai": "Tugas",
+       "bobot": 5
+      },
+      {
+       "kode": "6625121659-1-3",
+       "deskripsi": "Menjelaskan konsep jaringan komputer",
+       "jenis_nilai": "Tugas",
+       "bobot": 8
+      }
+     ]
+    },
+    {
+     "kode": "6625121659-10",
+     "cpl": "66251-CPL-4",
+     "deskripsi": "Mahasiswa mampu merancang dan melaksanakan eksperimen berbasis teknologi informasi, seperti simulasi sistem elektro, pengolahan data sensor, atau analisis jaringan, serta mampu menginterpretasikan data hasil eksperimen.",
+     "sub_cpmk": [
+      {
+       "kode": "6625121659-10-1",
+       "deskripsi": "Menggunakan perangkat lunak teknik elektro untuk perancangan sistem elektro dan simulasi",
+       "jenis_nilai": "Proyek",
+       "bobot": 20
+      },
+      {
+       "kode": "6625121659-10-2",
+       "deskripsi": "Mendesain eksperimen berbasis TI untuk implementasi sistem IT dan jaringan komputer di industri",
+       "jenis_nilai": "Proyek",
+       "bobot": 10
+      },
+      {
+       "kode": "6625121659-10-3",
+       "deskripsi": "Mengumpulkan dan menganalisis data eksperimen",
+       "jenis_nilai": "Proyek",
+       "bobot": 10
+      },
+      {
+       "kode": "6625121659-10-5",
+       "deskripsi": "Mendesain eksperimen berbasis TI untuk implementasi sistem IT dan jaringan komputer di industri",
+       "jenis_nilai": "UTS",
+       "bobot": 10
+      }
+     ]
+    },
+    {
+     "kode": "6625121659-11",
+     "cpl": "66251-CPL-4",
+     "deskripsi": "Mahasiswa mampu mendesain solusi berbasis teknologi informasi untuk permasalahan teknik elektro, termasuk pemilihan perangkat keras dan perangkat lunak, perancangan sistem, serta dokumentasi teknis.",
+     "sub_cpmk": [
+      {
+       "kode": "6625121659-11-1",
+       "deskripsi": "Mendesain solusi TI untuk masalah teknik elektro menggunakan perangkat keras dan perangkat lunak",
+       "jenis_nilai": "Proyek",
+       "bobot": 15
+      },
+      {
+       "kode": "6625121659-11-2",
+       "deskripsi": "mampu mengecaluasi sistem IT yang digunakan dalam otomasi industri",
+       "jenis_nilai": "UAS",
+       "bobot": 20
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kode": "6625332655",
+   "nama": "Aljabar Linear",
+   "semester": 2,
+   "sks": 3,
+   "sks_teori": 2,
+   "sks_praktik": 1,
+   "prasyarat": [
+    "Rangkaian Listrik Dasar"
+   ],
+   "konsentrasi": null,
+   "cpl": [
+    "66251-CPL-2"
+   ],
+   "cpmk": [
+    {
+     "kode": "6625332655-1",
+     "cpl": "66251-CPL-2",
+     "deskripsi": "Memahami konsep dasar dan struktur aljabar linier",
+     "sub_cpmk": [
+      {
+       "kode": "6625332655-1-1",
+       "deskripsi": "Menjelaskan konsep vektor, matriks, dan operasi dasar aljabar linier",
+       "jenis_nilai": "Kuis",
+       "bobot": 3
+      },
+      {
+       "kode": "6625332655-1-2",
+       "deskripsi": "Mengidentifikasi sifat sistem persamaan linier dan ruang vektor",
+       "jenis_nilai": "Tugas",
+       "bobot": 15
+      }
+     ]
+    },
+    {
+     "kode": "6625332655-2",
+     "cpl": "66251-CPL-2",
+     "deskripsi": "Menganalisis metode penyelesaian sistem linier dan transformasi linier",
+     "sub_cpmk": [
+      {
+       "kode": "6625332655-2-1",
+       "deskripsi": "Menerapkan metode eliminasi Gauss, invers matriks, dan determinan untuk menyelesaikan sistem linier",
+       "jenis_nilai": "Partisipasi",
+       "bobot": 26
+      },
+      {
+       "kode": "6625332655-2-2",
+       "deskripsi": "Menganalisis transformasi linier dan basis dalam ruang vektor",
+       "jenis_nilai": "UTS",
+       "bobot": 10
+      }
+     ]
+    },
+    {
+     "kode": "6625332655-3",
+     "cpl": "66251-CPL-2",
+     "deskripsi": "Mengaplikasikan aljabar linier dalam pemodelan dan analisis sistem teknik elektro",
+     "sub_cpmk": [
+      {
+       "kode": "6625332655-3-1",
+       "deskripsi": "Menggunakan konsep eigenvalue dan eigenvector dalam analisis sistem dinamik",
+       "jenis_nilai": "Partisipasi",
+       "bobot": 26
+      },
+      {
+       "kode": "6625332655-3-2",
+       "deskripsi": "Menerapkan aljabar linier dalam pemrosesan sinyal, kontrol sistem, dan analisis rangkaian listrik",
+       "jenis_nilai": "UAS",
+       "bobot": 20
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kode": "6625121604",
+   "nama": "Bahasa Indonesia",
+   "semester": 2,
+   "sks": 2,
+   "sks_teori": 1,
+   "sks_praktik": 1,
+   "prasyarat": [],
+   "konsentrasi": null,
+   "cpl": [
+    "66251-CPL-1",
+    "66251-CPL-13"
+   ],
+   "cpmk": [
+    {
+     "kode": "6625121604-1",
+     "cpl": "66251-CPL-1",
+     "deskripsi": "Mampu menunjukkan integritas yang tinggi dalam mempelajari kaidah berbahasa Indonesia",
+     "sub_cpmk": [
+      {
+       "kode": "6625121604-1-1",
+       "deskripsi": "Mahasiswa mampu menunjukkan sikap integritasnya dalam mempelajari bahasa Indonesia sebagai salah satu cabang keilmuan",
+       "jenis_nilai": "Partisipasi",
+       "bobot": 20
+      }
+     ]
+    },
+    {
+     "kode": "6625121604-2",
+     "cpl": "66251-CPL-1",
+     "deskripsi": "Mampu mengimplementasikan keilmuannya mengenai sejarah bahasa Indonesia, tata bahasa bahasa Indonesia, kaidah penulisan, dan etika kepenulisan dalam penyelesaian masalah",
+     "sub_cpmk": [
+      {
+       "kode": "6625121604-2-1",
+       "deskripsi": "Mahasiswa mampu mengidentifikasi aspek kebahasaan dalam bahasa Indonesia berkenaan dengan sejarah bahasa Indonesia, ragam bahasa Indonesia, ejaan, serta tata bahasa Indonesia",
+       "jenis_nilai": "Kuis",
+       "bobot": 5
+      },
+      {
+       "kode": "6625121604-2-2",
+       "deskripsi": "Mahasiswa mampu mengidentifikasi aspek kebahasaan dalam bahasa Indonesia berkenaan dengan sejarah bahasa Indonesia, ragam bahasa Indonesia, ejaan, serta tata bahasa Indonesia",
+       "jenis_nilai": "UTS",
+       "bobot": 5
+      }
+     ]
+    },
+    {
+     "kode": "6625121604-3",
+     "cpl": "66251-CPL-1",
+     "deskripsi": "Mampu menganalisis konsep dan seluk beluk keilmuan berkenaan dengan sejarah bahasa Indonesia, tata bahasa bahasa Indonesia, kaidah penulisan, dan etika kepenulisan untuk menyelesaikan masalah dalam konteks penggunaan bahasa yang baik dan benar pada nilai-nilai 5A",
+     "sub_cpmk": [
+      {
+       "kode": "6625121604-3-1",
+       "deskripsi": "Mahasiswa mampu mengimplementasikan kaidah ejaan dan tata bahasa pada sejumlah kasus kebahasaan",
+       "jenis_nilai": "UTS",
+       "bobot": 5
+      },
+      {
+       "kode": "6625121604-3-2",
+       "deskripsi": "Mahasiswa mampu menganalisis penggunaan ejaan dan kaidah bahasa Indonesia secara pada wacana tulis dengan benar",
+       "jenis_nilai": "Tugas",
+       "bobot": 10
+      },
+      {
+       "kode": "6625121604-3-3",
+       "deskripsi": "Mahasiswa mampu menganalisis penggunaan ejaan dan kaidah bahasa Indonesia secara pada wacana tulis dengan benar",
+       "jenis_nilai": "UAS",
+       "bobot": 20
+      },
+      {
+       "kode": "6625121604-3-4",
+       "deskripsi": "Mahasiswa mampu mengonsepkan topik artikel sederhana berkaitan dengan fenomena bahasa di lingkungan sekitar berkaitan dengan nilai-nilai",
+       "jenis_nilai": "Proyek",
+       "bobot": 15
+      },
+      {
+       "kode": "6625121604-3-5",
+       "deskripsi": "Mahasiswa mampu memerinci hasil perolehan data di lapangan dalam sebuah laporan proyek kelompok dengan memuat pematuhan kaidah bahasa Indonesia",
+       "jenis_nilai": "Proyek",
+       "bobot": 20
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kode": "6625332607",
+   "nama": "Dasar Teknik Tenaga Listrik",
+   "semester": 2,
+   "sks": 3,
+   "sks_teori": 2,
+   "sks_praktik": 1,
+   "prasyarat": [
+    "Material Teknik Elektro",
+    "Rangkaian Listrik Dasar"
+   ],
+   "konsentrasi": null,
+   "cpl": [
+    "66251-CPL-3",
+    "66251-CPL-4"
+   ],
+   "cpmk": [
+    {
+     "kode": "6625332607-1",
+     "cpl": "66251-CPL-3",
+     "deskripsi": "Memahami konsep dasar tenaga listrik, termasuk hukum dasar dan parameter utama dalam sistem tenaga listrik.",
+     "sub_cpmk": [
+      {
+       "kode": "6625332607-1-1",
+       "deskripsi": "Mampu menjelaskan konsep dasar medan listrik dan medan magnet sebagai dasar sistem tenaga listrik.",
+       "jenis_nilai": "Kuis",
+       "bobot": 1
+      },
+      {
+       "kode": "6625332607-1-2",
+       "deskripsi": "Mampu mengidentifikasi hubungan antara gaya Coulomb, hukum Gauss, dan aplikasinya pada sistem konduktor.",
+       "jenis_nilai": "Kuis",
+       "bobot": 1
+      }
+     ]
+    },
+    {
+     "kode": "6625332607-2",
+     "cpl": "66251-CPL-4",
+     "deskripsi": "Menganalisis karakteristik komponen sistem tenaga listrik seperti transformator, generator, motor listrik, dan jaringan tenaga listrik.",
+     "sub_cpmk": [
+      {
+       "kode": "6625332607-2-1",
+       "deskripsi": "Mampu menjelaskan prinsip kerja kapasitansi dan penerapannya pada sistem tenaga",
+       "jenis_nilai": "Kuis",
+       "bobot": 2
+      },
+      {
+       "kode": "6625332607-2-3",
+       "deskripsi": "Mampu Mahasiswa dapat menerapkan hukum Ohm dan Kirchhoff dalam konteks sistem distribusi tenaga listrik.",
+       "jenis_nilai": "Kuis",
+       "bobot": 2
+      }
+     ]
+    },
+    {
+     "kode": "6625332607-3",
+     "cpl": "66251-CPL-4",
+     "deskripsi": "Mengaplikasikan konsep teknik tenaga listrik dalam analisis dan pengembangan solusi sistem tenaga listrik.",
+     "sub_cpmk": [
+      {
+       "kode": "6625332607-3-1",
+       "deskripsi": "Mampu menjelaskan prinsip dasar kerja transformator berdasarkan hukum Faraday dan Lenz",
+       "jenis_nilai": "Tugas",
+       "bobot": 4
+      },
+      {
+       "kode": "6625332607-3-4",
+       "deskripsi": "Mampu menerapkan hukum Maxwell secara konseptual dalam sistem kelistrikan tenaga, mengidentifikasi propagasi gelombang elektromagnetik dalam proteksi sistem tenaga listrik",
+       "jenis_nilai": "Tugas",
+       "bobot": 5
+      },
+      {
+       "kode": "6625332607-3-2",
+       "deskripsi": "Mampu mengindentifikasi prinsip pembangkitan tenaga listrik dan peran medan magnetik dalam sistem pembangkitan.",
+       "jenis_nilai": "UAS",
+       "bobot": 20
+      }
+     ]
+    },
+    {
+     "kode": "6625332607-4",
+     "cpl": "66251-CPL-4",
+     "deskripsi": "Merancang dan melakukan eksperimen untuk mengukur parameter kelistrikan serta mengevaluasi performa sistem tenaga listrik.",
+     "sub_cpmk": [
+      {
+       "kode": "6625332607-4-1",
+       "deskripsi": "Mampu merancang prosedur eksperimen untuk menentukan parameter transformator",
+       "jenis_nilai": "Proyek",
+       "bobot": 55
+      },
+      {
+       "kode": "6625332607-4-3",
+       "deskripsi": "Mampu menganalisis gaya Lorentz dan interaksi medan magnet dalam komponen tenaga listrik",
+       "jenis_nilai": "UTS",
+       "bobot": 10
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kode": "6625332609",
+   "nama": "Elektronika Analog",
+   "semester": 2,
+   "sks": 3,
+   "sks_teori": 2,
+   "sks_praktik": 1,
+   "prasyarat": [
+    "Rangkaian Listrik Dasar"
+   ],
+   "konsentrasi": null,
+   "cpl": [
+    "66251-CPL-2",
+    "66251-CPL-4"
+   ],
+   "cpmk": [
+    {
+     "kode": "6625332609-1",
+     "cpl": "66251-CPL-2",
+     "deskripsi": "Memahami prinsip dasar komponen elektronika analog dan aplikasinya",
+     "sub_cpmk": [
+      {
+       "kode": "6625332609-1-1",
+       "deskripsi": "memahami prinsip dasar dan karakteristik kerja dioda sebagai penyearah, pengganda, penjepit, pembatas, dan dioda zener sebagai regulator tegangan",
+       "jenis_nilai": "UTS",
+       "bobot": 10
+      },
+      {
+       "kode": "6625332609-1-2",
+       "deskripsi": "memahami karakteristik dan cara kerja transistor sebagai saklar elektronik dan penguat sinyal",
+       "jenis_nilai": "UAS",
+       "bobot": 20
+      }
+     ]
+    },
+    {
+     "kode": "6625332609-2",
+     "cpl": "66251-CPL-4",
+     "deskripsi": "mampu mengaplikasikan komponen elektronika analog dengan merancang, mengembangkan dan menganalisis parameter dalam rangkaian elektronika analog serta dapat Melakukan pengukuran parameter dengan simulasi dengan perangkat lunak dan eksperimen perangkat keras untuk rangkaian elektronika analog",
+     "sub_cpmk": [
+      {
+       "kode": "6625332609-2-1",
+       "deskripsi": "mampu mengaplikasikan dioda sebagai penyearah, pengganda, penjepit, pembatas tegangan dan dioda zener sebagai regulator tegangan",
+       "jenis_nilai": "Partisipasi",
+       "bobot": 5
+      },
+      {
+       "kode": "6625332609-2-7",
+       "deskripsi": "mampu mengaplikasikan transistor sebagai saklar elektronik dan penguat sinyal",
+       "jenis_nilai": "Partisipasi",
+       "bobot": 5
+      }
+     ]
+    },
+    {
+     "kode": "6625332609-3",
+     "cpl": "66251-CPL-4",
+     "deskripsi": "mampu mengaplikasikan komponen elektronika analog dengan merancang, mengembangkan dan menganalisis parameter dalam rangkaian elektronika analog serta dapat Melakukan pengukuran parameter dengan simulasi dengan perangkat lunak dan eksperimen perangkat keras untuk rangkaian elektronika analog",
+     "sub_cpmk": [
+      {
+       "kode": "6625332609-3-1",
+       "deskripsi": "mampu mengaplikasikan dioda sebagai penyearah, pengganda, penjepit, pembatas tegangan dan dioda zener sebagai regulator tegangan",
+       "jenis_nilai": "Proyek",
+       "bobot": 30
+      },
+      {
+       "kode": "6625332609-3-2",
+       "deskripsi": "mampu mengaplikasikan transistor sebagai saklar elektronik dan penguat sinyal",
+       "jenis_nilai": "Proyek",
+       "bobot": 30
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kode": "6625332616",
+   "nama": "Fisika Listrik",
+   "semester": 2,
+   "sks": 3,
+   "sks_teori": 2,
+   "sks_praktik": 1,
+   "prasyarat": [
+    "Fisika Mekanika"
+   ],
+   "konsentrasi": null,
+   "cpl": [
+    "66251-CPL-2"
+   ],
+   "cpmk": [
+    {
+     "kode": "6625332616-1",
+     "cpl": "66251-CPL-2",
+     "deskripsi": "Menjelaskan konsep medan listrik, potensial listrik, dan hukum Gauss",
+     "sub_cpmk": [
+      {
+       "kode": "6625332616-1-1",
+       "deskripsi": "Menghitung medan listrik dari distribusi muatan sederhana",
+       "jenis_nilai": "Tugas",
+       "bobot": 10
+      },
+      {
+       "kode": "6625332616-1-2",
+       "deskripsi": "Menjelaskan penerapan hukum Gauss dalam sistem simetri",
+       "jenis_nilai": "Tugas",
+       "bobot": 10
+      }
+     ]
+    },
+    {
+     "kode": "6625332616-2",
+     "cpl": "66251-CPL-2",
+     "deskripsi": "Menganalisis arus listrik, hukum Ohm, dan hukum Kirchhoff dalam rangkaian listrik sederhana",
+     "sub_cpmk": [
+      {
+       "kode": "6625332616-2-1",
+       "deskripsi": "Menyusun dan menyelesaikan persamaan rangkaian menggunakan hukum Kirchhoff",
+       "jenis_nilai": "Partisipasi",
+       "bobot": 15
+      },
+      {
+       "kode": "6625332616-2-2",
+       "deskripsi": "Mampu menerapkan Hukum Kirchhoff dalam rangkaian listrik.",
+       "jenis_nilai": "UTS",
+       "bobot": 10
+      }
+     ]
+    },
+    {
+     "kode": "6625332616-3",
+     "cpl": "66251-CPL-2",
+     "deskripsi": "Menjelaskan prinsip induksi elektromagnetik dan penerapannya dalam sistem elektro",
+     "sub_cpmk": [
+      {
+       "kode": "6625332616-3-1",
+       "deskripsi": "Menjelaskan hukum Faraday dan Lenz dalam induksi elektromagnetik",
+       "jenis_nilai": "Partisipasi",
+       "bobot": 16
+      },
+      {
+       "kode": "6625332616-3-2",
+       "deskripsi": "Mampu menghitung potensial listrik dan energi potensial listrik.",
+       "jenis_nilai": "Kuis",
+       "bobot": 5
+      }
+     ]
+    },
+    {
+     "kode": "6625332616-4",
+     "cpl": "66251-CPL-2",
+     "deskripsi": "Menerapkan konsep kapasitansi dan induktansi dalam analisis rangkaian listrik",
+     "sub_cpmk": [
+      {
+       "kode": "6625332616-4-1",
+       "deskripsi": "Mampu menerapkan Hukum Biot-Savart dan Hukum Ampere untuk menghitung medan magnet.",
+       "jenis_nilai": "Partisipasi",
+       "bobot": 14
+      },
+      {
+       "kode": "6625332616-4-3",
+       "deskripsi": "Mampu menganalisis Gaya Lorentz pada muatan dan kawat berarus.",
+       "jenis_nilai": "UAS",
+       "bobot": 20
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kode": "6625332619",
+   "nama": "Jaringan Komputer",
+   "semester": 2,
+   "sks": 3,
+   "sks_teori": 2,
+   "sks_praktik": 1,
+   "prasyarat": [
+    "Dasar Telekomunikasi"
+   ],
+   "konsentrasi": null,
+   "cpl": [
+    "66251-CPL-3",
+    "66251-CPL-6"
+   ],
+   "cpmk": [
+    {
+     "kode": "6625332619-1",
+     "cpl": "66251-CPL-3",
+     "deskripsi": "Menjelaskan konsep dasar jaringan komputer dalam konteks otomasi industri",
+     "sub_cpmk": [
+      {
+       "kode": "6625332619-1-1",
+       "deskripsi": "Menjelaskan dasar jaringan komputer dan peranannya dalam otomasi industri, jaringan berbasis IP, Membangun komunikasi data antar perangkat",
+       "jenis_nilai": "Partisipasi",
+       "bobot": 10
+      }
+     ]
+    },
+    {
+     "kode": "6625332619-2",
+     "cpl": "66251-CPL-3",
+     "deskripsi": "Menganalisis model OSI, TCP/IP dan protokol yang digunakan pada sistem otomasi industri, Merancang topologi jaringan lokal untuk sistem kontrol otomatisasi",
+     "sub_cpmk": [
+      {
+       "kode": "6625332619-2-1",
+       "deskripsi": "Menganalisis model OSI dan TCP/IP, Menentukan perangkat jaringan dan media transmisi sesuai kebutuhan industri, Mendesain topologi jaringan (star, ring, mesh) untuk sistem kontrol otomatis, Melakukan troubleshooting komunikasi dalam jaringan otomasi industri",
+       "jenis_nilai": "Tugas",
+       "bobot": 20
+      },
+      {
+       "kode": "6625332619-2-2",
+       "deskripsi": "UTS (Ujian Tengah Semester)",
+       "jenis_nilai": "UTS",
+       "bobot": 10
+      }
+     ]
+    },
+    {
+     "kode": "6625332619-3",
+     "cpl": "66251-CPL-6",
+     "deskripsi": "Mahasiswa mampu mengimplementasikan komunikasi antar perangkat otomasi melalui jaringan, menyelesaikan permasalahan jaringan dan mampu menyusun dan mempresentasikan proyek akhir jaringan otomasi industri",
+     "sub_cpmk": [
+      {
+       "kode": "6625332619-3-1",
+       "deskripsi": "Mengonfigurasi perangkat jaringan (router, switch) dalam sistem kontrol, Mengintegrasikan mikrokontroler/PLC dengan jaringan IP, Menyusun laporan sistem jaringan pada proyek akhir otomasi industri, Memaparkan dan mendemonstrasikan sistem jaringan hasil proyek akhir",
+       "jenis_nilai": "Proyek",
+       "bobot": 40
+      },
+      {
+       "kode": "6625332619-3-2",
+       "deskripsi": "UAS (Ujian Akhir Semester)",
+       "jenis_nilai": "UAS",
+       "bobot": 20
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kode": "6625331621",
+   "nama": "Persamaan Diferensial",
+   "semester": 2,
+   "sks": 3,
+   "sks_teori": 3,
+   "sks_praktik": 0,
+   "prasyarat": [
+    "Kalkulus"
+   ],
+   "konsentrasi": null,
+   "cpl": [
+    "66251-CPL-2"
+   ],
+   "cpmk": [
+    {
+     "kode": "6625331621-1",
+     "cpl": "66251-CPL-2",
+     "deskripsi": "Memahami konsep dasar dan klasifikasi persamaan diferensial",
+     "sub_cpmk": [
+      {
+       "kode": "6625331621-1-1",
+       "deskripsi": "Menjelaskan jenis-jenis persamaan diferensial (orde, linearitas, homogenitas)",
+       "jenis_nilai": "Tugas",
+       "bobot": 10
+      },
+      {
+       "kode": "6625331621-1-3",
+       "deskripsi": "Mengidentifikasi bentuk umum dan solusi dasar dari persamaan diferensial orde pertama dan kedua",
+       "jenis_nilai": "Partisipasi",
+       "bobot": 15
+      }
+     ]
+    },
+    {
+     "kode": "6625331621-2",
+     "cpl": "66251-CPL-2",
+     "deskripsi": "Menyelesaikan persamaan diferensial dengan metode analitik dan numerik",
+     "sub_cpmk": [
+      {
+       "kode": "6625331621-2-1",
+       "deskripsi": "Menerapkan metode analitik seperti pemisahan variabel, integrasi faktor, dan transformasi Laplace",
+       "jenis_nilai": "Partisipasi",
+       "bobot": 15
+      },
+      {
+       "kode": "6625331621-2-2",
+       "deskripsi": "Menggunakan pendekatan numerik seperti metode Euler dan Runge-Kutta untuk menyelesaikan persamaan diferensial",
+       "jenis_nilai": "Tugas",
+       "bobot": 5
+      },
+      {
+       "kode": "6625331621-2-3",
+       "deskripsi": "Menggunakan pendekatan numerik seperti metode Euler dan Runge-Kutta untuk menyelesaikan persamaan diferensial",
+       "jenis_nilai": "UTS",
+       "bobot": 10
+      }
+     ]
+    },
+    {
+     "kode": "6625331621-3",
+     "cpl": "66251-CPL-2",
+     "deskripsi": "Mengaplikasikan persamaan diferensial dalam pemodelan sistem teknik elektro",
+     "sub_cpmk": [
+      {
+       "kode": "6625331621-3-1",
+       "deskripsi": "Memodelkan sistem fisik seperti rangkaian listrik, sistem mekanik, dan termal menggunakan persamaan diferensial",
+       "jenis_nilai": "Partisipasi",
+       "bobot": 25
+      },
+      {
+       "kode": "6625331621-3-2",
+       "deskripsi": "Menganalisis respons sistem terhadap input dan kondisi awal menggunakan solusi persamaan diferensial",
+       "jenis_nilai": "UAS",
+       "bobot": 20
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kode": "6625321601",
+   "nama": "Analisa Numerik",
+   "semester": 3,
+   "sks": 2,
+   "sks_teori": 2,
+   "sks_praktik": 0,
+   "prasyarat": [
+    "Persamaan Diferensial",
+    "Pemrograman Komputer"
+   ],
+   "konsentrasi": null,
+   "cpl": [
+    "66251-CPL-2",
+    "66251-CPL-5"
+   ],
+   "cpmk": [
+    {
+     "kode": "6625321601-1",
+     "cpl": "66251-CPL-2",
+     "deskripsi": "memahami konsep dasar analisis numerik dan perannya dalam penyelesaian masalah teknik.",
+     "sub_cpmk": [
+      {
+       "kode": "6625321601-1-1",
+       "deskripsi": "memahami konsep dasar analisis numerik dan perannya dalam masalah error",
+       "jenis_nilai": "Partisipasi",
+       "bobot": 5
+      },
+      {
+       "kode": "6625321601-1-2",
+       "deskripsi": "memahami konsep dasar analisis numerik dan perannya dalam penyelesaian masalah sistem persamaan linear, akar persamaan dan curve fitting",
+       "jenis_nilai": "Partisipasi",
+       "bobot": 35
+      },
+      {
+       "kode": "6625321601-1-5",
+       "deskripsi": "memahami konsep dasar analisis numerik dan perannya dalam penyelesaian masalah integrasi numerik dan persamaan diferensial",
+       "jenis_nilai": "Partisipasi",
+       "bobot": 30
+      }
+     ]
+    },
+    {
+     "kode": "6625321601-2",
+     "cpl": "66251-CPL-5",
+     "deskripsi": "menerapkan matematika, sains, dan prinsip rekayasa (engineering principles) untuk menyelesaikan masalah teknik dengan analisa numerik dan mampu menerapkan perangkat lunak untuk perhitungan dan penyelesaian masalah teknik",
+     "sub_cpmk": [
+      {
+       "kode": "6625321601-2-1",
+       "deskripsi": "menerapkan matematika, sains, dan prinsip rekayasa (engineering principles) untuk menyelesaikan masalah sistem persamaan linear, akar persamaan, dan curve fitting dengan metode analisa numerik.",
+       "jenis_nilai": "UTS",
+       "bobot": 10
+      },
+      {
+       "kode": "6625321601-2-8",
+       "deskripsi": "menerapkan matematika, sains, dan prinsip rekayasa (engineering principles) untuk menyelesaikan masalah curve fitting dan persamaan diferensial dengan metode numerik",
+       "jenis_nilai": "UAS",
+       "bobot": 20
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kode": "6625331635",
+   "nama": "Analisa Vektor",
+   "semester": 3,
+   "sks": 3,
+   "sks_teori": 3,
+   "sks_praktik": 0,
+   "prasyarat": [
+    "Persamaan Diferensial"
+   ],
+   "konsentrasi": null,
+   "cpl": [
+    "66251-CPL-2",
+    "66251-CPL-10"
+   ],
+   "cpmk": [
+    {
+     "kode": "6625331635-1",
+     "cpl": "66251-CPL-2",
+     "deskripsi": "Memahami konsep dasar dan operasi vektor dalam ruang tiga dimensi",
+     "sub_cpmk": [
+      {
+       "kode": "6625331635-1-1",
+       "deskripsi": "Menjelaskan sistem koordinat dan representasi vektor dalam ruang tiga dimensi",
+       "jenis_nilai": "Tugas",
+       "bobot": 5
+      },
+      {
+       "kode": "6625331635-1-2",
+       "deskripsi": "Menerapkan operasi dasar vektor seperti penjumlahan, perkalian skalar, dan silang dalam konteks teknik elektro",
+       "jenis_nilai": "Partisipasi",
+       "bobot": 10
+      }
+     ]
+    },
+    {
+     "kode": "6625331635-2",
+     "cpl": "66251-CPL-2",
+     "deskripsi": "Menganalisis fungsi dan medan vektor dalam aplikasi teknik",
+     "sub_cpmk": [
+      {
+       "kode": "6625331635-2-1",
+       "deskripsi": "Menganalisis fungsi vektor, medan vektor, serta garis dan permukaan level",
+       "jenis_nilai": "Partisipasi",
+       "bobot": 20
+      },
+      {
+       "kode": "6625331635-2-2",
+       "deskripsi": "Menggunakan kalkulus vektor (gradien, divergensi, rotasi) untuk memahami fenomena fisik dalam sistem kelistrikan dan elektromagnetika",
+       "jenis_nilai": "UAS",
+       "bobot": 10
+      }
+     ]
+    },
+    {
+     "kode": "6625331635-3",
+     "cpl": "66251-CPL-2",
+     "deskripsi": "Mengaplikasikan integral vektor dalam pemodelan dan simulasi teknik elektro",
+     "sub_cpmk": [
+      {
+       "kode": "6625331635-3-1",
+       "deskripsi": "Menyelesaikan integral garis dan permukaan serta menginterpretasikan hasilnya secara fisik",
+       "jenis_nilai": "Tugas",
+       "bobot": 10
+      },
+      {
+       "kode": "6625331635-3-2",
+       "deskripsi": "Mengintegrasikan prinsip analisis vektor dalam pemodelan dan simulasi sistem berbasis medan",
+       "jenis_nilai": "Partisipasi",
+       "bobot": 25
+      },
+      {
+       "kode": "6625331635-3-3",
+       "deskripsi": "Mengintegrasikan prinsip analisis vektor dalam pemodelan dan simulasi sistem berbasis medan",
+       "jenis_nilai": "UAS",
+       "bobot": 20
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kode": "6625332611",
+   "nama": "Elektronika Digital",
+   "semester": 3,
+   "sks": 3,
+   "sks_teori": 2,
+   "sks_praktik": 1,
+   "prasyarat": [],
+   "konsentrasi": null,
+   "cpl": [
+    "66251-CPL-2",
+    "66251-CPL-4"
+   ],
+   "cpmk": [
+    {
+     "kode": "6625332611-1",
+     "cpl": "66251-CPL-2",
+     "deskripsi": "Memahami prinsip dasar sistem bilangan, gerbang logika, dan operasi dasar dalam elektronika digital.",
+     "sub_cpmk": [
+      {
+       "kode": "6625332611-1-2",
+       "deskripsi": "Mengidentifikasi fungsi dasar gerbang logika (AND, OR, NOT, NAND, NOR, XOR, XNOR).",
+       "jenis_nilai": "Tugas",
+       "bobot": 10
+      },
+      {
+       "kode": "6625332611-1-8",
+       "deskripsi": "Menganalisis operasi dasar elektronika digital seperti penjumlahan biner, pengkodean, dan decoding.",
+       "jenis_nilai": "Proyek",
+       "bobot": 15
+      }
+     ]
+    },
+    {
+     "kode": "6625332611-2",
+     "cpl": "66251-CPL-4",
+     "deskripsi": "Melakukan eksperimen dan pengukuran untuk mengevaluasi performa rangkaian digital menggunakan simulator atau perangkat keras.",
+     "sub_cpmk": [
+      {
+       "kode": "6625332611-2-1",
+       "deskripsi": "Mampu mengimplementasikan rangkaian digital dalam bentu perangkat keras atau simulasi",
+       "jenis_nilai": "Proyek",
+       "bobot": 20
+      },
+      {
+       "kode": "6625332611-2-2",
+       "deskripsi": "Mampu mengimplementasikan rangkaian digital dalam bentu perangkat keras atau simulasi",
+       "jenis_nilai": "UTS",
+       "bobot": 10
+      }
+     ]
+    },
+    {
+     "kode": "6625332611-3",
+     "cpl": "66251-CPL-4",
+     "deskripsi": "Merancang dan mengimplementasikan rangkaian elektronika digital menggunakan gerbang logika, flip-flop, register, dan counter.",
+     "sub_cpmk": [
+      {
+       "kode": "6625332611-3-1",
+       "deskripsi": "menggunakan metode penyusunan sistem digital menggunakan teknik perancangan sistem digital seperti Peta Karnaugh",
+       "jenis_nilai": "Tugas",
+       "bobot": 5
+      },
+      {
+       "kode": "6625332611-3-2",
+       "deskripsi": "merancang rangkaian kombinasional dan sekuensial",
+       "jenis_nilai": "Proyek",
+       "bobot": 20
+      },
+      {
+       "kode": "6625332611-3-4",
+       "deskripsi": "merancang rangkaian kombinasional dan sekuensial",
+       "jenis_nilai": "UAS",
+       "bobot": 20
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kode": "6625331617",
+   "nama": "Fisika Modern",
+   "semester": 3,
+   "sks": 3,
+   "sks_teori": 3,
+   "sks_praktik": 0,
+   "prasyarat": [
+    "Fisika Listrik"
+   ],
+   "konsentrasi": null,
+   "cpl": [
+    "66251-CPL-2"
+   ],
+   "cpmk": [
+    {
+     "kode": "6625331617-2",
+     "cpl": "66251-CPL-2",
+     "deskripsi": "Pemahaman Konsep Dasar Fisika Modern  Mahasiswa mampu memahami konsep-konsep dasar fisika modern dan relevansinya terhadap teknik elektro.",
+     "sub_cpmk": [
+      {
+       "kode": "6625331617-2-1",
+       "deskripsi": "Mahasiswa dapat menjelaskan teori kuantum dasar seperti efek fotolistrik, dualisme gelombang-partikel, dan kaitannya dengan karakteristik bahan semikonduktor.",
+       "jenis_nilai": "Tugas",
+       "bobot": 10
+      },
+      {
+       "kode": "6625331617-2-2",
+       "deskripsi": "Mahasiswa dapat menggambarkan konsep relativitas dasar (khususnya relativitas khusus) dan implikasinya pada teknologi presisi tinggi (sensor, GPS, dan sistem komunikasi).",
+       "jenis_nilai": "Partisipasi",
+       "bobot": 15
+      }
+     ]
+    },
+    {
+     "kode": "6625331617-3",
+     "cpl": "66251-CPL-2",
+     "deskripsi": "Analisis dan Perhitungan Sistem Berbasis Fisika Modern : Mahasiswa mampu menganalisis dan melakukan perhitungan berdasarkan prinsip fisika modern untuk mendukung penerapan dalam teknik elektro.",
+     "sub_cpmk": [
+      {
+       "kode": "6625331617-3-2",
+       "deskripsi": "Mahasiswa dapat menghitung energi elektron, tingkat energi dalam atom, atau band gap semikonduktor menggunakan persamaan fisika modern (Planck, Schrödinger, dsb.).",
+       "jenis_nilai": "UTS",
+       "bobot": 10
+      },
+      {
+       "kode": "6625331617-3-3",
+       "deskripsi": "Mahasiswa dapat menganalisis interaksi foton-elektron dalam perangkat elektronik atau optoelektronik (LED, laser, fotodioda, sel surya).",
+       "jenis_nilai": "Kuis",
+       "bobot": 10
+      }
+     ]
+    },
+    {
+     "kode": "6625331617-4",
+     "cpl": "66251-CPL-2",
+     "deskripsi": "Penerapan Fisika Modern pada Sistem Teknik Elektro  Mahasiswa mampu merancang atau mengevaluasi sistem teknik elektro yang memanfaatkan prinsip-prinsip fisika modern.",
+     "sub_cpmk": [
+      {
+       "kode": "6625331617-4-1",
+       "deskripsi": "Mahasiswa dapat merancang simulasi atau eksperimen sederhana untuk menguji sifat bahan semikonduktor atau efek kuantum dalam perangkat elektronik.",
+       "jenis_nilai": "Proyek",
+       "bobot": 35
+      },
+      {
+       "kode": "6625331617-4-5",
+       "deskripsi": "Mahasiswa dapat mengevaluasi kinerja perangkat berbasis fisika modern (sensor optik, laser, atau material nano) berdasarkan hasil pengujian atau data simulasi.",
+       "jenis_nilai": "UAS",
+       "bobot": 20
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kode": "6625332639",
+   "nama": "Pemrograman Komputer",
+   "semester": 3,
+   "sks": 3,
+   "sks_teori": 2,
+   "sks_praktik": 1,
+   "prasyarat": [
+    "Teknologi Informasi"
+   ],
+   "konsentrasi": null,
+   "cpl": [
+    "66251-CPL-3",
+    "66251-CPL-6"
+   ],
+   "cpmk": [
+    {
+     "kode": "6625332639-1",
+     "cpl": "66251-CPL-3",
+     "deskripsi": "Memahami Konsep Dasar Pemrograman Komputer",
+     "sub_cpmk": [
+      {
+       "kode": "6625332639-1-1",
+       "deskripsi": "Menjelaskan tipe data, variabel, operator, dan struktur kontrol dalam pemrograman dan konsep logika algoritma dan struktur data sederhana (array, list).",
+       "jenis_nilai": "Tugas",
+       "bobot": 5
+      },
+      {
+       "kode": "6625332639-1-2",
+       "deskripsi": "membuat dan menyusun program sederhana denganmelibatkan fungsi, variable, tipe data, dengan struktur algoritma",
+       "jenis_nilai": "Proyek",
+       "bobot": 15
+      }
+     ]
+    },
+    {
+     "kode": "6625332639-2",
+     "cpl": "66251-CPL-3",
+     "deskripsi": "Mengintegrasikan Pemrograman dengan Perangkat Elektronik Otomasi",
+     "sub_cpmk": [
+      {
+       "kode": "6625332639-2-2",
+       "deskripsi": "Menghubungkan program dengan perangkat mikroprosesor/mikrokontroler (seperti Arduino atau Raspberry Pi) untuk Membaca data dari sensor dan mengolahnya dalam program untuk pengambilan keputusan otomatis.",
+       "jenis_nilai": "Tugas",
+       "bobot": 10
+      },
+      {
+       "kode": "6625332639-2-3",
+       "deskripsi": "Mengimplementasikan komunikasi antar perangkat menggunakan protokol standar (misalnya UART, SPI, I2C).",
+       "jenis_nilai": "Proyek",
+       "bobot": 20
+      }
+     ]
+    },
+    {
+     "kode": "6625332639-3",
+     "cpl": "66251-CPL-6",
+     "deskripsi": "Mengimplementasikan Kode Program Dasar untuk Sistem Otomasi",
+     "sub_cpmk": [
+      {
+       "kode": "6625332639-3-3",
+       "deskripsi": "Menjalankan simulasi sistem otomatis sederhana menggunakan software terkait (misalnya PLC simulator atau Arduino IDE)",
+       "jenis_nilai": "Tugas",
+       "bobot": 10
+      },
+      {
+       "kode": "6625332639-3-1",
+       "deskripsi": "Membuat program dasar menggunakan bahasa pemrograman yang umum digunakan (misalnya Python, C, atau Ladder Logic) dan Menghubungkan pemrograman dengan sensor dan aktuator sederhana.",
+       "jenis_nilai": "UAS",
+       "bobot": 20
+      },
+      {
+       "kode": "6625332639-3-4",
+       "deskripsi": "Menjalankan simulasi sistem otomatis sederhana menggunakan software terkait (misalnya PLC simulator atau Arduino IDE)",
+       "jenis_nilai": "Proyek",
+       "bobot": 20
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kode": "6625332650",
+   "nama": "Perancangan Sistem Analog",
+   "semester": 3,
+   "sks": 3,
+   "sks_teori": 2,
+   "sks_praktik": 1,
+   "prasyarat": [
+    "Elektronika Analog",
+    "Elektronika Daya",
+    "Material Teknik Elektro",
+    "Aljabar Linear"
+   ],
+   "konsentrasi": null,
+   "cpl": [
+    "66251-CPL-4",
+    "66251-CPL-5"
+   ],
+   "cpmk": [
+    {
+     "kode": "6625332650-1",
+     "cpl": "66251-CPL-2",
+     "deskripsi": "Memahami konsep dasar sistem analog.",
+     "sub_cpmk": [
+      {
+       "kode": "6625332650-1-1",
+       "deskripsi": "Memahami konsep dasar sistem analog khususnya untuk komponen OPAMP",
+       "jenis_nilai": "Partisipasi",
+       "bobot": 5
+      }
+     ]
+    },
+    {
+     "kode": "6625332650-2",
+     "cpl": "66251-CPL-2",
+     "deskripsi": "Menganalisis karakteristik dan performa rangkaian analog, mengidentifikasi, menyelesaikan permasalahhan teknis dan mensimulasikan rangkaian sistem analog",
+     "sub_cpmk": [
+      {
+       "kode": "6625332650-2-1",
+       "deskripsi": "Menganalisis karakteristik dan performa rangkaian analog comparator, penguat inverting dan non inverting, penguat penjumlah dan pengurang, penguat instrumentasi",
+       "jenis_nilai": "UTS",
+       "bobot": 10
+      },
+      {
+       "kode": "6625332650-2-8",
+       "deskripsi": "Menganalisis karakteristik dan performa rangkaian analog penapis / filter",
+       "jenis_nilai": "UAS",
+       "bobot": 20
+      }
+     ]
+    },
+    {
+     "kode": "6625332650-3",
+     "cpl": "66251-CPL-4",
+     "deskripsi": "Melakukan eksperimen dan pengujian terhadap rangkaian analog dengan menginterpretasikan hasil pengukuran menggunakan osiloskop, multimeter, dan analisis frekuensi.",
+     "sub_cpmk": [
+      {
+       "kode": "6625332650-3-1",
+       "deskripsi": "melakukan eksperimen dan pengujian perangkat keras rangkaian analog comparator, penguat inverting dan non inverting, penguat penjumlah dan pengurang, penguat instrumentasi dengan menginterpretasikan hasil pengukuran menggunakan osiloskop, multimeter, dan analisis frekuensi.",
+       "jenis_nilai": "Proyek",
+       "bobot": 40
+      },
+      {
+       "kode": "6625332650-3-7",
+       "deskripsi": "melakukan eksperimen dan pengujian perangkat keras rangkaian analog penapis / filter dengan menginterpretasikan hasil pengukuran menggunakan osiloskop, multimeter, dan analisis frekuensi.",
+       "jenis_nilai": "UAS",
+       "bobot": 25
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kode": "6625431653",
+   "nama": "Probabilitas Statistik",
+   "semester": 3,
+   "sks": 3,
+   "sks_teori": 3,
+   "sks_praktik": 0,
+   "prasyarat": [],
+   "konsentrasi": null,
+   "cpl": [
+    "66251-CPL-2"
+   ],
+   "cpmk": [
+    {
+     "kode": "6625431653-1",
+     "cpl": "66251-CPL-2",
+     "deskripsi": "Memahami konsep dasar probabilitas, distribusi probabilitas diskrit dan kontinu, serta hukum probabilitas dalam teknik.",
+     "sub_cpmk": [
+      {
+       "kode": "6625431653-1-1",
+       "deskripsi": "Mampu menerapkan hukum probabilitas dasar dan probabilitas bersyarat (Teorema Bayes) pada kasus teknik.",
+       "jenis_nilai": "Partisipasi",
+       "bobot": 7
+      },
+      {
+       "kode": "6625431653-1-3",
+       "deskripsi": "Mampu membedakan dan menghitung probabilitas menggunakan variabel acak diskrit dan kontinu.",
+       "jenis_nilai": "Partisipasi",
+       "bobot": 10
+      }
+     ]
+    },
+    {
+     "kode": "6625431653-2",
+     "cpl": "66251-CPL-2",
+     "deskripsi": "Menganalisis data menggunakan teknik estimasi parameter, uji hipotesis, dan analisis regresi sederhana dalam aplikasi teknik.",
+     "sub_cpmk": [
+      {
+       "kode": "6625431653-2-1",
+       "deskripsi": "Mampu melakukan uji hipotesis untuk membandingkan performa dua proses atau metode.",
+       "jenis_nilai": "Partisipasi",
+       "bobot": 10
+      },
+      {
+       "kode": "6625431653-2-2",
+       "deskripsi": "Mampu melakukan uji hipotesis untuk membandingkan performa dua proses atau metode.",
+       "jenis_nilai": "Tugas",
+       "bobot": 5
+      }
+     ]
+    },
+    {
+     "kode": "6625431653-3",
+     "cpl": "66251-CPL-2",
+     "deskripsi": "Menggunakan alat bantu komputasi atau software statistik dalam analisis data teknik.",
+     "sub_cpmk": [
+      {
+       "kode": "6625431653-3-1",
+       "deskripsi": "Mampu menggunakan spreadsheet (misal: Excel) untuk analisis statistik dasar dan visualisasi data.",
+       "jenis_nilai": "Partisipasi",
+       "bobot": 10
+      },
+      {
+       "kode": "6625431653-3-3",
+       "deskripsi": "Mampu menggunakan software statistik (misal: MATLAB, Minitab, atau Python) untuk melakukan uji hipotesis dan regresi.",
+       "jenis_nilai": "Partisipasi",
+       "bobot": 10
+      }
+     ]
+    },
+    {
+     "kode": "6625431653-4",
+     "cpl": "66251-CPL-2",
+     "deskripsi": "Menggunakan metode statistik deskriptif untuk menganalisis data teknik, termasuk ukuran pemusatan dan penyebaran.",
+     "sub_cpmk": [
+      {
+       "kode": "6625431653-4-1",
+       "deskripsi": "Mampu menghitung mean, median, modus, varians, dan standar deviasi dari set data pengukuran.",
+       "jenis_nilai": "Partisipasi",
+       "bobot": 18
+      },
+      {
+       "kode": "6625431653-4-4",
+       "deskripsi": "Mampu membuat dan menginterpretasikan sajian data visual seperti histogram dan boxplot.",
+       "jenis_nilai": "UTS",
+       "bobot": 10
+      }
+     ]
+    },
+    {
+     "kode": "6625431653-5",
+     "cpl": "66251-CPL-2",
+     "deskripsi": "Mengidentifikasi dan menerapkan distribusi probabilitas umum dalam permasalahan teknik, seperti distribusi normal, eksponensial, dan Poisson.",
+     "sub_cpmk": [
+      {
+       "kode": "6625431653-5-1",
+       "deskripsi": "Mampu menerapkan distribusi eksponensial untuk analisis keandalan (waktu antar kegagalan komponen).",
+       "jenis_nilai": "UAS",
+       "bobot": 20
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kode": "6625332610",
+   "nama": "Elektronika Daya",
+   "semester": 4,
+   "sks": 3,
+   "sks_teori": 2,
+   "sks_praktik": 1,
+   "prasyarat": [],
+   "konsentrasi": null,
+   "cpl": [
+    "66251-CPL-2",
+    "66251-CPL-4"
+   ],
+   "cpmk": [
+    {
+     "kode": "6625332610-1",
+     "cpl": "66251-CPL-2",
+     "deskripsi": "Memahami prinsip dasar komponen elektronika daya dan aplikasinya",
+     "sub_cpmk": [
+      {
+       "kode": "6625332610-1-1",
+       "deskripsi": "memahami prinsip dasar dan karakteristik komponen dioda, SCR, TRIAC, GTO dan aplikasinya",
+       "jenis_nilai": "UTS",
+       "bobot": 10
+      },
+      {
+       "kode": "6625332610-1-6",
+       "deskripsi": "memahami prinsip dasar dan karakteristik semi konduktor dalam aplikasi DC to DC Converter",
+       "jenis_nilai": "UAS",
+       "bobot": 20
+      }
+     ]
+    },
+    {
+     "kode": "6625332610-2",
+     "cpl": "66251-CPL-4",
+     "deskripsi": "Merancang sistem elektronika daya untuk aplikasi .",
+     "sub_cpmk": [
+      {
+       "kode": "6625332610-2-1",
+       "deskripsi": "merancang sistem pengendalian tegangan DC menggunakan komponen Thytristor /TRIAC untuk aplikasi pengendalian tegangan AC",
+       "jenis_nilai": "Proyek",
+       "bobot": 40
+      },
+      {
+       "kode": "6625332610-2-8",
+       "deskripsi": "merancang DC to DC converter menggunakan transistor (Mosfet)",
+       "jenis_nilai": "Proyek",
+       "bobot": 30
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kode": "6625331618",
+   "nama": "Isyarat dan Sistem",
+   "semester": 4,
+   "sks": 3,
+   "sks_teori": 2,
+   "sks_praktik": 0,
+   "prasyarat": [
+    "Variabel Kompleks",
+    "Pemrograman Komputer"
+   ],
+   "konsentrasi": null,
+   "cpl": [
+    "66251-CPL-2",
+    "66251-CPL-6"
+   ],
+   "cpmk": [
+    {
+     "kode": "6625331618-1",
+     "cpl": "66251-CPL-2",
+     "deskripsi": "Memahami konsep dasar sistem linear, termasuk representasi dalam bentuk persamaan diferensial, fungsi transfer, dan representasi ruang keadaan.",
+     "sub_cpmk": [
+      {
+       "kode": "6625331618-1-1",
+       "deskripsi": "Menjelaskan karakteristik sistem linear Menguraikan representasi sistem linear dalam bentuk persamaan diferensial dan  Menjelaskan konsep fungsi transfer dan penggunaannya dalam analisis sistem.",
+       "jenis_nilai": "Tugas",
+       "bobot": 5
+      }
+     ]
+    },
+    {
+     "kode": "6625331618-2",
+     "cpl": "66251-CPL-2",
+     "deskripsi": "Merancang sistem kendali berbasis sistem linear untuk aplikasi dalam sistem teknik, termasuk kompensasi dan perancangan filter.",
+     "sub_cpmk": [
+      {
+       "kode": "6625331618-2-1",
+       "deskripsi": "Merancang sistem kendali berbasis model fungsi transfer dan ruang keadaan dan filter linear untuk aplikasi teknik seperti pengolahan sinyal dan kontrol.",
+       "jenis_nilai": "Proyek",
+       "bobot": 20
+      },
+      {
+       "kode": "6625331618-2-4",
+       "deskripsi": "Merancang filter linear untuk aplikasi teknik seperti pengolahan sinyal dan kontrol.",
+       "jenis_nilai": "UTS",
+       "bobot": 10
+      }
+     ]
+    },
+    {
+     "kode": "6625331618-3",
+     "cpl": "66251-CPL-6",
+     "deskripsi": "Menerapkan teknik numerik dan perangkat lunak seperti MATLAB dalam simulasi sistem linear untuk validasi desain.",
+     "sub_cpmk": [
+      {
+       "kode": "6625331618-3-1",
+       "deskripsi": "Menggunakan MATLAB untuk memodelkan dan mensimulasikan sistem linear dan  metode numerik untuk menyelesaikan persamaan diferensial sistem linear.",
+       "jenis_nilai": "Proyek",
+       "bobot": 20
+      }
+     ]
+    },
+    {
+     "kode": "6625331618-4",
+     "cpl": "66251-CPL-6",
+     "deskripsi": "Menganalisis kestabilan dan respons sistem linear menggunakan metode aljabar dan teknik grafis seperti diagram Bode dan Nyquist.",
+     "sub_cpmk": [
+      {
+       "kode": "6625331618-4-1",
+       "deskripsi": "Menganalisis kestabilan sistem linear menggunakan kriteria aljabar seperti akar karakteristik menggunakan alat bantu software ( matlab/ python )",
+       "jenis_nilai": "Proyek",
+       "bobot": 20
+      },
+      {
+       "kode": "6625331618-4-2",
+       "deskripsi": "Menginterpretasikan diagram Bode untuk menilai respons frekuensi sistem dan Menggunakan diagram Nyquist untuk mengevaluasi margin kestabilan dan performa sistem.",
+       "jenis_nilai": "Tugas",
+       "bobot": 5
+      }
+     ]
+    },
+    {
+     "kode": "6625331618-5",
+     "cpl": "66251-CPL-6",
+     "deskripsi": "Menggunakan transformasi Laplace dan Z untuk menganalisis dan menyelesaikan model sistem linear dalam domain waktu dan frekuensi.",
+     "sub_cpmk": [
+      {
+       "kode": "6625331618-5-1",
+       "deskripsi": "Menerapkan transformasi Laplace untuk menyelesaikan model sistem dalam domain waktu dan Menggunakan transformasi Z untuk analisis sistem diskrit dalam domain frekuensi.",
+       "jenis_nilai": "UAS",
+       "bobot": 20
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kode": "6625232625",
+   "nama": "Komunikasi Data",
+   "semester": 4,
+   "sks": 3,
+   "sks_teori": 2,
+   "sks_praktik": 1,
+   "prasyarat": [
+    "Dasar Telekomunikasi",
+    "Pemrograman Komputer"
+   ],
+   "konsentrasi": null,
+   "cpl": [
+    "66251-CPL-8",
+    "66251-CPL-12"
+   ],
+   "cpmk": [
+    {
+     "kode": "6625232625-1",
+     "cpl": "66251-CPL-8",
+     "deskripsi": "Mahasiswa mampu mengevaluasi performa jaringan komunikasi data pada sistem otomasi dan IoT berdasarkan kualitas layanan.",
+     "sub_cpmk": [
+      {
+       "kode": "6625232625-1-1",
+       "deskripsi": "Mahasiswa dapat mengukur parameter performa jaringan seperti throughput, latency, packet loss, dan reliability, serta menganalisis kesesuaian protokol yang digunakan.",
+       "jenis_nilai": "Tugas",
+       "bobot": 10
+      }
+     ]
+    },
+    {
+     "kode": "6625232625-2",
+     "cpl": "66251-CPL-8",
+     "deskripsi": "Mahasiswa mampu merancang dan mengkonfigurasi perangkat jaringan untuk komunikasi data industri dan IoT.",
+     "sub_cpmk": [
+      {
+       "kode": "6625232625-2-1",
+       "deskripsi": "Mahasiswa dapat mengatur alamat IP, subnet, routing sederhana, dan konfigurasi perangkat (PLC, sensor, gateway IoT) agar komunikasi antar perangkat berjalan stabil menggunakan protokol yang dipilih.",
+       "jenis_nilai": "Proyek",
+       "bobot": 30
+      },
+      {
+       "kode": "6625232625-2-2",
+       "deskripsi": "Mahasiswa dapat mengatur alamat IP, subnet, routing sederhana, dan konfigurasi perangkat (PLC, sensor, gateway IoT) agar komunikasi antar perangkat berjalan stabil menggunakan protokol yang dipilih.",
+       "jenis_nilai": "UTS",
+       "bobot": 10
+      }
+     ]
+    },
+    {
+     "kode": "6625232625-3",
+     "cpl": "66251-CPL-12",
+     "deskripsi": "Mahasiswa mampu mengoperasikan dan memelihara jaringan komunikasi data serta melakukan troubleshooting protokol komunikasi industri dan IoT.",
+     "sub_cpmk": [
+      {
+       "kode": "6625232625-3-1",
+       "deskripsi": "Mahasiswa dapat melakukan monitoring trafik data, mengidentifikasi masalah koneksi atau protokol, dan memperbaiki konfigurasi jaringan untuk memastikan komunikasi data berjalan optimal.",
+       "jenis_nilai": "Proyek",
+       "bobot": 30
+      },
+      {
+       "kode": "6625232625-3-3",
+       "deskripsi": "Mahasiswa dapat melakukan monitoring trafik data, mengidentifikasi masalah koneksi atau protokol, dan memperbaiki konfigurasi jaringan untuk memastikan komunikasi data berjalan optimal.",
+       "jenis_nilai": "UAS",
+       "bobot": 20
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kode": "6625331634",
+   "nama": "Matematika Diskrit",
+   "semester": 4,
+   "sks": 3,
+   "sks_teori": 3,
+   "sks_praktik": 0,
+   "prasyarat": [
+    "Persamaan Diferensial"
+   ],
+   "konsentrasi": null,
+   "cpl": [
+    "66251-CPL-2"
+   ],
+   "cpmk": [
+    {
+     "kode": "6625331634-1",
+     "cpl": "66251-CPL-2",
+     "deskripsi": "Mampu menerapkan konsep dasar logika dan aljabar Boolean untuk menganalisis dan merancang rangkaian digital sederhana.",
+     "sub_cpmk": [
+      {
+       "kode": "6625331634-1-1",
+       "deskripsi": "Mahasiswa mampu mengaplikasikan prinsip-prinsip logika dalam memodelkan argumen dan proposisi",
+       "jenis_nilai": "Kuis",
+       "bobot": 5
+      },
+      {
+       "kode": "6625331634-1-2",
+       "deskripsi": "Mahasiswa mampu menggunakan Aljabar Boolean untuk menyederhanakan ekspresi dan fungsi Boolean",
+       "jenis_nilai": "Tugas",
+       "bobot": 5
+      }
+     ]
+    },
+    {
+     "kode": "6625331634-2",
+     "cpl": "66251-CPL-2",
+     "deskripsi": "Mampu mengaplikasikan konsep himpunan, relasi, fungsi, dan kombinatorial untuk memodelkan dan menyelesaikan masalah di  bidang teknik elektro.",
+     "sub_cpmk": [
+      {
+       "kode": "6625331634-2-1",
+       "deskripsi": "Mahasiswa mampu memodelkan data menggunakan himpunan, relasi, dan fungsi",
+       "jenis_nilai": "UTS",
+       "bobot": 10
+      },
+      {
+       "kode": "6625331634-2-2",
+       "deskripsi": "Mahasiswa mampu menerapkan prinsip-prinsip permutasi dan kombinasi untuk menyelesaikan masalah penghitungan dan probabilitas  diskrit",
+       "jenis_nilai": "Tugas",
+       "bobot": 5
+      }
+     ]
+    },
+    {
+     "kode": "6625331634-3",
+     "cpl": "66251-CPL-2",
+     "deskripsi": "Mampu mengaplikasikan konsep teori graf, pohon, dan analisis algoritma untuk menyelesaikan masalah-masalah kompleks dalam  teknik elektro.",
+     "sub_cpmk": [
+      {
+       "kode": "6625331634-3-1",
+       "deskripsi": "Mahasiswa mampu memodelkan permasalahan dengan graf dan pohon, serta menganalisis lintasan terpendek",
+       "jenis_nilai": "UAS",
+       "bobot": 20
+      },
+      {
+       "kode": "6625331634-3-2",
+       "deskripsi": "Mahasiswa mampu menganalisis kompleksitas waktu dan ruang dari suatu algoritma",
+       "jenis_nilai": "Partisipasi",
+       "bobot": 10
+      },
+      {
+       "kode": "6625331634-3-3",
+       "deskripsi": "Mahasiswa mampu menerapkan konsep pohon, seperti pohon pencarian dan traversals, untuk representasi data",
+       "jenis_nilai": "Proyek",
+       "bobot": 45
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kode": "6625131657",
+   "nama": "Sistem Instrumentasi",
+   "semester": 4,
+   "sks": 3,
+   "sks_teori": 2,
+   "sks_praktik": 1,
+   "prasyarat": [
+    "Fisika Modern"
+   ],
+   "konsentrasi": null,
+   "cpl": [
+    "66251-CPL-3",
+    "66251-CPL-4"
+   ],
+   "cpmk": [
+    {
+     "kode": "6625131657-1",
+     "cpl": "66251-CPL-3",
+     "deskripsi": "Mahasiswa mengenal gambar instrument dari sebuah sistem instrumentasi",
+     "sub_cpmk": [
+      {
+       "kode": "6625131657-1-1",
+       "deskripsi": "Mampu mengidentifikasi simbol-simbol standar instrumentasi (berdasarkan standar ISA S5.1) pada sebuah P&ID (Piping & Instrumentation Diagram).",
+       "jenis_nilai": "Tugas",
+       "bobot": 6
+      },
+      {
+       "kode": "6625131657-1-2",
+       "deskripsi": "Mampu mengartikan tag number instrumen untuk mengetahui fungsi dan lokasinya.",
+       "jenis_nilai": "Tugas",
+       "bobot": 6
+      }
+     ]
+    },
+    {
+     "kode": "6625131657-2",
+     "cpl": "66251-CPL-3",
+     "deskripsi": "memahami elemen dasar sistem instrumentasi",
+     "sub_cpmk": [
+      {
+       "kode": "6625131657-2-1",
+       "deskripsi": "Mampu menggambarkan dan menjelaskan blok diagram fungsional dari sebuah loop kontrol instrumentasi (elemen sensor, transmiter, kontroler, dan elemen kontrol akhir).",
+       "jenis_nilai": "Proyek",
+       "bobot": 30
+      }
+     ]
+    },
+    {
+     "kode": "6625131657-3",
+     "cpl": "66251-CPL-3",
+     "deskripsi": "memahami karakteristik pengukuran dalam sebuah sistem instrumentasi",
+     "sub_cpmk": [
+      {
+       "kode": "6625131657-3-1",
+       "deskripsi": "Mampu menjelaskan dan membedakan karakteristik statis (akurasi, presisi, resolusi, sensitivitas) dan dinamis (waktu respon) sebuah instrumen.",
+       "jenis_nilai": "Tugas",
+       "bobot": 5
+      },
+      {
+       "kode": "6625131657-3-2",
+       "deskripsi": "Mampu menginterpretasikan spesifikasi dari datasheet instrumen industri.",
+       "jenis_nilai": "UTS",
+       "bobot": 10
+      }
+     ]
+    },
+    {
+     "kode": "6625131657-4",
+     "cpl": "66251-CPL-3",
+     "deskripsi": "mengklasifikasikan jenis-jenis sensor yang biasa digunakan dalam industri",
+     "sub_cpmk": [
+      {
+       "kode": "6625131657-4-1",
+       "deskripsi": "Mampu membandingkan prinsip kerja, kelebihan, dan kekurangan dari berbagai jenis sensor industri (suhu, tekanan, level, aliran).",
+       "jenis_nilai": "Proyek",
+       "bobot": 23
+      },
+      {
+       "kode": "6625131657-4-4",
+       "deskripsi": "Mampu memilih jenis sensor yang paling tepat untuk suatu aplikasi otomasi industri dengan justifikasi teknis.",
+       "jenis_nilai": "UAS",
+       "bobot": 20
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kode": "6625131660",
+   "nama": "Transmisi dan Distribusi",
+   "semester": 4,
+   "sks": 3,
+   "sks_teori": 2,
+   "sks_praktik": 1,
+   "prasyarat": [
+    "Dasar Teknik Tenaga Listrik"
+   ],
+   "konsentrasi": null,
+   "cpl": [
+    "66251-CPL-5",
+    "66251-CPL-6"
+   ],
+   "cpmk": [
+    {
+     "kode": "6625131660-1",
+     "cpl": "66251-CPL-5",
+     "deskripsi": "menganalisis aliran daya dan kondisi sistem tenaga listrik menggunakan piranti lunak simulasi.",
+     "sub_cpmk": [
+      {
+       "kode": "6625131660-1-1",
+       "deskripsi": "Mampu memodelkan komponen sistem tenaga (generator, trafo, beban, saluran) dalam software simulasi (misal: ETAP, PowerWorld) untuk simulasi aliran daya (load flow) pada sistem multi-bus.",
+       "jenis_nilai": "Proyek",
+       "bobot": 15
+      },
+      {
+       "kode": "6625131660-1-3",
+       "deskripsi": "Mampu menganalisis hasil simulasi untuk mengevaluasi rugi-rugi daya, profil tegangan, dan pembebanan saluran.",
+       "jenis_nilai": "Proyek",
+       "bobot": 10
+      }
+     ]
+    },
+    {
+     "kode": "6625131660-2",
+     "cpl": "66251-CPL-5",
+     "deskripsi": "menghitung parameter dan performa saluran transmisi menggunakan metode modern.",
+     "sub_cpmk": [
+      {
+       "kode": "6625131660-2-1",
+       "deskripsi": "Mampu menghitung parameter R, L, C pada berbagai konfigurasi saluran transmisi.",
+       "jenis_nilai": "Tugas",
+       "bobot": 10
+      },
+      {
+       "kode": "6625131660-2-2",
+       "deskripsi": "Mampu memodelkan dan menganalisis performa saluran (jatuh tegangan, efisiensi) menggunakan model Saluran Jarak Pendek, Menengah (π dan T), dan Panjang.",
+       "jenis_nilai": "Tugas",
+       "bobot": 10
+      }
+     ]
+    },
+    {
+     "kode": "6625131660-3",
+     "cpl": "66251-CPL-6",
+     "deskripsi": "menyusun laporan teknis mengenai analisis performa sistem transmisi dan distribusi.",
+     "sub_cpmk": [
+      {
+       "kode": "6625131660-3-1",
+       "deskripsi": "Mampu menyajikan data hasil perhitungan dan simulasi dalam format tabel dan grafik yang informatif dan menulis analisis dan kesimpulan teknis secara terstruktur, jelas, dan ringkas.",
+       "jenis_nilai": "Proyek",
+       "bobot": 25
+      },
+      {
+       "kode": "6625131660-3-3",
+       "deskripsi": "Mampu menjelaskan konsep teknis yang kompleks secara verbal dengan bahasa yang mudah dipahami.",
+       "jenis_nilai": "UTS",
+       "bobot": 10
+      },
+      {
+       "kode": "6625131660-3-4",
+       "deskripsi": "Mampu menjelaskan konsep teknis yang kompleks secara verbal dengan bahasa yang mudah dipahami.",
+       "jenis_nilai": "UAS",
+       "bobot": 20
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kode": "6625331636",
+   "nama": "Variabel Kompleks",
+   "semester": 4,
+   "sks": 3,
+   "sks_teori": 3,
+   "sks_praktik": 0,
+   "prasyarat": [
+    "Analisa Vektor",
+    "Pemrograman Komputer"
+   ],
+   "konsentrasi": null,
+   "cpl": [
+    "66251-CPL-2"
+   ],
+   "cpmk": [
+    {
+     "kode": "6625331636-1",
+     "cpl": "66251-CPL-2",
+     "deskripsi": "memodelkan dan menyelesaikan PDP menggunakan metode pemisahan variabel dan transformasi Fourier/Laplace.",
+     "sub_cpmk": [
+      {
+       "kode": "6625331636-1-1",
+       "deskripsi": "Menjelaskan sifat bilangan kompleks, bentuk polar dan eksponensial, serta operasi dasar",
+       "jenis_nilai": "Tugas",
+       "bobot": 10
+      },
+      {
+       "kode": "6625331636-1-2",
+       "deskripsi": "Mengidentifikasi sifat fungsi kompleks seperti limit, kontinuitas, dan diferensiasi",
+       "jenis_nilai": "Partisipasi",
+       "bobot": 15
+      }
+     ]
+    },
+    {
+     "kode": "6625331636-2",
+     "cpl": "66251-CPL-2",
+     "deskripsi": "menerapkan gradien, divergensi, rotasi, dan integral permukaan/volume dalam konteks elektromagnetik.",
+     "sub_cpmk": [
+      {
+       "kode": "6625331636-2-1",
+       "deskripsi": "Menerapkan konsep analitik seperti Cauchy-Riemann, fungsi holomorfik, dan integral kompleks",
+       "jenis_nilai": "Partisipasi",
+       "bobot": 15
+      },
+      {
+       "kode": "6625331636-2-2",
+       "deskripsi": "Menggunakan teorema Cauchy dan residu untuk menyelesaikan integral kontur",
+       "jenis_nilai": "UTS",
+       "bobot": 10
+      },
+      {
+       "kode": "6625331636-2-3",
+       "deskripsi": "Menggunakan teorema Cauchy dan residu untuk menyelesaikan integral kontur",
+       "jenis_nilai": "Partisipasi",
+       "bobot": 10
+      }
+     ]
+    },
+    {
+     "kode": "6625331636-3",
+     "cpl": "66251-CPL-2",
+     "deskripsi": "menggunakan deret dan transformasi Fourier untuk analisis sinyal dan sistem.",
+     "sub_cpmk": [
+      {
+       "kode": "6625331636-3-1",
+       "deskripsi": "Menggunakan transformasi konformal dan peta kompleks dalam analisis medan dan rangkaian",
+       "jenis_nilai": "Partisipasi",
+       "bobot": 20
+      },
+      {
+       "kode": "6625331636-3-2",
+       "deskripsi": "Menerapkan konsep variabel kompleks dalam pemrosesan sinyal dan sistem dinamik teknik elektro",
+       "jenis_nilai": "UAS",
+       "bobot": 20
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kode": "6625331602",
+   "nama": "Analisa Tenaga Listrik",
+   "semester": 5,
+   "sks": 3,
+   "sks_teori": 2,
+   "sks_praktik": 0,
+   "prasyarat": [],
+   "konsentrasi": null,
+   "cpl": [
+    "66251-CPL-5",
+    "66251-CPL-6"
+   ],
+   "cpmk": [
+    {
+     "kode": "6625331602-1",
+     "cpl": "66251-CPL-5",
+     "deskripsi": "memahami konsep dasar sistem tenaga listrik, termasuk parameter dan komponen utama",
+     "sub_cpmk": [
+      {
+       "kode": "6625331602-1-1",
+       "deskripsi": "Mampu menggambarkan representasi satu garis (single-line diagram) dari sistem tenaga industri.",
+       "jenis_nilai": "Partisipasi",
+       "bobot": 15
+      }
+     ]
+    },
+    {
+     "kode": "6625331602-2",
+     "cpl": "66251-CPL-5",
+     "deskripsi": "menganalisis gangguan sistem tenaga listrik, seperti hubung singkat dan ketidakseimbangan beban.",
+     "sub_cpmk": [
+      {
+       "kode": "6625331602-2-4",
+       "deskripsi": "Mampu menjelaskan dampak ketidakseimbangan beban terhadap operasional peralatan otomasi.",
+       "jenis_nilai": "UTS",
+       "bobot": 10
+      }
+     ]
+    },
+    {
+     "kode": "6625331602-3",
+     "cpl": "66251-CPL-5",
+     "deskripsi": "menganalisis perhitungan daya listrik (aktif, reaktif, dan kompleks) dalam jaringan tenaga listrik.",
+     "sub_cpmk": [
+      {
+       "kode": "6625331602-3-1",
+       "deskripsi": "Mampu menghitung aliran daya pada sistem radial dan menerapkan analisis segitiga daya untuk perbaikan faktor da",
+       "jenis_nilai": "Proyek",
+       "bobot": 25
+      }
+     ]
+    },
+    {
+     "kode": "6625331602-4",
+     "cpl": "66251-CPL-6",
+     "deskripsi": "menganalisis perhitungan daya listrik (aktif, reaktif, dan kompleks) dalam jaringan tenaga listrik.",
+     "sub_cpmk": [
+      {
+       "kode": "6625331602-4-1",
+       "deskripsi": "Mampu merumuskan matriks admitansi bus (Y-bus) untuk jaringan multi-bus.",
+       "jenis_nilai": "Tugas",
+       "bobot": 4
+      }
+     ]
+    },
+    {
+     "kode": "6625331602-5",
+     "cpl": "66251-CPL-6",
+     "deskripsi": "mengevaluasi stabilitas sistem tenaga listrik dan memahami pengaruh faktor eksternal terhadap operasional sistem.",
+     "sub_cpmk": [
+      {
+       "kode": "6625331602-5-1",
+       "deskripsi": "Mampu menjelaskan konsep stabilitas tegangan dan frekuensi.",
+       "jenis_nilai": "Tugas",
+       "bobot": 6
+      }
+     ]
+    },
+    {
+     "kode": "6625331602-6",
+     "cpl": "66251-CPL-6",
+     "deskripsi": "menggunakan perangkat lunak simulasi tenaga listrik (misalnya MATLAB, ETAP, atau PowerWorld) dalam analisis sistem.",
+     "sub_cpmk": [
+      {
+       "kode": "6625331602-6-1",
+       "deskripsi": "Mampu memodelkan sistem kelistrikan industri pada perangkat lunak simulasi untuk analisis aliran daya, hubung singkat, dan start motor.",
+       "jenis_nilai": "Proyek",
+       "bobot": 20
+      },
+      {
+       "kode": "6625331602-6-4",
+       "deskripsi": "Mampu menginterpretasikan hasil simulasi untuk memberikan rekomendasi teknis.",
+       "jenis_nilai": "UAS",
+       "bobot": 20
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kode": "6625332606",
+   "nama": "Dasar Sistem Kendali",
+   "semester": 5,
+   "sks": 3,
+   "sks_teori": 2,
+   "sks_praktik": 1,
+   "prasyarat": [
+    "Isyarat dan Sistem"
+   ],
+   "konsentrasi": null,
+   "cpl": [
+    "66251-CPL-3",
+    "66251-CPL-4",
+    "66251-CPL-6"
+   ],
+   "cpmk": [
+    {
+     "kode": "6625332606-1",
+     "cpl": "66251-CPL-3",
+     "deskripsi": "Memahami konsep dasar sistem kendali, termasuk representasi model sistem dalam domain waktu dan frekuensi.",
+     "sub_cpmk": [
+      {
+       "kode": "6625332606-1-1",
+       "deskripsi": "Memahami konsep dasar sistem kendali, elemen -elemen penyusun sistem kendali dan fungsinya",
+       "jenis_nilai": "Partisipasi",
+       "bobot": 5
+      },
+      {
+       "kode": "6625332606-1-2",
+       "deskripsi": "Memahami konsep dasar sistem kendali, penyusun sistem berupa blok diagram dengan fungsi alihnya dan perhitungannya dan perubahan domain waktu ke domain frekuensi, Memahami berbagai sinyal uji sistem untuk mendapatkan respon sistem beserta perhitungannya, Memahami berbagai sinyal uji sistem untuk mendapatkan respon sistem beserta perhitungannya",
+       "jenis_nilai": "Tugas",
+       "bobot": 10
+      }
+     ]
+    },
+    {
+     "kode": "6625332606-2",
+     "cpl": "66251-CPL-4",
+     "deskripsi": "Menganalisis kestabilan dan respons sistem kendali menggunakan metode matematis dan grafik.",
+     "sub_cpmk": [
+      {
+       "kode": "6625332606-2-1",
+       "deskripsi": "Menganalisis kestabilan dan respons sistem orde pertama dan orde ke dua menggunakan metode matematis dan grafik.",
+       "jenis_nilai": "UTS",
+       "bobot": 10
+      },
+      {
+       "kode": "6625332606-2-3",
+       "deskripsi": "Menganalisis kestabilan dan respons sistem kendali dengan pengontrol P,I,D menggunakan metode matematis dan grafik.",
+       "jenis_nilai": "UAS",
+       "bobot": 20
+      }
+     ]
+    },
+    {
+     "kode": "6625332606-3",
+     "cpl": "66251-CPL-4",
+     "deskripsi": "Merancang sistem kendali berbasis umpan balik untuk mencapai performa yang diinginkan",
+     "sub_cpmk": [
+      {
+       "kode": "6625332606-3-1",
+       "deskripsi": "Merancang sistem kendali berbasis umpan balik untuk mencapai performa yang diinginkan dengan pengontrol P,I,D .",
+       "jenis_nilai": "Proyek",
+       "bobot": 10
+      }
+     ]
+    },
+    {
+     "kode": "6625332606-4",
+     "cpl": "66251-CPL-6",
+     "deskripsi": "Mengimplementasikan dan menguji kinerja sistem kendali menggunakan perangkat lunak simulasi.",
+     "sub_cpmk": [
+      {
+       "kode": "6625332606-4-1",
+       "deskripsi": "Mengimplementasikan dan menguji kinerja sistem kendali menggunakan perangkat lunak simulasi untuk sistem orde pertama, sistem orde ke dua, dan sistem pengontrol menggunakan pengontrol P-I-D.",
+       "jenis_nilai": "Proyek",
+       "bobot": 45
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kode": "6625221622",
+   "nama": "Ke-PGRI-an",
+   "semester": 5,
+   "sks": 2,
+   "sks_teori": 2,
+   "sks_praktik": 0,
+   "prasyarat": [],
+   "konsentrasi": null,
+   "cpl": [
+    "66251-CPL-1",
+    "66251-CPL-13"
+   ],
+   "cpmk": [
+    {
+     "kode": "6625221622-1",
+     "cpl": "66251-CPL-1",
+     "deskripsi": "Mampu menunjukkan karakter dan ADAB yang mencerminkan kemampuan beradaptasi, antusiasme, dan integritas sesuai dengan etika organisasi PGRI sebagai wujud ketakwaan kepada Tuhan Yang Mahaesa.",
+     "sub_cpmk": [
+      {
+       "kode": "6625221622-1-1",
+       "deskripsi": "Mampu menunjukkan karakter dan ADAB yang mencerminkan kemampuan beradaptasi, antusiasme, dan integritas sesuai dengan etika dan kebanggaan organisasi PGRI dan jejaringnya dalam mengembangkan pendidikan dan tenaga pendidik sebagai wujud ketakwaan kepada Tuhan Yang Mahaesa",
+       "jenis_nilai": "Partisipasi",
+       "bobot": 15
+      }
+     ]
+    },
+    {
+     "kode": "6625221622-2",
+     "cpl": "66251-CPL-13",
+     "deskripsi": "Mampu mengevaluasi sejarah dan dinamika, sifat dan jatidiri, tantangan di era disrupsi, peran dalam peningkatan SDM, profil mahasiswa Pancasila, etika organisasi PGRI, dan jejaring global berbasis teknologi dan nilai-nilai 5A (anti kekerasan seksual, anti narkoba, anti korupsi, anti intoleransi, dan anti perundungan) untuk mendukung pengembangan ilmu dan praktik profesional.",
+     "sub_cpmk": [
+      {
+       "kode": "6625221622-2-1",
+       "deskripsi": "Mampu menganalisis bagian-bagian informasi tentang latar belakang, perjalanan sejarah, nilai-nilai yang tumbuh, dan sifat-sifat yang tumbuh dari organisasi PGRI dan konsep teoretis perjuangan PGRI Provinsi Jawa Tengah secara mendalam dalam penyelesaian masalah prosedural ke-PGRI-an.",
+       "jenis_nilai": "Kuis",
+       "bobot": 5
+      },
+      {
+       "kode": "6625221622-2-2",
+       "deskripsi": "Mampu menilai tujuan, visi, dan misi PGRI dan konsep teoretis jati diri PGRI sebagai organisasi profesi dan perkembangannya secara mendalam, serta mampu memformulasikan penyelesaian masalah prosedural ke-PGRI-an.",
+       "jenis_nilai": "Tugas",
+       "bobot": 20
+      }
+     ]
+    },
+    {
+     "kode": "6625221622-3",
+     "cpl": "66251-CPL-13",
+     "deskripsi": "Mampu mengintegrasikan sejarah dan dinamika, sifat dan jatidiri, tantangan di era disrupsi, peran dalam peningkatan SDM, profil mahasiswa Pancasila, etika organisasi PGRI, dan jejaring global berbasis teknologi dan nilai-nilai 5A (anti kekerasan seksual, anti narkoba, anti korupsi, anti intoleransi, dan anti perundungan) untuk mendukung pengembangan ilmu dan praktik profesional.",
+     "sub_cpmk": [
+      {
+       "kode": "6625221622-3-1",
+       "deskripsi": "Mampu membuat keputusan berdasarkan analisis sejarah dan dinamika, sifat dan jatidiri, tantangan di era disrupsi, peran dalam peningkatan SDM, profil mahasiswa Pancasila, etika organisasi PGRI, dan jejaring global berbasis teknologi dan nilai-nilai 5A (anti kekerasan seksual, anti narkoba, anti korupsi, anti intoleransi, dan anti perundungan) untuk mendukung pengembangan ilmu dan praktik profesional.",
+       "jenis_nilai": "Proyek",
+       "bobot": 40
+      },
+      {
+       "kode": "6625221622-3-2",
+       "deskripsi": "Mampu membuat keputusan berdasarkan analisis sejarah dan dinamika, sifat dan jatidiri, tantangan di era disrupsi, peran dalam peningkatan SDM, profil mahasiswa Pancasila, etika organisasi PGRI, dan jejaring global berbasis teknologi dan nilai-nilai 5A (anti kekerasan seksual, anti narkoba, anti korupsi, anti intoleransi, dan anti perundungan) untuk mendukung pengembangan ilmu dan praktik profesional.",
+       "jenis_nilai": "UTS",
+       "bobot": 10
+      }
+     ]
+    },
+    {
+     "kode": "6625221622-4",
+     "cpl": "66251-CPL-13",
+     "deskripsi": "Mampu  mengidentifikasi, mengevaluasi, dan mengintegrasikan sejarah dan dinamika, sifat dan jatidiri, tantangan di era disrupsi, peran dalam peningkatan SDM, profil mahasiswa Pancasila, etika organisasi PGRI, dan jejaring global berbasis teknologi dan nilai-nilai 5A (anti kekerasan seksual, anti narkoba, anti korupsi, anti intoleransi, dan anti perundungan) untuk mendukung pengembangan ilmu dan praktik profesional dalam menghadapi tantangan di era disrupsi dan revolusi industri 4.0, melalui proyek 5A dengan memanfaatkan IPTEKS untuk beradaptasi terhadap situasi yang dihadapi.",
+     "sub_cpmk": [
+      {
+       "kode": "6625221622-4-1",
+       "deskripsi": "Mampu mengevaluasi mengevaluasi, dan mengintegrasikan sejarah dan dinamika, sifat dan jatidiri, tantangan di era disrupsi, peran dalam peningkatan SDM, profil mahasiswa Pancasila, etika organisasi PGRI, dan jejaring global berbasis teknologi dan nilai-nilai 5A (anti kekerasan seksual, anti narkoba, anti korupsi, anti intoleransi, dan anti perundungan) untuk mendukung pengembangan ilmu dan praktik profesional dalam menghadapi tantangan di era disrupsi dan revolusi industri 4.0, melalui proyek 5A dengan memanfaatkan IPTEKS untuk beradaptasi terhadap situasi yang dihadapi.",
+       "jenis_nilai": "UAS",
+       "bobot": 10
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kode": "6625322626",
+   "nama": "Komunikasi Nirkabel",
+   "semester": 5,
+   "sks": 2,
+   "sks_teori": 2,
+   "sks_praktik": 0,
+   "prasyarat": [
+    "Dasar Telekomunikasi",
+    "Komunikasi Data"
+   ],
+   "konsentrasi": "Komunikasi dan komputer",
+   "cpl": [
+    "66251-CPL-4",
+    "66251-CPL-12"
+   ],
+   "cpmk": [
+    {
+     "kode": "6625322626-1",
+     "cpl": "66251-CPL-12",
+     "deskripsi": "merancang dan menguji sistem sensor nirkabel sederhana di lingkungan laboratorium.",
+     "sub_cpmk": [
+      {
+       "kode": "6625322626-1-2",
+       "deskripsi": "Mampu merancang dan menguji link komunikasi point-to-point (P2P)",
+       "jenis_nilai": "Kuis",
+       "bobot": 2
+      },
+      {
+       "kode": "6625322626-1-3",
+       "deskripsi": "Mampu merancang dan menguji link komunikasi P2P dan  arsitektur sistem WSN untuk sebuah studi kasus otomasi industri.",
+       "jenis_nilai": "Tugas",
+       "bobot": 3
+      }
+     ]
+    },
+    {
+     "kode": "6625322626-2",
+     "cpl": "66251-CPL-12",
+     "deskripsi": "merancang sistem Jaringan Sensor Nirkabel yang andal dan efisien untuk aplikasi di bidang otomasi industri",
+     "sub_cpmk": [
+      {
+       "kode": "6625322626-2-3",
+       "deskripsi": "Mampu menganalisis data hasil pengujian untuk mengevaluasi keandalan sistem dan  mengintegrasikan data ke platform dashboard IoT dan Mampu mempresentasikan dan mendemonstrasikan",
+       "jenis_nilai": "Proyek",
+       "bobot": 30
+      },
+      {
+       "kode": "6625322626-2-4",
+       "deskripsi": "Mampu mengintegrasikan data ke platform dashboard IoT dan Mampu mempresentasikan dan mendemonstrasikan hasil proyek secara komprehensif.",
+       "jenis_nilai": "UAS",
+       "bobot": 20
+      }
+     ]
+    },
+    {
+     "kode": "6625322626-3",
+     "cpl": "66251-CPL-4",
+     "deskripsi": "memahami konsep dasar, arsitektur, dan protokol pada sistem komunikasi nirkabel seperti Wireless Sensor Network (WSN) dan LoRa.",
+     "sub_cpmk": [
+      {
+       "kode": "6625322626-3-1",
+       "deskripsi": "Mampu menjelaskan konsep fundamental komunikasi nirkabel dan spektrum radio.",
+       "jenis_nilai": "Tugas",
+       "bobot": 5
+      },
+      {
+       "kode": "6625322626-3-2",
+       "deskripsi": "Mampu menjelaskan arsitektur dan topologi Jaringan Sensor Nirkabel dan enjelaskan arsitektur, protokol, dan modulasi khas LoRaWAN.",
+       "jenis_nilai": "Partisipasi",
+       "bobot": 25
+      }
+     ]
+    },
+    {
+     "kode": "6625322626-4",
+     "cpl": "66251-CPL-4",
+     "deskripsi": "menganalisis berbagai teknologi komunikasi nirkabel (misalnya LoRa, Zigbee, Wi-Fi, Bluetooth Low Energy) berdasarkan karakteristik performa.",
+     "sub_cpmk": [
+      {
+       "kode": "6625322626-4-2",
+       "deskripsi": "Mampu membedakan mengidentifikasi karakteristik dan menganalisiss teknologi nirkabel jarak pendek untuk memilih teknologi yang tepat untuk berbagai skenario IoT.",
+       "jenis_nilai": "Tugas",
+       "bobot": 5
+      },
+      {
+       "kode": "6625322626-4-5",
+       "deskripsi": "Mampu menganalisis dan memilih teknologi yang tepat untuk berbagai skenario IoT.",
+       "jenis_nilai": "UTS",
+       "bobot": 10
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kode": "6625324628",
+   "nama": "Kuliah Kerja Lapangan (KKL)",
+   "semester": 5,
+   "sks": 2,
+   "sks_teori": 0,
+   "sks_praktik": 0,
+   "prasyarat": [],
+   "konsentrasi": null,
+   "cpl": [
+    "66251-CPL-7",
+    "66251-CPL-9",
+    "66251-CPL-10",
+    "66251-CPL-11"
+   ],
+   "cpmk": [
+    {
+     "kode": "6625324628-1",
+     "cpl": "66251-CPL-10",
+     "deskripsi": "Menunjukkan kompetensi teknis dan profesionalisme kerja.",
+     "sub_cpmk": [
+      {
+       "kode": "6625324628-1-2",
+       "deskripsi": "Mengidentifikasi proses bisnis dan alur kerja di industri/instansi bidang teknik elektro.",
+       "jenis_nilai": "Partisipasi",
+       "bobot": 10
+      },
+      {
+       "kode": "6625324628-1-3",
+       "deskripsi": "Menerapkan standar Kesehatan dan Keselamatan Kerja (K3) di lingkungan kerja teknik elektro.",
+       "jenis_nilai": "Partisipasi",
+       "bobot": 10
+      }
+     ]
+    },
+    {
+     "kode": "6625324628-2",
+     "cpl": "66251-CPL-11",
+     "deskripsi": "Menunjukkan kesadaran akan pentingnya pembelajaran sepanjang hayat.",
+     "sub_cpmk": [
+      {
+       "kode": "6625324628-2-1",
+       "deskripsi": "Mahasiswa menunjukkan sikap terbuka terhadap masukan, perubahan, dan dinamika lapangan.",
+       "jenis_nilai": "Partisipasi",
+       "bobot": 10
+      }
+     ]
+    },
+    {
+     "kode": "6625324628-3",
+     "cpl": "66251-CPL-7",
+     "deskripsi": "Menunjukkan kemampuan berkomunikasi yang efektif.",
+     "sub_cpmk": [
+      {
+       "kode": "6625324628-3-1",
+       "deskripsi": "Mahasiswa mampu menyusun dokumen pendukung (proposal).",
+       "jenis_nilai": "Proyek",
+       "bobot": 20
+      },
+      {
+       "kode": "6625324628-3-5",
+       "deskripsi": "Mahasiswa mampu menyusun laporan kegiatan KKL yang sistematis & logis.",
+       "jenis_nilai": "UTS",
+       "bobot": 10
+      },
+      {
+       "kode": "6625324628-3-9",
+       "deskripsi": "Mahasiswa mampu menyampaikan gagasan (presentasi akhir).",
+       "jenis_nilai": "Proyek",
+       "bobot": 20
+      }
+     ]
+    },
+    {
+     "kode": "6625324628-4",
+     "cpl": "66251-CPL-9",
+     "deskripsi": "mahasiswa mampu bekerjasama dalam tim untuk menyusun rencana project",
+     "sub_cpmk": [
+      {
+       "kode": "6625324628-4-1",
+       "deskripsi": "dapat bekerja sama dalam tim dalam perencanaan KKL",
+       "jenis_nilai": "Partisipasi",
+       "bobot": 20
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kode": "6625332630",
+   "nama": "Logika Fuzzy",
+   "semester": 5,
+   "sks": 3,
+   "sks_teori": 2,
+   "sks_praktik": 1,
+   "prasyarat": [],
+   "konsentrasi": null,
+   "cpl": [
+    "66251-CPL-3",
+    "66251-CPL-6"
+   ],
+   "cpmk": [
+    {
+     "kode": "6625332630-1",
+     "cpl": "66251-CPL-3",
+     "deskripsi": "menerapkan metode inferensi fuzzy dalam pemodelan dan pengambilan keputusan.",
+     "sub_cpmk": [
+      {
+       "kode": "6625332630-1-1",
+       "deskripsi": "Menjelaskan prinsip kerja sistem inferensi fuzzy (FIS) termasuk Mamdani dan Sugeno.",
+       "jenis_nilai": "Tugas",
+       "bobot": 5
+      },
+      {
+       "kode": "6625332630-1-2",
+       "deskripsi": "Merancang aturan fuzzy dan struktur sistem inferensi  serta metode defuzzifikasi untuk menghasilkan output yang dapat digunakan dalam pengambilan keputusan.untuk kasus nyata.",
+       "jenis_nilai": "Proyek",
+       "bobot": 20
+      }
+     ]
+    },
+    {
+     "kode": "6625332630-2",
+     "cpl": "66251-CPL-3",
+     "deskripsi": "menjelaskan teori himpunan fuzzy, operasi dasar fuzzy, dan berbagai bentuk fungsi keanggotaan.",
+     "sub_cpmk": [
+      {
+       "kode": "6625332630-2-1",
+       "deskripsi": "Menjelaskan konsep himpunan fuzzy dan nilai derajat keanggotaan dan melakukan operasi fuzzy  seperti union, intersection, dan complement.",
+       "jenis_nilai": "Tugas",
+       "bobot": 10
+      },
+      {
+       "kode": "6625332630-2-4",
+       "deskripsi": "Mengidentifikasi dan membandingkan berbagai bentuk fungsi keanggotaan (triangular, trapezoidal, gaussian, dll).",
+       "jenis_nilai": "UTS",
+       "bobot": 10
+      }
+     ]
+    },
+    {
+     "kode": "6625332630-3",
+     "cpl": "66251-CPL-3",
+     "deskripsi": "merancang sistem berbasis logika fuzzy untuk menyelesaikan masalah dalam bidang teknik, kecerdasan buatan, dan industri.",
+     "sub_cpmk": [
+      {
+       "kode": "6625332630-3-1",
+       "deskripsi": "Menjelaskan prinsip dasar logika fuzzy dan karakteristiknya.",
+       "jenis_nilai": "Kuis",
+       "bobot": 5
+      }
+     ]
+    },
+    {
+     "kode": "6625332630-4",
+     "cpl": "66251-CPL-6",
+     "deskripsi": "menggunakan perangkat lunak seperti MATLAB, Python (skfuzzy), atau tool lainnya untuk simulasi dan implementasi sistem fuzzy.",
+     "sub_cpmk": [
+      {
+       "kode": "6625332630-4-1",
+       "deskripsi": "Menggunakan MATLAB atau Python untuk membuat fungsi keanggotaan dan aturan fuzzy Melakukan simulasi sistem fuzzy untuk studi kasus teknik atau industri.",
+       "jenis_nilai": "Proyek",
+       "bobot": 20
+      },
+      {
+       "kode": "6625332630-4-2",
+       "deskripsi": "Melakukan simulasi sistem fuzzy untuk studi kasus teknik atau industri.",
+       "jenis_nilai": "Proyek",
+       "bobot": 10
+      },
+      {
+       "kode": "6625332630-4-4",
+       "deskripsi": "Mengevaluasi hasil simulasi dan menginterpretasikan output sistem fuzzy",
+       "jenis_nilai": "UAS",
+       "bobot": 20
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kode": "6625331649",
+   "nama": "Pengolahan Isyarat Digital",
+   "semester": 5,
+   "sks": 3,
+   "sks_teori": 2,
+   "sks_praktik": 0,
+   "prasyarat": [
+    "Pemrograman Komputer"
+   ],
+   "konsentrasi": null,
+   "cpl": [
+    "66251-CPL-3",
+    "66251-CPL-4",
+    "66251-CPL-6"
+   ],
+   "cpmk": [
+    {
+     "kode": "6625331649-1",
+     "cpl": "66251-CPL-3",
+     "deskripsi": "Mahasiswa mampu memahami konsep dasar pengolahan isyarat digital dan karakteristik sistem linier waktu-invarian (LTI) sebagai dasar perancangan sistem DSP.",
+     "sub_cpmk": [
+      {
+       "kode": "6625331649-1-1",
+       "deskripsi": "Menjelaskan perbedaan sinyal analog dan digital serta konsep sampling & quantization.",
+       "jenis_nilai": "Tugas",
+       "bobot": 5
+      },
+      {
+       "kode": "6625331649-1-2",
+       "deskripsi": "Mendeskripsikan fungsi alih sistem diskrit dan respon sistem terhadap input standar.",
+       "jenis_nilai": "Partisipasi",
+       "bobot": 15
+      }
+     ]
+    },
+    {
+     "kode": "6625331649-3",
+     "cpl": "66251-CPL-4",
+     "deskripsi": "Mahasiswa mampu mendesain dan mensimulasikan sistem pengolahan isyarat digital (misalnya filter digital) untuk memenuhi kebutuhan aplikasi nyata (komunikasi, kontrol, audio, biomedical) dalam batasan teknis dan non-teknis.",
+     "sub_cpmk": [
+      {
+       "kode": "6625331649-3-1",
+       "deskripsi": "Mendesain filter FIR/IIR menggunakan pendekatan desain (windowing, bilinear transform).",
+       "jenis_nilai": "Tugas",
+       "bobot": 5
+      },
+      {
+       "kode": "6625331649-3-6",
+       "deskripsi": "Mengevaluasi sistem DSP berdasarkan batasan performa (delay, noise, stabilitas) serta aspek praktis (biaya, konsumsi daya, keberlanjutan).",
+       "jenis_nilai": "UTS",
+       "bobot": 10
+      }
+     ]
+    },
+    {
+     "kode": "6625331649-4",
+     "cpl": "66251-CPL-4",
+     "deskripsi": "Mahasiswa mampu melaksanakan eksperimen/simulasi pengolahan isyarat digital menggunakan MATLAB/Octave atau Python, serta menganalisis hasil untuk penilaian performa sistem.",
+     "sub_cpmk": [
+      {
+       "kode": "6625331649-4-1",
+       "deskripsi": "Melakukan eksperimen analisis FFT dan filter digital pada sinyal uji untuk menguji karakter frekuensi.",
+       "jenis_nilai": "Proyek",
+       "bobot": 25
+      },
+      {
+       "kode": "6625331649-4-2",
+       "deskripsi": "Menginterpretasikan hasil spektrum, distorsi, atau noise, dan menarik kesimpulan untuk perbaikan sistem.",
+       "jenis_nilai": "UAS",
+       "bobot": 20
+      }
+     ]
+    },
+    {
+     "kode": "6625331649-5",
+     "cpl": "66251-CPL-6",
+     "deskripsi": "Mahasiswa mampu mengoperasikan dan menginterpretasikan hasil dari perangkat lunak analisis sinyal sebagai alat bantu pengambilan keputusan rekayasa.",
+     "sub_cpmk": [
+      {
+       "kode": "6625331649-5-1",
+       "deskripsi": "Mahasiswa mampu merancang dan menguji filter digital (IIR/FIR) melalui simulasi perangkat lunak.",
+       "jenis_nilai": "Proyek",
+       "bobot": 20
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kode": "6625331656",
+   "nama": "Sensor dan Tranduser",
+   "semester": 5,
+   "sks": 3,
+   "sks_teori": 2,
+   "sks_praktik": 1,
+   "prasyarat": [
+    "Sistem Instrumentasi"
+   ],
+   "konsentrasi": null,
+   "cpl": [
+    "66251-CPL-3",
+    "66251-CPL-4",
+    "66251-CPL-12"
+   ],
+   "cpmk": [
+    {
+     "kode": "6625331656-1",
+     "cpl": "66251-CPL-3",
+     "deskripsi": "mampu mengidentifikasi, menganalisis prinsip kerja, dan memilih komponen sensor (seperti LDR, Termistor, Ultrasonik, Strain Gauge) serta merancang rangkaian dasar yang diperlukan, khususnya untuk memenuhi kebutuhan teknis yang spesifik.",
+     "sub_cpmk": [
+      {
+       "kode": "6625331656-1-1",
+       "deskripsi": "Mampu menganalisis konsep dasar pengukuran dan prinsip kerja berbagai jenis transduser (cahaya, termal, posisi, gaya).",
+       "jenis_nilai": "Kuis",
+       "bobot": 5
+      },
+      {
+       "kode": "6625331656-1-2",
+       "deskripsi": "Mampu menganalisis konsep dasar pengukuran dan prinsip kerja berbagai jenis transduser (cahaya, termal, posisi, gaya).",
+       "jenis_nilai": "Tugas",
+       "bobot": 5
+      },
+      {
+       "kode": "6625331656-1-3",
+       "deskripsi": "Mampu menganalisis konsep dasar pengukuran dan prinsip kerja berbagai jenis transduser (cahaya, termal, posisi, gaya).",
+       "jenis_nilai": "Partisipasi",
+       "bobot": 5
+      },
+      {
+       "kode": "6625331656-1-4",
+       "deskripsi": "Mampu menganalisis konsep dasar pengukuran dan prinsip kerja berbagai jenis transduser (cahaya, termal, posisi, gaya).",
+       "jenis_nilai": "UTS",
+       "bobot": 10
+      }
+     ]
+    },
+    {
+     "kode": "6625331656-2",
+     "cpl": "66251-CPL-4",
+     "deskripsi": "mampu merancang eksperimen (pengujian) untuk mengukur karakteristik sensor, mengolah sinyal analog (menggunakan Op-Amp/penguat instrumentasi), mengonversi sinyal digital (ADC), dan menganalisis serta menginterpretasikan data menggunakan teknik seperti curve fitting untuk memvalidasi kinerja sensor.",
+     "sub_cpmk": [
+      {
+       "kode": "6625331656-2-1",
+       "deskripsi": "Mampu merancang rangkaian pengondisian sinyal dan menganalisis respons sinyal digital (ADC dan Curve Fitting).",
+       "jenis_nilai": "Partisipasi",
+       "bobot": 10
+      }
+     ]
+    },
+    {
+     "kode": "6625331656-3",
+     "cpl": "66251-CPL-12",
+     "deskripsi": "mampu mengintegrasikan sensor, mikrokontroler, dan aktuator menjadi sistem automasi yang berfungsi. Ini mencakup kemampuan membuat flowchart, memprogram mikrokontroler, dan menguji fungsionalitas sistem secara keseluruhan untuk menjamin operasi dan pemeliharaan dasar sistem.",
+     "sub_cpmk": [
+      {
+       "kode": "6625331656-3-1",
+       "deskripsi": "Mampu merencanakan dan memprogram sistem pengukuran berbasis mikrokontroler.",
+       "jenis_nilai": "Proyek",
+       "bobot": 20
+      },
+      {
+       "kode": "6625331656-3-2",
+       "deskripsi": "Mampu mengintegrasikan dan menguji sistem pengukuran berbasis mikrokontroler.",
+       "jenis_nilai": "Proyek",
+       "bobot": 25
+      },
+      {
+       "kode": "6625331656-3-3",
+       "deskripsi": "Mampu mengevaluasi kemampuan merancang, mengoperasikan, dan memelihara sistem pengukuran berbasis mikrokontroler.",
+       "jenis_nilai": "UAS",
+       "bobot": 20
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kode": "6625221605",
+   "nama": "Bahasa Inggris",
+   "semester": 6,
+   "sks": 2,
+   "sks_teori": 1,
+   "sks_praktik": 1,
+   "prasyarat": [],
+   "konsentrasi": null,
+   "cpl": [
+    "66251-CPL-1",
+    "66251-CPL-13"
+   ],
+   "cpmk": [
+    {
+     "kode": "6625221605-1",
+     "cpl": "66251-CPL-1",
+     "deskripsi": "Mampu menunjukkan sikap antusias dan beradaptasi untuk berkomunikasi dalam bahasa Inggris",
+     "sub_cpmk": [
+      {
+       "kode": "6625221605-1-1",
+       "deskripsi": "mampu menunjukkan integritas dalam menggunakan bahasa Inggris sebagai media komunikasi lisan dan tulisan dalam level akademik",
+       "jenis_nilai": "Partisipasi",
+       "bobot": 20
+      }
+     ]
+    },
+    {
+     "kode": "6625221605-2",
+     "cpl": "66251-CPL-13",
+     "deskripsi": "CPMK 2.1. Menguasai konsep teoritis tenses dan tipe teks tertentu yang digunakan dalam penulisan teks akademik dalam Bahasa Inggris berbasis 5A",
+     "sub_cpmk": [
+      {
+       "kode": "6625221605-2-1",
+       "deskripsi": "mampu menganalisis berbagai tenses yang digunakan dalam teks akademik yang berbeda",
+       "jenis_nilai": "Kuis",
+       "bobot": 5
+      },
+      {
+       "kode": "6625221605-2-2",
+       "deskripsi": "mampu menganalisis berbagai tenses yang digunakan dalam teks akademik yang berbeda",
+       "jenis_nilai": "Tugas",
+       "bobot": 5
+      },
+      {
+       "kode": "6625221605-2-3",
+       "deskripsi": "mampu menggunakan tenses secara tepat dalam menyusun teks akademik yang berbeda",
+       "jenis_nilai": "UTS",
+       "bobot": 10
+      }
+     ]
+    },
+    {
+     "kode": "6625221605-3",
+     "cpl": "66251-CPL-13",
+     "deskripsi": "Membuat kalimat bahasa Inggris dalam berbagai tense dan menggunakannya secara tepat dalam teks dan penulisan akademik berbahasa Inggris",
+     "sub_cpmk": [
+      {
+       "kode": "6625221605-3-1",
+       "deskripsi": "mampu secara teoritis menganalisis jenis teks akademik yang berbeda sesuai sesuai dengan social function, generic structure dan language features dari genre teks tersebut",
+       "jenis_nilai": "UAS",
+       "bobot": 15
+      },
+      {
+       "kode": "6625221605-3-3",
+       "deskripsi": "mampu menyusun teks akademik yang berbeda dengan baik sesuai dengan konsep teoritisnya: social function, generic structures, language features",
+       "jenis_nilai": "Proyek",
+       "bobot": 45
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kode": "6625332612",
+   "nama": "Embeded System",
+   "semester": 6,
+   "sks": 3,
+   "sks_teori": 2,
+   "sks_praktik": 1,
+   "prasyarat": [
+    "Antarmuka dan Arsitektur Komputer",
+    "Dasar Sistem Kendali",
+    "Elektronika Digital",
+    "Sensor dan Tranduser"
+   ],
+   "konsentrasi": null,
+   "cpl": [
+    "66251-CPL-4",
+    "66251-CPL-6"
+   ],
+   "cpmk": [
+    {
+     "kode": "6625332612-1",
+     "cpl": "66251-CPL-6",
+     "deskripsi": "Menerapkan piranti modern (ESP32, IDE) untuk I/O digital & PWM.",
+     "sub_cpmk": [
+      {
+       "kode": "6625332612-1-1",
+       "deskripsi": "Mampu menerapkan toolchain dan memprogram GPIO sebagai output digital dan PWM.",
+       "jenis_nilai": "Tugas",
+       "bobot": 5
+      },
+      {
+       "kode": "6625332612-1-2",
+       "deskripsi": "Mampu menerapkan toolchain dan memprogram GPIO sebagai output digital dan PWM.",
+       "jenis_nilai": "Partisipasi",
+       "bobot": 5
+      }
+     ]
+    },
+    {
+     "kode": "6625332612-2",
+     "cpl": "66251-CPL-6",
+     "deskripsi": "Menerapkan keterampilan integrasi sensor & aktuator via library.",
+     "sub_cpmk": [
+      {
+       "kode": "6625332612-2-1",
+       "deskripsi": "Mampu menerapkan library standar untuk mengintegrasikan sensor digital dan aktuator.",
+       "jenis_nilai": "Kuis",
+       "bobot": 5
+      }
+     ]
+    },
+    {
+     "kode": "6625332612-3",
+     "cpl": "66251-CPL-4",
+     "deskripsi": "Mendesain eksperimen & menganalisis data input (ADC).",
+     "sub_cpmk": [
+      {
+       "kode": "6625332612-3-1",
+       "deskripsi": "Mampu merancang eksperimen untuk validasi data dari input analog (ADC).",
+       "jenis_nilai": "UTS",
+       "bobot": 10
+      },
+      {
+       "kode": "6625332612-3-2",
+       "deskripsi": "Mampu merancang eksperimen untuk validasi data dari input analog (ADC).",
+       "jenis_nilai": "Partisipasi",
+       "bobot": 10
+      }
+     ]
+    },
+    {
+     "kode": "6625332612-4",
+     "cpl": "66251-CPL-4",
+     "deskripsi": "Merancang, melaksanakan, & menganalisis proyek terintegrasi.",
+     "sub_cpmk": [
+      {
+       "kode": "6625332612-4-1",
+       "deskripsi": "Mampu merancang sebuah sistem tertanam terintegrasi dalam bentuk prototipe",
+       "jenis_nilai": "Proyek",
+       "bobot": 15
+      },
+      {
+       "kode": "6625332612-4-2",
+       "deskripsi": "Mampu melaksanakan (membangun dan menguji) purwarupa sistem tertanam sesuai rancangan.",
+       "jenis_nilai": "Proyek",
+       "bobot": 30
+      },
+      {
+       "kode": "6625332612-4-3",
+       "deskripsi": "Mampu menganalisis data performa dari purwarupa dan menyusun argumen teknis.",
+       "jenis_nilai": "UAS",
+       "bobot": 20
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kode": "6625321614",
+   "nama": "Etika Profesi",
+   "semester": 6,
+   "sks": 2,
+   "sks_teori": 2,
+   "sks_praktik": 0,
+   "prasyarat": [],
+   "konsentrasi": null,
+   "cpl": [
+    "66251-CPL-7",
+    "66251-CPL-8",
+    "66251-CPL-9",
+    "66251-CPL-10",
+    "66251-CPL-11"
+   ],
+   "cpmk": [
+    {
+     "kode": "6625321614-1",
+     "cpl": "66251-CPL-10",
+     "deskripsi": "Mampu mengidentifikasi prinsip-prinsip dasar etika profesi dan tanggung jawab insinyur terhadap masyarakat.",
+     "sub_cpmk": [
+      {
+       "kode": "6625321614-1-1",
+       "deskripsi": "Mampu menjelaskan konsep dasar etika, prinsip profesionalisme, dan kode etik insinyur (PII & IEEE).",
+       "jenis_nilai": "Kuis",
+       "bobot": 5
+      }
+     ]
+    },
+    {
+     "kode": "6625321614-2",
+     "cpl": "66251-CPL-7",
+     "deskripsi": "mampu mengkomunikasikan analisis permasalahan etis secara efektif dalam bentuk tulisan dan lisan.",
+     "sub_cpmk": [
+      {
+       "kode": "6625321614-2-1",
+       "deskripsi": "mampu menyajikan analisis studi kasus etis secara terstruktur dan argumentatif dalam diskusi kelas dan sebuah laporan singkat.",
+       "jenis_nilai": "Tugas",
+       "bobot": 5
+      }
+     ]
+    },
+    {
+     "kode": "6625321614-3",
+     "cpl": "66251-CPL-11",
+     "deskripsi": "mampu menganalisis dilema etis yang muncul dari isu-isu keteknikan kontemporer sebagai wujud kesadaran akan pembelajaran sepanjang hayat.",
+     "sub_cpmk": [
+      {
+       "kode": "6625321614-3-1",
+       "deskripsi": "mampu mengevaluasi dampak dan tanggung jawab etis insinyur terkait isu kekinian (misalnya: AI, keberlanjutan, privasi data).",
+       "jenis_nilai": "UTS",
+       "bobot": 10
+      }
+     ]
+    },
+    {
+     "kode": "6625321614-4",
+     "cpl": "66251-CPL-9",
+     "deskripsi": "mampu berkolaborasi secara produktif dalam tim (termasuk lintas budaya) untuk menyelesaikan sebuah proyek etika profesi.",
+     "sub_cpmk": [
+      {
+       "kode": "6625321614-4-1",
+       "deskripsi": "mampu berkontribusi dalam kerja tim, mengelola peran, dan menghargai pendapat yang beragam selama proses pengerjaan proyek kelompok.",
+       "jenis_nilai": "Partisipasi",
+       "bobot": 15
+      }
+     ]
+    },
+    {
+     "kode": "6625321614-5",
+     "cpl": "66251-CPL-8",
+     "deskripsi": "mampu merencanakan, melaksanakan, dan mengevaluasi sebuah proyek analisis kasus etis yang komprehensif sesuai dengan batasan yang diberikan.",
+     "sub_cpmk": [
+      {
+       "kode": "6625321614-5-1",
+       "deskripsi": "mampu menyusun proposal, mengelola pengerjaan, dan menyajikan hasil akhir proyek (laporan dan presentasi) secara sistematis dan tepat waktu.",
+       "jenis_nilai": "Proyek",
+       "bobot": 35
+      },
+      {
+       "kode": "6625321614-5-2",
+       "deskripsi": "mampu melakukan evaluasi kritis terhadap hasil kerja tim, proses, serta kontribusi setiap anggota.",
+       "jenis_nilai": "Proyek",
+       "bobot": 10
+      }
+     ]
+    },
+    {
+     "kode": "6625321614-6",
+     "cpl": "66251-CPL-10",
+     "deskripsi": "mampu mengintegrasikan berbagai prinsip etika untuk merumuskan justifikasi keputusan dalam sebuah permasalahan teknik yang kompleks.",
+     "sub_cpmk": [
+      {
+       "kode": "6625321614-6-1",
+       "deskripsi": "mampu menyusun argumen etis yang koheren dengan mempertimbangkan berbagai kewajiban (publik, perusahaan, profesi) dalam studi kasus berskala besar.",
+       "jenis_nilai": "UAS",
+       "bobot": 20
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kode": "6625332623",
+   "nama": "Kecerdasan Buatan",
+   "semester": 6,
+   "sks": 3,
+   "sks_teori": 2,
+   "sks_praktik": 0,
+   "prasyarat": [
+    "6625322601"
+   ],
+   "konsentrasi": null,
+   "cpl": [
+    "66251-CPL-3",
+    "66251-CPL-4",
+    "66251-CPL-12"
+   ],
+   "cpmk": [
+    {
+     "kode": "6625332623-1",
+     "cpl": "66251-CPL-3",
+     "deskripsi": "Mahasiswa mampu merancang sistem kecerdasan buatan (AI) untuk penyelesaian masalah teknik elektro berdasarkan kebutuhan dan batasan yang ada (kinerja, lingkungan, dan keandalan).",
+     "sub_cpmk": [
+      {
+       "kode": "6625332623-1-1",
+       "deskripsi": "Mahasiswa mampu mengidentifikasi kebutuhan sistem dan merumuskan model AI (seperti ANN, fuzzy, atau sistem pakar) yang sesuai dengan kasus teknik elektro.",
+       "jenis_nilai": "Tugas",
+       "bobot": 10
+      },
+      {
+       "kode": "6625332623-1-2",
+       "deskripsi": "Mahasiswa mampu menyusun arsitektur AI (struktur jaringan, algoritma pelatihan, parameter) dan mengevaluasi performanya menggunakan metrik yang relevan.",
+       "jenis_nilai": "Proyek",
+       "bobot": 20
+      }
+     ]
+    },
+    {
+     "kode": "6625332623-2",
+     "cpl": "66251-CPL-4",
+     "deskripsi": "Mahasiswa mampu merancang dan melakukan eksperimen AI, termasuk pengumpulan data, pelatihan model, serta analisis hasil untuk optimasi kinerja",
+     "sub_cpmk": [
+      {
+       "kode": "6625332623-2-1",
+       "deskripsi": "Mahasiswa mampu mengimplementasikan eksperimen pelatihan dan pengujian algoritma AI menggunakan dataset teknik elektro secara sistematis.",
+       "jenis_nilai": "Proyek",
+       "bobot": 20
+      },
+      {
+       "kode": "6625332623-2-2",
+       "deskripsi": "Mahasiswa mampu menganalisis hasil eksperimen, melakukan tuning parameter (hyperparameter tuning), dan menyimpulkan efektivitas model dengan pendekatan ilmiah.",
+       "jenis_nilai": "UTS",
+       "bobot": 10
+      }
+     ]
+    },
+    {
+     "kode": "6625332623-3",
+     "cpl": "66251-CPL-12",
+     "deskripsi": "Mahasiswa mampu merancang integrasi kecerdasan buatan dalam sistem otomasi industri untuk meningkatkan efisiensi, prediksi, dan pengambilan keputusan.",
+     "sub_cpmk": [
+      {
+       "kode": "6625332623-3-1",
+       "deskripsi": "Mahasiswa mampu mengembangkan model AI untuk aplikasi industri seperti prediksi kegagalan, kontrol adaptif, atau maintenance berbasis AI (predictive maintenance).",
+       "jenis_nilai": "Proyek",
+       "bobot": 20
+      },
+      {
+       "kode": "6625332623-3-2",
+       "deskripsi": "Mahasiswa mampu mengevaluasi, memelihara, dan mengoptimalkan sistem AI dalam otomasi industri agar tetap andal dalam operasi jangka panjang.",
+       "jenis_nilai": "UAS",
+       "bobot": 20
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kode": "6625241624",
+   "nama": "Kewirausahaan berbasis Teknologi",
+   "semester": 6,
+   "sks": 4,
+   "sks_teori": 1,
+   "sks_praktik": 2,
+   "prasyarat": [],
+   "konsentrasi": null,
+   "cpl": [
+    "66251-CPL-1",
+    "66251-CPL-13"
+   ],
+   "cpmk": [
+    {
+     "kode": "6625241624-1",
+     "cpl": "66251-CPL-1",
+     "deskripsi": "Mampu menunjukkan sikap profesional, integritas, antusiasme, dan kemampuan adaptasi dalam konteks kolaborasi tim dan pengembangan ide bisnis.",
+     "sub_cpmk": [
+      {
+       "kode": "6625241624-1-1",
+       "deskripsi": "mampu berkolaborasi dalam tim secara adaptif, menunjukkan antusiasme, dan menjunjung tinggi integritas dalam setiap interaksi dan tugas.",
+       "jenis_nilai": "Partisipasi",
+       "bobot": 15
+      }
+     ]
+    },
+    {
+     "kode": "6625241624-2",
+     "cpl": "66251-CPL-13",
+     "deskripsi": "Mampu menganalisis peluang dan merumuskan ide bisnis teknologi yang inovatif serta dilandasi nilai-nilai etika (5A) dan wawasan kebangsaan/kebahasaan.",
+     "sub_cpmk": [
+      {
+       "kode": "6625241624-2-1",
+       "deskripsi": "mampu menganalisis tren teknologi dan pasar untuk merumuskan ide bisnis yang mengandung aspek keberlanjutan dan beretika (mengintegrasikan nilai 5A).",
+       "jenis_nilai": "Kuis",
+       "bobot": 5
+      }
+     ]
+    },
+    {
+     "kode": "6625241624-3",
+     "cpl": "66251-CPL-13",
+     "deskripsi": "Mampu menyusun dan mengevaluasi Business Model Canvas (BMC), serta menganalisis aspek produk/jasa berbasis teknologi dengan mempertimbangkan konteks keagamaan, konstitusi, dan praktik profesional.",
+     "sub_cpmk": [
+      {
+       "kode": "6625241624-3-1",
+       "deskripsi": "mampu menyusun dan mempresentasikan sembilan elemen kunci BMC untuk ide bisnis teknologi yang realistis dan bertanggung jawab.",
+       "jenis_nilai": "Tugas",
+       "bobot": 5
+      },
+      {
+       "kode": "6625241624-3-2",
+       "deskripsi": "mampu menganalisis desain, value proposition produk, dan merancang strategi pemasaran yang efektif dan adaptif.",
+       "jenis_nilai": "UTS",
+       "bobot": 10
+      }
+     ]
+    },
+    {
+     "kode": "6625241624-4",
+     "cpl": "66251-CPL-13",
+     "deskripsi": "Mampu merancang strategi pemasaran dan menyusun pembukuan sederhana untuk proyek bisnis teknologi, serta mengintegrasikan nilai-nilai 5A dalam setiap praktik manajerial.",
+     "sub_cpmk": [
+      {
+       "kode": "6625241624-4-1",
+       "deskripsi": "mampu mengaplikasikan konsep pembukuan sederhana dan menyusun laporan keuangan awal untuk proyek bisnisnya, serta mengevaluasi kelayakan bisnis.",
+       "jenis_nilai": "Proyek",
+       "bobot": 45
+      },
+      {
+       "kode": "6625241624-4-2",
+       "deskripsi": "mampu menyajikan dan mempertahankan (pitching) proposal bisnis teknologi secara komprehensif, menunjukkan kematangan manajerial dan kepatuhan terhadap nilai-nilai 5A dan konstitusi.",
+       "jenis_nilai": "UAS",
+       "bobot": 20
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kode": "6625321633",
+   "nama": "Manajemen Proyek dan K3",
+   "semester": 6,
+   "sks": 2,
+   "sks_teori": 2,
+   "sks_praktik": 0,
+   "prasyarat": [],
+   "konsentrasi": null,
+   "cpl": [
+    "66251-CPL-7",
+    "66251-CPL-8",
+    "66251-CPL-9"
+   ],
+   "cpmk": [
+    {
+     "kode": "6625321633-1",
+     "cpl": "66251-CPL-7",
+     "deskripsi": "Menjelaskan konsep dasar manajemen proyek dan proses perencanaan strategis dalam bidang teknik",
+     "sub_cpmk": [
+      {
+       "kode": "6625321633-1-2",
+       "deskripsi": "Menjelaskan analisis SWOT, perencanaan berbasis tujuan, dan alokasi sumber daya",
+       "jenis_nilai": "Tugas",
+       "bobot": 5
+      },
+      {
+       "kode": "6625321633-1-4",
+       "deskripsi": "Menganalisis kebutuhan dan strategi jangka panjang untuk pelaksanaan proyek teknik",
+       "jenis_nilai": "UTS",
+       "bobot": 10
+      }
+     ]
+    },
+    {
+     "kode": "6625321633-2",
+     "cpl": "66251-CPL-8",
+     "deskripsi": "Menerapkan prinsip pengorganisasian, koordinasi, dan pengendalian dalam pelaksanaan kegiatan teknik",
+     "sub_cpmk": [
+      {
+       "kode": "6625321633-2-1",
+       "deskripsi": "Menerapkan prinsip koordinasi lintas fungsi dan kolaborasi tim teknik, Melakukan kontrol waktu, mutu, dan biaya menggunakan indikator manajerial",
+       "jenis_nilai": "Proyek",
+       "bobot": 25
+      },
+      {
+       "kode": "6625321633-2-4",
+       "deskripsi": "Melakukan kontrol waktu, mutu, dan biaya menggunakan indikator manajerial",
+       "jenis_nilai": "Proyek",
+       "bobot": 5
+      }
+     ]
+    },
+    {
+     "kode": "6625321633-3",
+     "cpl": "66251-CPL-8",
+     "deskripsi": "Menjelaskan prinsip dasar manajemen proyek dan K3 dalam konteks teknik elektro",
+     "sub_cpmk": [
+      {
+       "kode": "6625321633-3-1",
+       "deskripsi": "Mendeskripsikan tahapan dan siklus manajemen proyek teknik elektro",
+       "jenis_nilai": "Partisipasi",
+       "bobot": 5
+      },
+      {
+       "kode": "6625321633-3-3",
+       "deskripsi": "Menguraikan prinsip-prinsip K3 berdasarkan regulasi nasional dan standar industri (ISO 45001, Permen Ketenagakerjaan) serta menjelaskan dampak risiko kerja pada proyek elektro dan pentingnya penerapan K3",
+       "jenis_nilai": "Partisipasi",
+       "bobot": 20
+      }
+     ]
+    },
+    {
+     "kode": "6625321633-4",
+     "cpl": "66251-CPL-9",
+     "deskripsi": "Menerapkan prinsip kolaborasi, komunikasi efektif, dan resolusi konflik dalam tim proyek",
+     "sub_cpmk": [
+      {
+       "kode": "6625321633-4-1",
+       "deskripsi": "Melakukan kolaborasi dan pembagian tugas berbasis keterampilan masing-masing anggota",
+       "jenis_nilai": "Proyek",
+       "bobot": 10
+      },
+      {
+       "kode": "6625321633-4-3",
+       "deskripsi": "Menerapkan metode resolusi konflik (negosiasi, mediasi) saat terjadi ketidaksepakatan dalam tim",
+       "jenis_nilai": "UAS",
+       "bobot": 20
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kode": "6625321647",
+   "nama": "Pendidikan Pancasila",
+   "semester": 6,
+   "sks": 2,
+   "sks_teori": 1,
+   "sks_praktik": 1,
+   "prasyarat": [],
+   "konsentrasi": null,
+   "cpl": [
+    "66251-CPL-1",
+    "66251-CPL-13"
+   ],
+   "cpmk": [
+    {
+     "kode": "6625321647-1",
+     "cpl": "66251-CPL-1",
+     "deskripsi": "mampu menunjukkan sikap etis sebagai implementasi nilai-nilai pancasila dalam menentukan dasar kebijakan negara",
+     "sub_cpmk": [
+      {
+       "kode": "6625321647-1-1",
+       "deskripsi": "Mahasiswa mampu menjelaskan konsep Pancasila sebagai sebuah sistem etika serta Menggali Pancasila sebagai sistem etika dari berbagai sumber dan Membangun keyakinan untuk mengadapi tantangan dan dinamika sistem etika dari Pancasila",
+       "jenis_nilai": "Partisipasi",
+       "bobot": 5
+      },
+      {
+       "kode": "6625321647-1-2",
+       "deskripsi": "Mahasiswa mampu mengaktualisasikan nilai-nilai Pancasila dalam kehidupan bermasyarakat, bernegara, dan berbangsa",
+       "jenis_nilai": "Partisipasi",
+       "bobot": 5
+      }
+     ]
+    },
+    {
+     "kode": "6625321647-2",
+     "cpl": "66251-CPL-1",
+     "deskripsi": "mampu menunjukkan dasar konseptual Pancasila sebagai sistem filosofis dan ideologi bangsa dalam konteks UUD 45 dan dasar negara",
+     "sub_cpmk": [
+      {
+       "kode": "6625321647-2-1",
+       "deskripsi": "Mahasiswa mampu mengkorelasikan antara agama, negara, dan Pancasila dan mambandingkan perbedaan hukum agama dan hukum negara (Pancasila)",
+       "jenis_nilai": "Partisipasi",
+       "bobot": 5
+      },
+      {
+       "kode": "6625321647-2-2",
+       "deskripsi": "Mahasiswa mampu menyusun artikel ilmiah melalui implementasi nilai-nilai Pancasila berdasarkan studi kasus pada konteks 4A (antibullying, anti kekerasan seksual, antikorupsi, dan anti toleransi)",
+       "jenis_nilai": "Tugas",
+       "bobot": 10
+      }
+     ]
+    },
+    {
+     "kode": "6625321647-3",
+     "cpl": "66251-CPL-13",
+     "deskripsi": "mampu mengaktualisasikan nilai-nilai Pancasila serta mengkorelasikan dengan 5A (anti korupsi, anti toleransi, anti perundungan, anti kekerasan seksual, dan anti narkoba serta mengkorelasikan dengan dasar hukum di Indonesia",
+     "sub_cpmk": [
+      {
+       "kode": "6625321647-3-1",
+       "deskripsi": "Mahasiswa mampu menjabarkan Pancasila sebagai dasar nilai perkembangan ilmu Menjelaskan konsep Pancasila sebagai dasar nilai pengembangan ilmu serta mengidentifikasi pentingnya Pancasila sebagai dasar nilai pengembangan ilmu",
+       "jenis_nilai": "Kuis",
+       "bobot": 5
+      },
+      {
+       "kode": "6625321647-3-2",
+       "deskripsi": "Mahasiswa mampu mendeskripsikan esensi dan urgensi Pancasila sebagai dasar nilai persatuan sebagai dasar pengembangan ilmu serta Menganalisa pentingnya Pancasila sebagai dasar nilai pengembangan ilmu untuk persatuan dan kesatuan NKRI",
+       "jenis_nilai": "UTS",
+       "bobot": 10
+      }
+     ]
+    },
+    {
+     "kode": "6625321647-4",
+     "cpl": "66251-CPL-13",
+     "deskripsi": "mampu bertanggungjawab dan mengembangkan pancasila sebagai ilmu pengetahuan",
+     "sub_cpmk": [
+      {
+       "kode": "6625321647-4-1",
+       "deskripsi": "Mahasiswa mampu memahami secara historis Pendidikan Pancasila dan mengidentifikasi pentingnya Pendidikan Pancasila untuk kemajuan moral bangsa",
+       "jenis_nilai": "Proyek",
+       "bobot": 15
+      },
+      {
+       "kode": "6625321647-4-2",
+       "deskripsi": "Mahasiswa dapat menunjukkan konseptual Pancasila sebagai worldview bangsa serta Menggali makna yang terkandung dalam Pancasila sebagai refleksi  berfikir dan penerapannya dalam kehidupan bermasyarakat, berbangsa, dan bernegara",
+       "jenis_nilai": "Proyek",
+       "bobot": 25
+      },
+      {
+       "kode": "6625321647-4-3",
+       "deskripsi": "Mahasiswa dapat menunjukkan konseptual Pancasila sebagai worldview bangsa serta Menggali makna yang terkandung dalam Pancasila sebagai refleksi  berfikir dan penerapannya dalam kehidupan bermasyarakat, berbangsa, dan bernegara",
+       "jenis_nilai": "UAS",
+       "bobot": 20
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kode": "6625332651",
+   "nama": "PLC",
+   "semester": 6,
+   "sks": 3,
+   "sks_teori": 1,
+   "sks_praktik": 2,
+   "prasyarat": [
+    "Dasar Sistem Kendali",
+    "Elektronika Digital",
+    "Matematika Diskrit"
+   ],
+   "konsentrasi": null,
+   "cpl": [
+    "66251-CPL-4",
+    "66251-CPL-12"
+   ],
+   "cpmk": [
+    {
+     "kode": "6625332651-1",
+     "cpl": "66251-CPL-12",
+     "deskripsi": "Merancang dan mengimplementasikan sistem kontrol industri dengan mempertimbangkan aspek keamanan, efisiensi, dan keandalan.",
+     "sub_cpmk": [
+      {
+       "kode": "6625332651-1-1",
+       "deskripsi": "Merancang dan mengimplementasikan PLC/HMI dan mengintegrasikan dengan perangkat lain menjadi sebuah sistem kontrol industri",
+       "jenis_nilai": "Proyek",
+       "bobot": 40
+      }
+     ]
+    },
+    {
+     "kode": "6625332651-2",
+     "cpl": "66251-CPL-4",
+     "deskripsi": "Memahami konsep dasar sistem kontrol industri, peran PLC dalam otomasi industri, dan standar komunikasi dalam sistem kontrol.",
+     "sub_cpmk": [
+      {
+       "kode": "6625332651-2-1",
+       "deskripsi": "Memahami konsep dasar sistem kontrol industri, peran PLC dalam otomasi industri, dan standar komunikasi dalam sistem kontrol khususnya yang dapat dikerjakan oleh fitur PLC/HMI LPS070 Autonics",
+       "jenis_nilai": "Partisipasi",
+       "bobot": 5
+      }
+     ]
+    },
+    {
+     "kode": "6625332651-3",
+     "cpl": "66251-CPL-4",
+     "deskripsi": "Mengembangkan program PLC menggunakan bahasa pemrograman standar ladder diagram , melakukan simulasi dan ujicoba menggunakan perangkat lunak simulasi",
+     "sub_cpmk": [
+      {
+       "kode": "6625332651-3-1",
+       "deskripsi": "Mengembangkan program PLC menggunakan bahasa pemrograman standar Ladder untuk fitur Input/Ouput, Timer, Counter",
+       "jenis_nilai": "UTS",
+       "bobot": 10
+      },
+      {
+       "kode": "6625332651-3-2",
+       "deskripsi": "Mengembangkan program PLC menggunakan bahasa pemrograman standar Ladder untuk fitur Aritmatik dan komunikasi Modbus",
+       "jenis_nilai": "UAS",
+       "bobot": 20
+      }
+     ]
+    },
+    {
+     "kode": "6625332651-4",
+     "cpl": "66251-CPL-4",
+     "deskripsi": "Menggunakan dan mengintegrasikan sensor, aktuator, HMI (Human Machine Interface), dan SCADA (Supervisory Control and Data Acquisition) dalam sistem kontrol industri berbasis PLC.",
+     "sub_cpmk": [
+      {
+       "kode": "6625332651-4-1",
+       "deskripsi": "Menggunakan dan mengintegrasikan controller TK4S, Converter CN6000 dan sensor analog dengan PLC /HMI",
+       "jenis_nilai": "Proyek",
+       "bobot": 25
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kode": "6625322603",
+   "nama": "Antarmuka dan Arsitektur Komputer",
+   "semester": 7,
+   "sks": 3,
+   "sks_teori": 2,
+   "sks_praktik": 1,
+   "prasyarat": [
+    "Komunikasi Data",
+    "Komunikasi Nirkabel"
+   ],
+   "konsentrasi": null,
+   "cpl": [
+    "66251-CPL-3",
+    "66251-CPL-4",
+    "66251-CPL-5"
+   ],
+   "cpmk": [
+    {
+     "kode": "6625322603-1",
+     "cpl": "66251-CPL-5",
+     "deskripsi": "Mahasiswa mengetahui dan memahami tentang  komponen yang di gunakan dalam komputer, Mengetahui arsitektur dasar komputer dan mikrokontroler dan mampu menganalisis hubungan antar unit prosesor dan antarmuka perangkat dalam sistem kontrol",
+     "sub_cpmk": [
+      {
+       "kode": "6625322603-1-1",
+       "deskripsi": "Pengenalan matakuliah, kontrak perkuliahan dan Tujuan pembelajaran Antarmuka dan Arsitektur Komputer, Menjelaskan arsitektur mikrokontroler, Menjelaskan elemen dasar CPU, ALU, register, memori, dan perangkat I/O, Menganalisis sistem bus, memori, register dan interrupt mikrokontroler, Menjelaskan peran sistem interrupt pada sistem kendali otomatis, (UTS) Ujian Tengah Semester",
+       "jenis_nilai": "Kuis",
+       "bobot": 10
+      }
+     ]
+    },
+    {
+     "kode": "6625322603-2",
+     "cpl": "66251-CPL-3",
+     "deskripsi": "Mampu mendesain antarmuka mikrokontroler dengan sensor dan aktuator industri, serta mampu mengimplementasikan protokol komunikasi data antar perangkat otomasi",
+     "sub_cpmk": [
+      {
+       "kode": "6625322603-2-1",
+       "deskripsi": "Merancang skema koneksi antara sensor, aktuator, dan mikrokontroler, Merancang skema koneksi antara sensor, aktuator, dan mikrokontroler, Menggunakan protokol komunikasi serial, I2C, SPI dalam integrasi mikrokontroler, Mengimplementasikan komunikasi antar perangkat menggunakan Modbus",
+       "jenis_nilai": "Tugas",
+       "bobot": 20
+      },
+      {
+       "kode": "6625322603-2-2",
+       "deskripsi": "UTS (Ujian Tengah Semester",
+       "jenis_nilai": "UTS",
+       "bobot": 10
+      }
+     ]
+    },
+    {
+     "kode": "6625322603-3",
+     "cpl": "66251-CPL-4",
+     "deskripsi": "Mengintegrasikan mikrokontroler atau komputer embedded dalam sistem otomasi sederhana",
+     "sub_cpmk": [
+      {
+       "kode": "6625322603-3-1",
+       "deskripsi": "Mendesain sistem kendali otomatis menggunakan sensor dan mikrokontroler, Mengimplementasikan sistem pengendali berbasis Arduino/ESP32, Mendeteksi dan memperbaiki kesalahan logika dan koneksi pada sistem antarmuka industri, Melakukan presentasi proyek akhir sistem otomasi berbasis mikrokontroler",
+       "jenis_nilai": "Proyek",
+       "bobot": 40
+      }
+     ]
+    },
+    {
+     "kode": "6625322603-4",
+     "cpl": "66251-CPL-3",
+     "deskripsi": "Menunjukkan sikap profesional, kolaboratif, dan bertanggung jawab dalam proyek industri",
+     "sub_cpmk": [
+      {
+       "kode": "6625322603-4-1",
+       "deskripsi": "UAS (Ujian Akhir Semester)",
+       "jenis_nilai": "UAS",
+       "bobot": 20
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kode": "6625421613",
+   "nama": "Energi Terbarukan",
+   "semester": 7,
+   "sks": 2,
+   "sks_teori": 2,
+   "sks_praktik": 0,
+   "prasyarat": [],
+   "konsentrasi": "Energi Terbarukan",
+   "cpl": [
+    "66251-CPL-2",
+    "66251-CPL-3"
+   ],
+   "cpmk": [
+    {
+     "kode": "6625421613-1",
+     "cpl": "66251-CPL-2",
+     "deskripsi": "Menjelaskan prinsip dasar berbagai sumber energi terbarukan dan karakteristiknya",
+     "sub_cpmk": [
+      {
+       "kode": "6625421613-1-1",
+       "deskripsi": "Mengidentifikasi jenis sumber energi terbarukan: surya, angin, hidro, bioenergi, panas bumi",
+       "jenis_nilai": "Partisipasi",
+       "bobot": 5
+      },
+      {
+       "kode": "6625421613-1-2",
+       "deskripsi": "Menjelaskan konsep energi primer dan sekunder dalam sistem kelistrikan",
+       "jenis_nilai": "Kuis",
+       "bobot": 5
+      },
+      {
+       "kode": "6625421613-1-3",
+       "deskripsi": "Membandingkan efisiensi dan kelebihan/kekurangan masing-masing sumber energi",
+       "jenis_nilai": "Partisipasi",
+       "bobot": 25
+      }
+     ]
+    },
+    {
+     "kode": "6625421613-2",
+     "cpl": "66251-CPL-3",
+     "deskripsi": "Menganalisis sistem konversi energi terbarukan dan faktor teknis/ekonomisnya",
+     "sub_cpmk": [
+      {
+       "kode": "6625421613-2-1",
+       "deskripsi": "Menganalisis konfigurasi sistem PV, turbin angin, mikrohidro dan biogas beserta evaluasi aspek ekonomis seperti LCOE (Levelized Cost of Energy), ROI, dan TCO",
+       "jenis_nilai": "UTS",
+       "bobot": 10
+      },
+      {
+       "kode": "6625421613-2-5",
+       "deskripsi": "Memahami standar teknis dan regulasi nasional terkait integrasi sistem energi terbarukan",
+       "jenis_nilai": "Tugas",
+       "bobot": 10
+      }
+     ]
+    },
+    {
+     "kode": "6625421613-3",
+     "cpl": "66251-CPL-3",
+     "deskripsi": "Merancang solusi implementasi energi terbarukan untuk kebutuhan kelistrikan lokal",
+     "sub_cpmk": [
+      {
+       "kode": "6625421613-3-1",
+       "deskripsi": "Melakukan studi kelayakan teknis dan sosial proyek energi terbarukan skala kecil dan Mendesain sistem pembangkit hybrid (contoh: solar-wind, solar-biomass) sesuai kebutuhan",
+       "jenis_nilai": "Proyek",
+       "bobot": 25
+      },
+      {
+       "kode": "6625421613-3-7",
+       "deskripsi": "Menyusun proposal teknis dan rencana implementasi sistem energi terbarukan berbasis masyarakat",
+       "jenis_nilai": "UAS",
+       "bobot": 20
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kode": "6625422627",
+   "nama": "Konversi Energi",
+   "semester": 7,
+   "sks": 2,
+   "sks_teori": 2,
+   "sks_praktik": 0,
+   "prasyarat": [],
+   "konsentrasi": null,
+   "cpl": [
+    "66251-CPL-5"
+   ],
+   "cpmk": [
+    {
+     "kode": "6625422627-1",
+     "cpl": "66251-CPL-5",
+     "deskripsi": "Mahasiswa memahami prinsip dasar konversi energi dan hukum termodinamika yang mendukungnya.",
+     "sub_cpmk": [
+      {
+       "kode": "6625422627-1-1",
+       "deskripsi": "menjelaskan Hukum Pertama dan Kedua Termodinamika dan mendefinisikan dan menghitung konsep energi, kerja, panas, dan efisiensi.",
+       "jenis_nilai": "Partisipasi",
+       "bobot": 10
+      },
+      {
+       "kode": "6625422627-1-2",
+       "deskripsi": "mendefinisikan dan menghitung konsep energi, kerja, panas, dan efisiensi.",
+       "jenis_nilai": "UTS",
+       "bobot": 10
+      }
+     ]
+    },
+    {
+     "kode": "6625422627-2",
+     "cpl": "66251-CPL-5",
+     "deskripsi": "menganalisis efisiensi konversi energi pada sistem pembangkit listrik dan sistem lainnya.",
+     "sub_cpmk": [
+      {
+       "kode": "6625422627-2-1",
+       "deskripsi": "menghitung efisiensi total dari sistem konversi multi-tahap dan membuat serta menganalisis diagram Sankey untuk memvisualisasikan aliran dan kerugian energi.",
+       "jenis_nilai": "Proyek",
+       "bobot": 30
+      },
+      {
+       "kode": "6625422627-2-3",
+       "deskripsi": "membuat dan menganalisis diagram Sankey untuk memvisualisasikan aliran dan kerugian energi.",
+       "jenis_nilai": "UAS",
+       "bobot": 20
+      }
+     ]
+    },
+    {
+     "kode": "6625422627-3",
+     "cpl": "66251-CPL-5",
+     "deskripsi": "mengevaluasi dan mengoptimalkan sistem konversi energi berdasarkan prinsip efisiensi dan keberlanjutan.",
+     "sub_cpmk": [
+      {
+       "kode": "6625422627-3-1",
+       "deskripsi": "melakukan audit energi sederhana untuk mengidentifikasi potensi penghematan dan mengusulkan metode peningkatan efisiensi (misal: penggunaan Variable Speed Drive pada motor).",
+       "jenis_nilai": "Tugas",
+       "bobot": 5
+      }
+     ]
+    },
+    {
+     "kode": "6625422627-4",
+     "cpl": "66251-CPL-5",
+     "deskripsi": "menjelaskan berbagai metode konversi energi seperti mekanik ke listrik, termal ke listrik, dan sebaliknya.",
+     "sub_cpmk": [
+      {
+       "kode": "6625422627-4-2",
+       "deskripsi": "menjelaskan prinsip konversi energi pada sensor (misal: termokopel) dan aktuator (misal: solenoid valve) dan proses konversi energi elektromekanik pada motor dan generator.",
+       "jenis_nilai": "Tugas",
+       "bobot": 5
+      }
+     ]
+    },
+    {
+     "kode": "6625422627-5",
+     "cpl": "66251-CPL-5",
+     "deskripsi": "merancang sistem konversi energi berbasis kebutuhan industri dan teknologi modern.",
+     "sub_cpmk": [
+      {
+       "kode": "6625422627-5-2",
+       "deskripsi": "merancang sistem penggerak mekanik (misal: konveyor) dengan mempertimbangkan efisiensi energi dan memilih spesifikasi komponen konversi energi (motor, pompa, generator) untuk aplikasi industri.",
+       "jenis_nilai": "Partisipasi",
+       "bobot": 20
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kode": "6625421631",
+   "nama": "Manajemen Energi dan sistem Hybrid",
+   "semester": 7,
+   "sks": 2,
+   "sks_teori": 2,
+   "sks_praktik": 0,
+   "prasyarat": [],
+   "konsentrasi": "Energi Terbarukan",
+   "cpl": [
+    "66251-CPL-2",
+    "66251-CPL-3"
+   ],
+   "cpmk": [
+    {
+     "kode": "6625421631-1",
+     "cpl": "66251-CPL-2",
+     "deskripsi": "Memahami prinsip dasar manajemen energi dan sistem energi hybrid",
+     "sub_cpmk": [
+      {
+       "kode": "6625421631-1-1",
+       "deskripsi": "Menjelaskan konsep dasar manajemen energi dalam konteks efisiensi dan keberlanjutan.",
+       "jenis_nilai": "Kuis",
+       "bobot": 2
+      },
+      {
+       "kode": "6625421631-1-2",
+       "deskripsi": "Mengidentifikasi berbagai jenis sumber energi dan karakteristiknya (konvensional dan terbarukan).",
+       "jenis_nilai": "Tugas",
+       "bobot": 4
+      },
+      {
+       "kode": "6625421631-1-3",
+       "deskripsi": "Mendeskripsikan prinsip kerja sistem hybrid energi (misalnya kombinasi PV-diesel, PV-battery, dll).",
+       "jenis_nilai": "Tugas",
+       "bobot": 5
+      }
+     ]
+    },
+    {
+     "kode": "6625421631-2",
+     "cpl": "66251-CPL-3",
+     "deskripsi": "Menganalisis performa dan efisiensi sistem energi hybrid",
+     "sub_cpmk": [
+      {
+       "kode": "6625421631-2-1",
+       "deskripsi": "Menghitung kebutuhan energi dan potensi sumber energi lokal untuk sistem hybrid.",
+       "jenis_nilai": "Tugas",
+       "bobot": 5
+      },
+      {
+       "kode": "6625421631-2-2",
+       "deskripsi": "Menganalisis efisiensi konversi energi dan losses dalam sistem hybrid.",
+       "jenis_nilai": "Partisipasi",
+       "bobot": 25
+      },
+      {
+       "kode": "6625421631-2-4",
+       "deskripsi": "Mengevaluasi performa sistem hybrid berdasarkan parameter teknis dan ekonomis.",
+       "jenis_nilai": "UTS",
+       "bobot": 10
+      }
+     ]
+    },
+    {
+     "kode": "6625421631-3",
+     "cpl": "66251-CPL-3",
+     "deskripsi": "Merancang solusi sistem energi hybrid yang efisien dan berkelanjutan",
+     "sub_cpmk": [
+      {
+       "kode": "6625421631-3-1",
+       "deskripsi": "Merancang konfigurasi sistem hybrid berdasarkan kebutuhan energi dan sumber daya yang tersedia serta mampu Menggunakan perangkat lunak simulasi (misalnya HOMER, PVsyst) untuk optimasi sistem hybrid.",
+       "jenis_nilai": "Proyek",
+       "bobot": 29
+      },
+      {
+       "kode": "6625421631-3-4",
+       "deskripsi": "Menyusun proposal teknis dan ekonomis untuk implementasi sistem hybrid di lokasi tertentu.",
+       "jenis_nilai": "UAS",
+       "bobot": 20
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kode": "6625421632",
+   "nama": "Manajemen Industri",
+   "semester": 7,
+   "sks": 2,
+   "sks_teori": 0,
+   "sks_praktik": 0,
+   "prasyarat": [],
+   "konsentrasi": "Otomasi Industri",
+   "cpl": [
+    "66251-CPL-8",
+    "66251-CPL-11",
+    "66251-CPL-12"
+   ],
+   "cpmk": [
+    {
+     "kode": "6625421632-1",
+     "cpl": "66251-CPL-11",
+     "deskripsi": "Mampu memahami kebutuhan akan pembelajaran sepanjang hayat, termasuk akses terhadap pengetahuan terkait isu-isu kekinian di bidang industri",
+     "sub_cpmk": [
+      {
+       "kode": "6625421632-1-1",
+       "deskripsi": "Mengidentifikasi perkembangan, tren, dan isu-isu terkini yang relevan dengan praktik manajemen industri",
+       "jenis_nilai": "Proyek",
+       "bobot": 15
+      },
+      {
+       "kode": "6625421632-1-5",
+       "deskripsi": "Mengakses dan memanfaatkan sumber pengetahuan terbaru untuk pengembangan diri dan peningkatan kompetensi profesional secara berkelanjutan.",
+       "jenis_nilai": "UTS",
+       "bobot": 10
+      }
+     ]
+    },
+    {
+     "kode": "6625421632-2",
+     "cpl": "66251-CPL-12",
+     "deskripsi": "Mahasiswa mampu merancang, mengoperasikan, dan memelihara sistem otomasi industri secara efektif dengan mempertimbangkan efisiensi, keandalan, dan keselamatan kerja",
+     "sub_cpmk": [
+      {
+       "kode": "6625421632-2-1",
+       "deskripsi": "mengidentifikasi kebutuhan proses industri dan menetapkan spesifikasi teknis sistem otomasi yang sesuai",
+       "jenis_nilai": "Proyek",
+       "bobot": 15
+      },
+      {
+       "kode": "6625421632-2-3",
+       "deskripsi": "merancang sistem otomasi industri, termasuk pemilihan komponen seperti sensor, aktuator, pengendali, dan perangkat lunak dan mengoperasikan sistem otomasi industri dengan memahami prinsip kerja dan integrasi antar subsistem secara menyeluruh",
+       "jenis_nilai": "Proyek",
+       "bobot": 25
+      }
+     ]
+    },
+    {
+     "kode": "6625421632-3",
+     "cpl": "66251-CPL-8",
+     "deskripsi": "Mampu merencanakan, menyelesaikan, dan mengevaluasi tugas manajerial industri dalam batasan yang ada.",
+     "sub_cpmk": [
+      {
+       "kode": "6625421632-3-1",
+       "deskripsi": "Menyusun dan melaksanakan rencana kerja sesuai batasan sumber daya, waktu, dan kebijakan industri",
+       "jenis_nilai": "Partisipasi",
+       "bobot": 15
+      },
+      {
+       "kode": "6625421632-3-3",
+       "deskripsi": "Mengevaluasi hasil kerja berdasarkan ketercapaian tujuan dan efisiensi penggunaan sumber daya",
+       "jenis_nilai": "UAS",
+       "bobot": 20
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kode": "6625322648",
+   "nama": "Pengolahan Citra",
+   "semester": 7,
+   "sks": 2,
+   "sks_teori": 2,
+   "sks_praktik": 0,
+   "prasyarat": [
+    "Pengolahan Isyarat Digital"
+   ],
+   "konsentrasi": "Komunikasi dan komputer",
+   "cpl": [
+    "66251-CPL-5",
+    "66251-CPL-6"
+   ],
+   "cpmk": [
+    {
+     "kode": "6625322648-1",
+     "cpl": "66251-CPL-5",
+     "deskripsi": "Mahasiswa mampu dan paham tentang mata kuliah pengolahan citra, mengetahui aplikasi dari teknik pra-pemrosesan citra industri",
+     "sub_cpmk": [
+      {
+       "kode": "6625322648-1-1",
+       "deskripsi": "Menjelaskan konsep dasar citra digital dan relevansinya pada sistem otomasi industri, Mengklasifikasikan jenis dan format citra yang digunakan dalam industri",
+       "jenis_nilai": "Kuis",
+       "bobot": 10
+      }
+     ]
+    },
+    {
+     "kode": "6625322648-2",
+     "cpl": "66251-CPL-6",
+     "deskripsi": "Mahasiswa mampu melakukan teknik dasar pengolahan citra dan aplikasinya di industri",
+     "sub_cpmk": [
+      {
+       "kode": "6625322648-2-1",
+       "deskripsi": "Mengimplementasikan grayscale, filtering, histogram equalization pada citra industri, Mendesain proses segmentasi objek industri (thresholding, edge detection, region growing), Mendesain proses segmentasi objek industri (thresholding, edge detection, region growing)",
+       "jenis_nilai": "Tugas",
+       "bobot": 20
+      },
+      {
+       "kode": "6625322648-2-2",
+       "deskripsi": "UTS (Ujian Tengah Semester)",
+       "jenis_nilai": "UTS",
+       "bobot": 10
+      }
+     ]
+    },
+    {
+     "kode": "6625322648-3",
+     "cpl": "66251-CPL-6",
+     "deskripsi": "Mahasiswa mampu mendesain sistem vision untuk otomasi pengecekan kualitas produk, Mahasiswa mampu untuk mengevaluasi sistem pengolahan citra berbasis otomasi dengan mengintegrasikan pengolahan citra dengan sistem otomasi cerdas (IoT, PLC), Mengidentifikasi fitur-fitur penting citra industri untuk analisis",
+     "sub_cpmk": [
+      {
+       "kode": "6625322648-3-1",
+       "deskripsi": "Mengimplementasikan machine vision berbasis sensor dan kamera untuk kualitas produk, Mengimplementasikan machine vision berbasis sensor dan kamera untuk kualitas produk, Mendesain aplikasi pengolahan citra untuk monitoring proses industri otomatis, Mengevaluasi performa dan optimasi sistem berbasis kasus industri nyata, Mengembangkan sistem terintegrasi antara image processing dan kendali otomasi, Menggunakan morfologi, blob detection, ROI untuk ekstraksi fitur citra",
+       "jenis_nilai": "Proyek",
+       "bobot": 40
+      }
+     ]
+    },
+    {
+     "kode": "6625322648-4",
+     "cpl": "66251-CPL-5",
+     "deskripsi": "Mahasiswa mampu menyelesaikan soal UAS (Ujian Akhir Semester), yang mencakup pada pertemuan ke 9 sampai 15",
+     "sub_cpmk": [
+      {
+       "kode": "6625322648-4-2",
+       "deskripsi": "Ujian Tengah Semester (UAS)",
+       "jenis_nilai": "UAS",
+       "bobot": 20
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kode": "6625745652",
+   "nama": "Praktek Kerja Lapangan (PKL)",
+   "semester": 7,
+   "sks": 4,
+   "sks_teori": 0,
+   "sks_praktik": 0,
+   "prasyarat": [],
+   "konsentrasi": null,
+   "cpl": [
+    "66251-CPL-6",
+    "66251-CPL-7",
+    "66251-CPL-8",
+    "66251-CPL-9",
+    "66251-CPL-10",
+    "66251-CPL-12"
+   ],
+   "cpmk": [
+    {
+     "kode": "6625745652-1",
+     "cpl": "66251-CPL-10",
+     "deskripsi": "Melakukan pemeliharaan dan troubleshooting perangkat otomasi industri",
+     "sub_cpmk": [
+      {
+       "kode": "6625745652-1-1",
+       "deskripsi": "Mengidentifikasi dan menganalisis gangguan sistem menggunakan alat bantu diagnostik.",
+       "jenis_nilai": "Proyek",
+       "bobot": 15
+      }
+     ]
+    },
+    {
+     "kode": "6625745652-2",
+     "cpl": "66251-CPL-11",
+     "deskripsi": "Melakukan pemeliharaan dan troubleshooting perangkat otomasi industri",
+     "sub_cpmk": [
+      {
+       "kode": "6625745652-2-1",
+       "deskripsi": "Melakukan perbaikan dan penggantian komponen sesuai prosedur pemeliharaan preventif dan korektif.",
+       "jenis_nilai": "Proyek",
+       "bobot": 15
+      }
+     ]
+    },
+    {
+     "kode": "6625745652-3",
+     "cpl": "66251-CPL-6",
+     "deskripsi": "Mampu menganalisa implementasi istem otomasi industri di perusahaan",
+     "sub_cpmk": [
+      {
+       "kode": "6625745652-3-1",
+       "deskripsi": "Melaksanakan instalasi perangkat otomasi sesuai dengan diagram wiring dan standar keselamatan kerja.",
+       "jenis_nilai": "Proyek",
+       "bobot": 10
+      },
+      {
+       "kode": "6625745652-3-2",
+       "deskripsi": "Mengidentifikasi komponen utama sistem otomasi (PLC, sensor, aktuator, HMI, dll).",
+       "jenis_nilai": "Proyek",
+       "bobot": 10
+      }
+     ]
+    },
+    {
+     "kode": "6625745652-4",
+     "cpl": "66251-CPL-7",
+     "deskripsi": "Mampu menganalisa implementasi istem otomasi industri di perusahaan",
+     "sub_cpmk": [
+      {
+       "kode": "6625745652-4-1",
+       "deskripsi": "Menguji hasil instalasi untuk memastikan sistem berfungsi sesuai spesifikasi.",
+       "jenis_nilai": "Proyek",
+       "bobot": 10
+      }
+     ]
+    },
+    {
+     "kode": "6625745652-5",
+     "cpl": "66251-CPL-7",
+     "deskripsi": "Merancang sistem otomasi industri berdasarkan kebutuhan proses",
+     "sub_cpmk": [
+      {
+       "kode": "6625745652-5-1",
+       "deskripsi": "Menganalisis kebutuhan proses industri untuk menentukan spesifikasi sistem otomasi.",
+       "jenis_nilai": "Proyek",
+       "bobot": 10
+      }
+     ]
+    },
+    {
+     "kode": "6625745652-6",
+     "cpl": "66251-CPL-8",
+     "deskripsi": "Merancang sistem otomasi industri berdasarkan kebutuhan proses",
+     "sub_cpmk": [
+      {
+       "kode": "6625745652-6-1",
+       "deskripsi": "Membuat diagram kontrol dan logika kerja sistem menggunakan perangkat lunak (misalnya ladder diagram di PLC).",
+       "jenis_nilai": "Proyek",
+       "bobot": 10
+      },
+      {
+       "kode": "6625745652-6-2",
+       "deskripsi": "Menyusun rancangan sistem otomasi yang efisien dan dapat diintegrasikan dengan sistem yang ada.",
+       "jenis_nilai": "Proyek",
+       "bobot": 10
+      }
+     ]
+    },
+    {
+     "kode": "6625745652-7",
+     "cpl": "66251-CPL-9",
+     "deskripsi": "Melakukan pemeliharaan dan troubleshooting perangkat otomasi industri",
+     "sub_cpmk": [
+      {
+       "kode": "6625745652-7-1",
+       "deskripsi": "Melakukan inspeksi berkala terhadap perangkat otomasi untuk mendeteksi potensi kerusakan.",
+       "jenis_nilai": "Proyek",
+       "bobot": 10
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kode": "6625321638",
+   "nama": "Rekayasa Teknik Elektro",
+   "semester": 7,
+   "sks": 2,
+   "sks_teori": 2,
+   "sks_praktik": 0,
+   "prasyarat": [],
+   "konsentrasi": null,
+   "cpl": [
+    "66251-CPL-8",
+    "66251-CPL-9",
+    "66251-CPL-11"
+   ],
+   "cpmk": [
+    {
+     "kode": "6625321638-1",
+     "cpl": "66251-CPL-8",
+     "deskripsi": "Menyusun rancangan proposal penelitian tugas akhir berbasis engineering design process",
+     "sub_cpmk": [
+      {
+       "kode": "6625321638-1-1",
+       "deskripsi": "Merumuskan latar belakang, rumusan masalah, dan tujuan penelitian secara sistematis.",
+       "jenis_nilai": "UAS",
+       "bobot": 20
+      }
+     ]
+    },
+    {
+     "kode": "6625321638-2",
+     "cpl": "66251-CPL-9",
+     "deskripsi": "Memahami konsep dasar metode penelitian dan proses desain rekayasa (engineering design process)",
+     "sub_cpmk": [
+      {
+       "kode": "6625321638-2-1",
+       "deskripsi": "Menjelaskan tahapan metode penelitian kuantitatif dan kualitatif dalam konteks teknik.",
+       "jenis_nilai": "Tugas",
+       "bobot": 15
+      }
+     ]
+    },
+    {
+     "kode": "6625321638-3",
+     "cpl": "66251-CPL-9",
+     "deskripsi": "Memahami konsep dasar metode penelitian dan proses desain rekayasa (engineering design process)",
+     "sub_cpmk": [
+      {
+       "kode": "6625321638-3-1",
+       "deskripsi": "Menguraikan tahapan engineering design process (identifikasi masalah, riset latar belakang, spesifikasi kebutuhan, pengembangan solusi, evaluasi, dan komunikasi hasil).",
+       "jenis_nilai": "Proyek",
+       "bobot": 30
+      }
+     ]
+    },
+    {
+     "kode": "6625321638-4",
+     "cpl": "66251-CPL-9",
+     "deskripsi": "Mengevaluasi kelayakan dan kualitas proposal tugas akhir secara akademik dan teknis",
+     "sub_cpmk": [
+      {
+       "kode": "6625321638-4-1",
+       "deskripsi": "Melakukan analisis kritis terhadap struktur dan isi proposal berdasarkan standar akademik.",
+       "jenis_nilai": "UTS",
+       "bobot": 10
+      }
+     ]
+    },
+    {
+     "kode": "6625321638-5",
+     "cpl": "66251-CPL-9",
+     "deskripsi": "Menyusun rancangan proposal penelitian tugas akhir berbasis engineering design process",
+     "sub_cpmk": [
+      {
+       "kode": "6625321638-5-1",
+       "deskripsi": "Menyusun kajian pustaka yang relevan dengan topik dan pendekatan desain teknik.",
+       "jenis_nilai": "Proyek",
+       "bobot": 25
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kode": "6625121658",
+   "nama": "Teknik Perawatan dan Perbaikan Perangkat Industri",
+   "semester": 7,
+   "sks": 2,
+   "sks_teori": 0,
+   "sks_praktik": 0,
+   "prasyarat": [],
+   "konsentrasi": "Otomasi Industri",
+   "cpl": [
+    "66251-CPL-6",
+    "66251-CPL-10",
+    "66251-CPL-12"
+   ],
+   "cpmk": [
+    {
+     "kode": "6625121658-1",
+     "cpl": "66251-CPL-12",
+     "deskripsi": "Merancang dan mengevaluasi rencana perawatan untuk sistem otomasi industri berdasarkan analisis kebutuhan dan data.",
+     "sub_cpmk": [
+      {
+       "kode": "6625121658-1-1",
+       "deskripsi": "Mendokumentasikan rencana kerja dan Standard Operating Procedure (SOP) perawatan.",
+       "jenis_nilai": "Tugas",
+       "bobot": 20
+      },
+      {
+       "kode": "6625121658-1-4",
+       "deskripsi": "Mempresentasikan dan mempertahankan hasil rancangan program perawatan.",
+       "jenis_nilai": "UAS",
+       "bobot": 20
+      }
+     ]
+    },
+    {
+     "kode": "6625121658-2",
+     "cpl": "66251-CPL-6",
+     "deskripsi": "Menjelaskan konsep dasar, jenis, dan manajemen dalam perawatan dan perbaikan perangkat pada sistem otomasi industri.",
+     "sub_cpmk": [
+      {
+       "kode": "6625121658-2-1",
+       "deskripsi": "Menjelaskan pentingnya, terminologi, dan ruang lingkup teknik perawatan dan perbaikan industri.",
+       "jenis_nilai": "Kuis",
+       "bobot": 5
+      },
+      {
+       "kode": "6625121658-2-3",
+       "deskripsi": "Menjelaskan elemen-elemen dalam manajemen perawatan industri.",
+       "jenis_nilai": "UTS",
+       "bobot": 10
+      }
+     ]
+    },
+    {
+     "kode": "6625121658-3",
+     "cpl": "66251-CPL-6",
+     "deskripsi": "Menerapkan metode dan menggunakan piranti modern untuk mendiagnosis dan melakukan perbaikan pada komponen sistem otomasi industri.",
+     "sub_cpmk": [
+      {
+       "kode": "6625121658-3-1",
+       "deskripsi": "Menjelaskan metode diagnosis kerusakan dan fungsi piranti ukur modern.",
+       "jenis_nilai": "Kuis",
+       "bobot": 5
+      },
+      {
+       "kode": "6625121658-3-2",
+       "deskripsi": "Melakukan identifikasi dan perawatan dasar pada komponen mekanik.",
+       "jenis_nilai": "Proyek",
+       "bobot": 20
+      },
+      {
+       "kode": "6625121658-3-6",
+       "deskripsi": "Menjelaskan prosedur perawatan dan troubleshooting dasar pada sistem otomasi industri misalnya PLC dan Sensor.",
+       "jenis_nilai": "Proyek",
+       "bobot": 20
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kode": "6625244629",
+   "nama": "Kuliah Kerja Nyata (KKN)",
+   "semester": 8,
+   "sks": 4,
+   "sks_teori": 0,
+   "sks_praktik": 0,
+   "prasyarat": [],
+   "konsentrasi": null,
+   "cpl": [
+    "66251-CPL-1",
+    "66251-CPL-7",
+    "66251-CPL-8",
+    "66251-CPL-9",
+    "66251-CPL-10",
+    "66251-CPL-11",
+    "66251-CPL-13"
+   ],
+   "cpmk": [
+    {
+     "kode": "6625244629-1",
+     "cpl": "66251-CPL-10",
+     "deskripsi": "Menunjukkan sikap profesional dalam lingkungan sekitar",
+     "sub_cpmk": [
+      {
+       "kode": "6625244629-1-1",
+       "deskripsi": "Mampu menyesuaikan diri dengan norma sosial dan budaya masyarakat setempat serta menunjukkan sikap sopan santun dalam setiap interaksi.",
+       "jenis_nilai": "Partisipasi",
+       "bobot": 10
+      }
+     ]
+    },
+    {
+     "kode": "6625244629-2",
+     "cpl": "66251-CPL-11",
+     "deskripsi": "dapat beradaptasi dan mampu menyerap ilmu pengetahuan dengan lingkungan sekitar",
+     "sub_cpmk": [
+      {
+       "kode": "6625244629-2-1",
+       "deskripsi": "Mahasiswa mampu melakukan refleksi atas pengalaman lintas disiplin dan lintas budaya sebagai bekal penguatan karakter dan profesionalisme di masa depan",
+       "jenis_nilai": "Proyek",
+       "bobot": 10
+      }
+     ]
+    },
+    {
+     "kode": "6625244629-3",
+     "cpl": "66251-CPL-7",
+     "deskripsi": "menunjukkan kemampuan berkomunikasi yang efektif, baik secara lisan maupun tulisan, dalam konteks akademik dan profesional selama pelaksanaan kegiatan",
+     "sub_cpmk": [
+      {
+       "kode": "6625244629-3-1",
+       "deskripsi": "Mahasiswa mampu mengolah dan menyajikan data hasil KKN secara tertulis dalam bentuk grafik, tabel, atau infografis yang mudah dipahami untuk  laporan kegiatan KKN yang sistematis, logis, dan sesuai dengan kaidah akademik.",
+       "jenis_nilai": "Partisipasi",
+       "bobot": 25
+      },
+      {
+       "kode": "6625244629-3-4",
+       "deskripsi": "Mahasiswa mampu menyampaikan gagasan, data, dan hasil observasi secara jelas, runtut, dan meyakinkan dalam diskusi, presentasi, maupun interaksi langsung dengan mitra (instansi, masyarakat, atau pelaku industri)",
+       "jenis_nilai": "Partisipasi",
+       "bobot": 10
+      }
+     ]
+    },
+    {
+     "kode": "6625244629-4",
+     "cpl": "66251-CPL-8",
+     "deskripsi": "merancang, melaksanakan, dan mengevaluasi program kerja secara efektif dengan mempertimbangkan berbagai batasan yang ada di lapangan, termasuk keterbatasan sumber daya, waktu, dan kondisi sosial budaya",
+     "sub_cpmk": [
+      {
+       "kode": "6625244629-4-1",
+       "deskripsi": "Mahasiswa mampu melakukan evaluasi program kerja secara kritis dan sistematis, serta memberikan rekomendasi untuk pengembangan kegiatan serupa di masa depan",
+       "jenis_nilai": "Proyek",
+       "bobot": 10
+      },
+      {
+       "kode": "6625244629-4-4",
+       "deskripsi": "Mahasiswa mampu menyusun perencanaan kegiatan KKN yang realistis, berbasis kebutuhan masyarakat, dan disesuaikan dengan keterbatasan yang ada (waktu, anggaran, tenaga, dan kondisi lokal)",
+       "jenis_nilai": "Proyek",
+       "bobot": 5
+      },
+      {
+       "kode": "6625244629-4-5",
+       "deskripsi": "Menunjukkan integritas akademik dan profesional dengan menerapkan nilai-nilai 5A dalam kerja nyata dengan Menghargai keberagaman agama, budaya, dan bahasa dalam interaksi sosial.",
+       "jenis_nilai": "Proyek",
+       "bobot": 15
+      }
+     ]
+    },
+    {
+     "kode": "6625244629-5",
+     "cpl": "66251-CPL-9",
+     "deskripsi": "bekerja sama secara efektif dalam tim multidisiplin dan multikultural dengan menunjukkan sikap toleran, terbuka, dan menghargai perbedaan latar belakang keilmuan maupun budaya dalam pelaksanaan program KKN",
+     "sub_cpmk": [
+      {
+       "kode": "6625244629-5-1",
+       "deskripsi": "Mahasiswa mampu berkontribusi secara aktif dalam tim yang terdiri dari anggota dengan latar belakang disiplin ilmu yang berbeda untuk merancang dan menjalankan program kerja KKN yang integratif dan kolaboratif",
+       "jenis_nilai": "Partisipasi",
+       "bobot": 10
+      },
+      {
+       "kode": "6625244629-5-3",
+       "deskripsi": "Mahasiswa mampu mengelola perbedaan sudut pandang secara konstruktif untuk mencapai tujuan bersama dalam penyelesaian masalah di lapangan",
+       "jenis_nilai": "Partisipasi",
+       "bobot": 5
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kode": "6625765661",
+   "nama": "Tugas Akhir",
+   "semester": 8,
+   "sks": 6,
+   "sks_teori": 0,
+   "sks_praktik": 4,
+   "prasyarat": [
+    "Bahasa Indonesia",
+    "Bahasa Inggris",
+    "Etika Profesi",
+    "Rekayasa Teknik Elektro"
+   ],
+   "konsentrasi": null,
+   "cpl": [
+    "66251-CPL-3",
+    "66251-CPL-5",
+    "66251-CPL-7",
+    "66251-CPL-8",
+    "66251-CPL-10",
+    "66251-CPL-12",
+    "66251-CPL-13"
+   ],
+   "cpmk": [
+    {
+     "kode": "6625765661-1",
+     "cpl": "66251-CPL-10",
+     "deskripsi": "dapat mengintegrasikan etika profesi secara bertanggung jawab dalam penyelesaian masalah",
+     "sub_cpmk": [
+      {
+       "kode": "6625765661-1-1",
+       "deskripsi": "Mahasiswa menunjukkan integritas, tanggung jawab, dan kejujuran dalam setiap aktivitas akademik dan profesional.",
+       "jenis_nilai": "Proyek",
+       "bobot": 10
+      }
+     ]
+    },
+    {
+     "kode": "6625765661-2",
+     "cpl": "66251-CPL-12",
+     "deskripsi": "berkontribusi dalam implementasi dan pengembangan keilmuan otomasi industri",
+     "sub_cpmk": [
+      {
+       "kode": "6625765661-2-1",
+       "deskripsi": "mahasiswa mampu mengimplementasikan dan mengembangkan keilmuannya untuk menyelesaikan persoalan di lingkungannya",
+       "jenis_nilai": "Proyek",
+       "bobot": 5
+      }
+     ]
+    },
+    {
+     "kode": "6625765661-3",
+     "cpl": "66251-CPL-13",
+     "deskripsi": "dapat mengembangkan keilmuan secara bertanggung jawab",
+     "sub_cpmk": [
+      {
+       "kode": "6625765661-3-1",
+       "deskripsi": "Mahasiswa mampu mengambil keputusan berdasarkan nilai-nilai moral dan norma sosial",
+       "jenis_nilai": "Proyek",
+       "bobot": 5
+      }
+     ]
+    },
+    {
+     "kode": "6625765661-4",
+     "cpl": "66251-CPL-3",
+     "deskripsi": "Mampu merancang solusi teknik berdasarkan pendekatan engineering design process",
+     "sub_cpmk": [
+      {
+       "kode": "6625765661-4-1",
+       "deskripsi": "Mengidentifikasi kebutuhan dan spesifikasi teknis dari permasalahan yang diangkat.",
+       "jenis_nilai": "Proyek",
+       "bobot": 10
+      },
+      {
+       "kode": "6625765661-4-2",
+       "deskripsi": "Menyusun rancangan sistem, produk, atau metode teknik yang relevan dengan bidang keahlian.",
+       "jenis_nilai": "Proyek",
+       "bobot": 10
+      },
+      {
+       "kode": "6625765661-4-3",
+       "deskripsi": "Mengintegrasikan teori dan data pendukung dalam proses perancangan solusi.",
+       "jenis_nilai": "Proyek",
+       "bobot": 10
+      }
+     ]
+    },
+    {
+     "kode": "6625765661-5",
+     "cpl": "66251-CPL-5",
+     "deskripsi": "Mampu menganalisis masalah teknik secara sistematis dan metode yang relevan",
+     "sub_cpmk": [
+      {
+       "kode": "6625765661-5-1",
+       "deskripsi": "Merumuskan masalah penelitian secara jelas dan terukur.",
+       "jenis_nilai": "Proyek",
+       "bobot": 10
+      },
+      {
+       "kode": "6625765661-5-2",
+       "deskripsi": "Melakukan studi literatur dan pengumpulan data untuk mendukung analisis.",
+       "jenis_nilai": "Proyek",
+       "bobot": 10
+      },
+      {
+       "kode": "6625765661-5-3",
+       "deskripsi": "Menggunakan metode analisis yang sesuai untuk mengevaluasi efektivitas solusi yang dirancang.",
+       "jenis_nilai": "Proyek",
+       "bobot": 10
+      }
+     ]
+    },
+    {
+     "kode": "6625765661-6",
+     "cpl": "66251-CPL-7",
+     "deskripsi": "mampu mengkomunikasikan ide dan gagasan secara ilmiah",
+     "sub_cpmk": [
+      {
+       "kode": "6625765661-6-1",
+       "deskripsi": "Mahasiswa mampu menyampaikan ide, gagasan, dan hasil analisis secara lisan dan tertulis secara efektif kepada berbagai pihak, baik teknis maupun non-teknis.",
+       "jenis_nilai": "Proyek",
+       "bobot": 10
+      }
+     ]
+    },
+    {
+     "kode": "6625765661-7",
+     "cpl": "66251-CPL-8",
+     "deskripsi": "dapat menyusun rencana kerja dan mengorganisasipelaksanaan tugas akhir",
+     "sub_cpmk": [
+      {
+       "kode": "6625765661-7-1",
+       "deskripsi": "Mahasiswa mampu merencanakan, mengorganisasi, melaksanakan, dan mengevaluasi suatu proyek atau kegiatan secara efektif dan efisien.",
+       "jenis_nilai": "Proyek",
+       "bobot": 10
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

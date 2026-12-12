@@ -1,0 +1,570 @@
+{
+ "kode_mk": "6625332606",
+ "nama_mk": "Dasar Sistem Kendali",
+ "sks": 3,
+ "status": "draf",
+ "pertemuan": [
+  {
+   "minggu": 1,
+   "jenis": "kuliah",
+   "sub_cpmk": [
+    "6625332606-1-1"
+   ],
+   "cpmk": [
+    "6625332606-1"
+   ],
+   "cpl": [
+    "66251-CPL-3"
+   ],
+   "asesmen": [
+    {
+     "sub_cpmk": "6625332606-1-1",
+     "jenis": "Partisipasi",
+     "bobot": 5
+    }
+   ],
+   "topik": "Konsep, elemen, dan fungsi sistem kendali",
+   "indikator": [
+    "Mengidentifikasi elemen loop terbuka dan tertutup"
+   ],
+   "bahan_kajian": [
+    "ES-11"
+   ],
+   "metode": [
+    "Kuliah interaktif",
+    "Latihan"
+   ],
+   "referensi": [
+    "Ogata, Modern Control Engineering (belum diverifikasi)",
+    "Nise, Control Systems Engineering (belum diverifikasi)"
+   ],
+   "waktu_menit": {
+    "tatap_muka": 100,
+    "terstruktur": 120,
+    "mandiri": 120,
+    "praktik": 170
+   }
+  },
+  {
+   "minggu": 2,
+   "jenis": "kuliah",
+   "sub_cpmk": [
+    "6625332606-1-2"
+   ],
+   "cpmk": [
+    "6625332606-1"
+   ],
+   "cpl": [
+    "66251-CPL-3"
+   ],
+   "asesmen": [],
+   "topik": "Model sistem, fungsi alih, transformasi Laplace",
+   "indikator": [
+    "Menurunkan fungsi alih sistem fisik sederhana"
+   ],
+   "bahan_kajian": [
+    "ES-11",
+    "ES-07"
+   ],
+   "metode": [
+    "Kuliah interaktif",
+    "Latihan"
+   ],
+   "referensi": [
+    "Ogata, Modern Control Engineering (belum diverifikasi)",
+    "Nise, Control Systems Engineering (belum diverifikasi)"
+   ],
+   "waktu_menit": {
+    "tatap_muka": 100,
+    "terstruktur": 120,
+    "mandiri": 120,
+    "praktik": 170
+   }
+  },
+  {
+   "minggu": 3,
+   "jenis": "kuliah",
+   "sub_cpmk": [
+    "6625332606-1-2"
+   ],
+   "cpmk": [
+    "6625332606-1"
+   ],
+   "cpl": [
+    "66251-CPL-3"
+   ],
+   "asesmen": [
+    {
+     "sub_cpmk": "6625332606-1-2",
+     "jenis": "Tugas",
+     "bobot": 10
+    }
+   ],
+   "topik": "Diagram blok dan sinyal uji",
+   "indikator": [
+    "Mereduksi diagram blok menjadi satu fungsi alih"
+   ],
+   "bahan_kajian": [
+    "ES-11",
+    "ES-07"
+   ],
+   "metode": [
+    "Kuliah interaktif",
+    "Latihan"
+   ],
+   "referensi": [
+    "Ogata, Modern Control Engineering (belum diverifikasi)",
+    "Nise, Control Systems Engineering (belum diverifikasi)"
+   ],
+   "waktu_menit": {
+    "tatap_muka": 100,
+    "terstruktur": 120,
+    "mandiri": 120,
+    "praktik": 170
+   }
+  },
+  {
+   "minggu": 4,
+   "jenis": "kuliah",
+   "sub_cpmk": [
+    "6625332606-2-1"
+   ],
+   "cpmk": [
+    "6625332606-2"
+   ],
+   "cpl": [
+    "66251-CPL-4"
+   ],
+   "asesmen": [],
+   "topik": "Respons waktu orde satu dan orde dua, kestabilan pole",
+   "indikator": [
+    "Menghitung parameter respons dan menilai kestabilan"
+   ],
+   "bahan_kajian": [
+    "ES-11",
+    "ES-07"
+   ],
+   "metode": [
+    "Kuliah interaktif",
+    "Latihan"
+   ],
+   "referensi": [
+    "Ogata, Modern Control Engineering (belum diverifikasi)",
+    "Nise, Control Systems Engineering (belum diverifikasi)"
+   ],
+   "waktu_menit": {
+    "tatap_muka": 100,
+    "terstruktur": 120,
+    "mandiri": 120,
+    "praktik": 170
+   }
+  },
+  {
+   "minggu": 5,
+   "jenis": "kuliah",
+   "sub_cpmk": [
+    "6625332606-2-1"
+   ],
+   "cpmk": [
+    "6625332606-2"
+   ],
+   "cpl": [
+    "66251-CPL-4"
+   ],
+   "asesmen": [],
+   "topik": "Spesifikasi respons transien dan galat tunak",
+   "indikator": [
+    "Menganalisis pengaruh zeta dan omega_n pada respons"
+   ],
+   "bahan_kajian": [
+    "ES-11"
+   ],
+   "metode": [
+    "Kuliah interaktif",
+    "Latihan"
+   ],
+   "referensi": [
+    "Ogata, Modern Control Engineering (belum diverifikasi)",
+    "Nise, Control Systems Engineering (belum diverifikasi)"
+   ],
+   "waktu_menit": {
+    "tatap_muka": 100,
+    "terstruktur": 120,
+    "mandiri": 120,
+    "praktik": 170
+   }
+  },
+  {
+   "minggu": 6,
+   "jenis": "kuliah",
+   "sub_cpmk": [
+    "6625332606-3-1"
+   ],
+   "cpmk": [
+    "6625332606-3"
+   ],
+   "cpl": [
+    "66251-CPL-4"
+   ],
+   "asesmen": [],
+   "topik": "Aksi kendali P, I, D dan struktur umpan balik",
+   "indikator": [
+    "Menentukan aksi kendali sesuai kebutuhan performa"
+   ],
+   "bahan_kajian": [
+    "ES-11"
+   ],
+   "metode": [
+    "Kuliah interaktif",
+    "Latihan"
+   ],
+   "referensi": [
+    "Ogata, Modern Control Engineering (belum diverifikasi)",
+    "Nise, Control Systems Engineering (belum diverifikasi)"
+   ],
+   "waktu_menit": {
+    "tatap_muka": 100,
+    "terstruktur": 120,
+    "mandiri": 120,
+    "praktik": 170
+   }
+  },
+  {
+   "minggu": 7,
+   "jenis": "kuliah",
+   "sub_cpmk": [
+    "6625332606-3-1"
+   ],
+   "cpmk": [
+    "6625332606-3"
+   ],
+   "cpl": [
+    "66251-CPL-4"
+   ],
+   "asesmen": [
+    {
+     "sub_cpmk": "6625332606-3-1",
+     "jenis": "Proyek",
+     "bobot": 10
+    }
+   ],
+   "topik": "Perancangan dan penalaan PID",
+   "indikator": [
+    "Merancang PID yang memenuhi spesifikasi"
+   ],
+   "bahan_kajian": [
+    "ES-11"
+   ],
+   "metode": [
+    "Kuliah interaktif",
+    "Latihan"
+   ],
+   "referensi": [
+    "Ogata, Modern Control Engineering (belum diverifikasi)",
+    "Nise, Control Systems Engineering (belum diverifikasi)"
+   ],
+   "waktu_menit": {
+    "tatap_muka": 100,
+    "terstruktur": 120,
+    "mandiri": 120,
+    "praktik": 170
+   }
+  },
+  {
+   "minggu": 8,
+   "jenis": "uts",
+   "sub_cpmk": [
+    "6625332606-2-1"
+   ],
+   "cpmk": [
+    "6625332606-2"
+   ],
+   "cpl": [
+    "66251-CPL-4"
+   ],
+   "asesmen": [
+    {
+     "sub_cpmk": "6625332606-2-1",
+     "jenis": "UTS",
+     "bobot": 10
+    }
+   ]
+  },
+  {
+   "minggu": 9,
+   "jenis": "kuliah",
+   "sub_cpmk": [
+    "6625332606-4-1"
+   ],
+   "cpmk": [
+    "6625332606-4"
+   ],
+   "cpl": [
+    "66251-CPL-6"
+   ],
+   "asesmen": [],
+   "topik": "Pengenalan perangkat simulasi (Scilab/Octave)",
+   "indikator": [
+    "Membangun model fungsi alih di perangkat lunak"
+   ],
+   "bahan_kajian": [
+    "ES-11",
+    "ES-04"
+   ],
+   "metode": [
+    "Simulasi",
+    "PjBL"
+   ],
+   "referensi": [
+    "Ogata, Modern Control Engineering (belum diverifikasi)",
+    "Nise, Control Systems Engineering (belum diverifikasi)"
+   ],
+   "waktu_menit": {
+    "tatap_muka": 100,
+    "terstruktur": 120,
+    "mandiri": 120,
+    "praktik": 170
+   }
+  },
+  {
+   "minggu": 10,
+   "jenis": "kuliah",
+   "sub_cpmk": [
+    "6625332606-4-1"
+   ],
+   "cpmk": [
+    "6625332606-4"
+   ],
+   "cpl": [
+    "66251-CPL-6"
+   ],
+   "asesmen": [],
+   "topik": "Simulasi respons orde satu",
+   "indikator": [
+    "Membandingkan hasil simulasi dengan hitungan"
+   ],
+   "bahan_kajian": [
+    "ES-11",
+    "ES-04"
+   ],
+   "metode": [
+    "Simulasi",
+    "PjBL"
+   ],
+   "referensi": [
+    "Ogata, Modern Control Engineering (belum diverifikasi)",
+    "Nise, Control Systems Engineering (belum diverifikasi)"
+   ],
+   "waktu_menit": {
+    "tatap_muka": 100,
+    "terstruktur": 120,
+    "mandiri": 120,
+    "praktik": 170
+   }
+  },
+  {
+   "minggu": 11,
+   "jenis": "kuliah",
+   "sub_cpmk": [
+    "6625332606-4-1"
+   ],
+   "cpmk": [
+    "6625332606-4"
+   ],
+   "cpl": [
+    "66251-CPL-6"
+   ],
+   "asesmen": [],
+   "topik": "Simulasi respons orde dua",
+   "indikator": [
+    "Menguji pengaruh parameter pada respons"
+   ],
+   "bahan_kajian": [
+    "ES-11",
+    "ES-04"
+   ],
+   "metode": [
+    "Simulasi",
+    "PjBL"
+   ],
+   "referensi": [
+    "Ogata, Modern Control Engineering (belum diverifikasi)",
+    "Nise, Control Systems Engineering (belum diverifikasi)"
+   ],
+   "waktu_menit": {
+    "tatap_muka": 100,
+    "terstruktur": 120,
+    "mandiri": 120,
+    "praktik": 170
+   }
+  },
+  {
+   "minggu": 12,
+   "jenis": "kuliah",
+   "sub_cpmk": [
+    "6625332606-4-1"
+   ],
+   "cpmk": [
+    "6625332606-4"
+   ],
+   "cpl": [
+    "66251-CPL-6"
+   ],
+   "asesmen": [],
+   "topik": "Simulasi pengendali P, PI, PD, PID",
+   "indikator": [
+    "Menguji kinerja tiap pengendali"
+   ],
+   "bahan_kajian": [
+    "ES-11",
+    "ES-04"
+   ],
+   "metode": [
+    "Simulasi",
+    "PjBL"
+   ],
+   "referensi": [
+    "Ogata, Modern Control Engineering (belum diverifikasi)",
+    "Nise, Control Systems Engineering (belum diverifikasi)"
+   ],
+   "waktu_menit": {
+    "tatap_muka": 100,
+    "terstruktur": 120,
+    "mandiri": 120,
+    "praktik": 170
+   }
+  },
+  {
+   "minggu": 13,
+   "jenis": "kuliah",
+   "sub_cpmk": [
+    "6625332606-4-1"
+   ],
+   "cpmk": [
+    "6625332606-4"
+   ],
+   "cpl": [
+    "66251-CPL-6"
+   ],
+   "asesmen": [
+    {
+     "sub_cpmk": "6625332606-4-1",
+     "jenis": "Proyek",
+     "bobot": 45
+    }
+   ],
+   "topik": "Proyek simulasi: evaluasi kinerja sistem kendali",
+   "indikator": [
+    "Melaporkan kinerja terhadap spesifikasi"
+   ],
+   "bahan_kajian": [
+    "ES-11",
+    "ES-04"
+   ],
+   "metode": [
+    "Simulasi",
+    "PjBL"
+   ],
+   "referensi": [
+    "Ogata, Modern Control Engineering (belum diverifikasi)",
+    "Nise, Control Systems Engineering (belum diverifikasi)"
+   ],
+   "waktu_menit": {
+    "tatap_muka": 100,
+    "terstruktur": 120,
+    "mandiri": 120,
+    "praktik": 170
+   }
+  },
+  {
+   "minggu": 14,
+   "jenis": "kuliah",
+   "sub_cpmk": [
+    "6625332606-2-3"
+   ],
+   "cpmk": [
+    "6625332606-2"
+   ],
+   "cpl": [
+    "66251-CPL-4"
+   ],
+   "asesmen": [],
+   "topik": "Analisis kestabilan sistem dengan PID",
+   "indikator": [
+    "Menganalisis letak pole loop tertutup"
+   ],
+   "bahan_kajian": [
+    "ES-11"
+   ],
+   "metode": [
+    "Kuliah interaktif",
+    "Latihan"
+   ],
+   "referensi": [
+    "Ogata, Modern Control Engineering (belum diverifikasi)",
+    "Nise, Control Systems Engineering (belum diverifikasi)"
+   ],
+   "waktu_menit": {
+    "tatap_muka": 100,
+    "terstruktur": 120,
+    "mandiri": 120,
+    "praktik": 170
+   }
+  },
+  {
+   "minggu": 15,
+   "jenis": "kuliah",
+   "sub_cpmk": [
+    "6625332606-2-3"
+   ],
+   "cpmk": [
+    "6625332606-2"
+   ],
+   "cpl": [
+    "66251-CPL-4"
+   ],
+   "asesmen": [],
+   "topik": "Analisis respons sistem dengan PID",
+   "indikator": [
+    "Membandingkan kinerja loop tertutup antarpenalaan"
+   ],
+   "bahan_kajian": [
+    "ES-11"
+   ],
+   "metode": [
+    "Kuliah interaktif",
+    "Latihan"
+   ],
+   "referensi": [
+    "Ogata, Modern Control Engineering (belum diverifikasi)",
+    "Nise, Control Systems Engineering (belum diverifikasi)"
+   ],
+   "waktu_menit": {
+    "tatap_muka": 100,
+    "terstruktur": 120,
+    "mandiri": 120,
+    "praktik": 170
+   }
+  },
+  {
+   "minggu": 16,
+   "jenis": "uas",
+   "sub_cpmk": [
+    "6625332606-2-3"
+   ],
+   "cpmk": [
+    "6625332606-2"
+   ],
+   "cpl": [
+    "66251-CPL-4"
+   ],
+   "asesmen": [
+    {
+     "sub_cpmk": "6625332606-2-3",
+     "jenis": "UAS",
+     "bobot": 20
+    }
+   ]
+  }
+ ]
+}

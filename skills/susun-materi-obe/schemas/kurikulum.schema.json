@@ -1,0 +1,236 @@
+{
+ "$schema": "https://json-schema.org/draft/2020-12/schema",
+ "title": "kurikulum",
+ "type": "object",
+ "properties": {
+  "kode_kurikulum": {
+   "type": "string",
+   "minLength": 1
+  },
+  "pl": {
+   "type": "array",
+   "items": {
+    "type": "object",
+    "properties": {
+     "kode": {
+      "type": "string",
+      "minLength": 1
+     },
+     "nama": {
+      "type": "string",
+      "minLength": 1
+     },
+     "deskripsi": {
+      "type": "string"
+     }
+    },
+    "required": [
+     "kode",
+     "nama",
+     "deskripsi"
+    ]
+   },
+   "minItems": 1
+  },
+  "cpl": {
+   "type": "array",
+   "items": {
+    "type": "object",
+    "properties": {
+     "kode": {
+      "type": "string",
+      "minLength": 1
+     },
+     "aspek": {
+      "type": "string",
+      "minLength": 1
+     },
+     "deskripsi": {
+      "type": "string",
+      "minLength": 1
+     },
+     "pl": {
+      "type": "array",
+      "items": {
+       "type": "string",
+       "minLength": 1
+      },
+      "minItems": 1
+     },
+     "padanan": {
+      "type": "object",
+      "properties": {
+       "fortei": {
+        "type": [
+         "string",
+         "null"
+        ],
+        "pattern": "^CPL(0[1-9]|10)$"
+       },
+       "relasi": {
+        "enum": [
+         "setara",
+         "setara-dengan-perbedaan",
+         "kekhasan-prodi",
+         "belum-dipetakan"
+        ]
+       },
+       "catatan": {
+        "type": "string"
+       }
+      },
+      "required": [
+       "fortei",
+       "relasi",
+       "catatan"
+      ]
+     }
+    },
+    "required": [
+     "kode",
+     "aspek",
+     "deskripsi",
+     "pl",
+     "padanan"
+    ]
+   },
+   "minItems": 1
+  },
+  "matakuliah": {
+   "type": "array",
+   "items": {
+    "type": "object",
+    "properties": {
+     "kode": {
+      "type": "string",
+      "minLength": 1
+     },
+     "nama": {
+      "type": "string",
+      "minLength": 1
+     },
+     "semester": {
+      "type": "integer",
+      "minimum": 0
+     },
+     "sks": {
+      "type": "integer",
+      "minimum": 0
+     },
+     "sks_teori": {
+      "type": "integer",
+      "minimum": 0
+     },
+     "sks_praktik": {
+      "type": "integer",
+      "minimum": 0
+     },
+     "prasyarat": {
+      "type": "array",
+      "items": {
+       "type": "string",
+       "minLength": 1
+      }
+     },
+     "konsentrasi": {
+      "type": [
+       "string",
+       "null"
+      ]
+     },
+     "cpl": {
+      "type": "array",
+      "items": {
+       "type": "string",
+       "minLength": 1
+      },
+      "minItems": 1
+     },
+     "cpmk": {
+      "type": "array",
+      "items": {
+       "type": "object",
+       "properties": {
+        "kode": {
+         "type": "string",
+         "minLength": 1
+        },
+        "cpl": {
+         "type": "string",
+         "minLength": 1
+        },
+        "deskripsi": {
+         "type": "string",
+         "minLength": 1
+        },
+        "sub_cpmk": {
+         "type": "array",
+         "items": {
+          "type": "object",
+          "properties": {
+           "kode": {
+            "type": "string",
+            "minLength": 1
+           },
+           "deskripsi": {
+            "type": "string",
+            "minLength": 1
+           },
+           "jenis_nilai": {
+            "enum": [
+             "Partisipasi",
+             "Kuis",
+             "Tugas",
+             "Proyek",
+             "UTS",
+             "UAS"
+            ]
+           },
+           "bobot": {
+            "type": "number",
+            "minimum": 0
+           }
+          },
+          "required": [
+           "kode",
+           "deskripsi",
+           "jenis_nilai",
+           "bobot"
+          ]
+         },
+         "minItems": 0
+        }
+       },
+       "required": [
+        "kode",
+        "cpl",
+        "deskripsi",
+        "sub_cpmk"
+       ]
+      },
+      "minItems": 1
+     }
+    },
+    "required": [
+     "kode",
+     "nama",
+     "semester",
+     "sks",
+     "sks_teori",
+     "sks_praktik",
+     "prasyarat",
+     "konsentrasi",
+     "cpl",
+     "cpmk"
+    ]
+   },
+   "minItems": 1
+  }
+ },
+ "required": [
+  "kode_kurikulum",
+  "pl",
+  "cpl",
+  "matakuliah"
+ ]
+}

@@ -1,7 +1,0 @@
-{
-  "name": "ee-learning",
-  "private": true,
-  "version": "0.1.0",
-  "description": "Modular OBE framework for electrical engineering learning",
-  "scripts": { "validate": "node scripts/validate-structure.mjs" }
-}

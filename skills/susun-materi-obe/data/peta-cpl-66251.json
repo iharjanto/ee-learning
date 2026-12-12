@@ -1,0 +1,18 @@
+{
+ "status": "usulan plugin, perlu disahkan Kaprodi",
+ "peta": {
+  "66251-CPL-1":  {"fortei": null,    "relasi": "kekhasan-prodi", "catatan": "sikap dan karakter; padanan sebagian dengan PL02"},
+  "66251-CPL-2":  {"fortei": "CPL01", "relasi": "setara", "catatan": ""},
+  "66251-CPL-3":  {"fortei": "CPL02", "relasi": "setara", "catatan": "prodi menambah kewirausahaan berbasis teknologi"},
+  "66251-CPL-4":  {"fortei": "CPL03", "relasi": "setara", "catatan": ""},
+  "66251-CPL-5":  {"fortei": "CPL04", "relasi": "setara-dengan-perbedaan", "catatan": "rumusan prodi tidak memuat kata 'kompleks'"},
+  "66251-CPL-6":  {"fortei": "CPL05", "relasi": "setara", "catatan": ""},
+  "66251-CPL-7":  {"fortei": "CPL06", "relasi": "setara", "catatan": ""},
+  "66251-CPL-8":  {"fortei": "CPL07", "relasi": "setara", "catatan": ""},
+  "66251-CPL-9":  {"fortei": "CPL08", "relasi": "setara", "catatan": ""},
+  "66251-CPL-10": {"fortei": "CPL09", "relasi": "setara", "catatan": ""},
+  "66251-CPL-11": {"fortei": "CPL10", "relasi": "setara-dengan-perbedaan", "catatan": "FORTEI memuat 'secara mandiri'"},
+  "66251-CPL-12": {"fortei": null,    "relasi": "kekhasan-prodi", "catatan": "otomasi industri"},
+  "66251-CPL-13": {"fortei": null,    "relasi": "kekhasan-prodi", "catatan": "nilai keagamaan, kebangsaan, kewirausahaan, 5A"}
+ }
+}

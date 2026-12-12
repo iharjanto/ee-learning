@@ -1,33 +1,25 @@
-# EE-Learning
+# obe-elektro-materi
 
-Framework modular untuk merancang, memproduksi, menilai, dan meningkatkan pembelajaran Teknik Elektro berbasis **Outcome-Based Education (OBE)**. Framework ini memisahkan kebijakan akademik (rules), kemampuan kerja AI (skills), artefak siap pakai (templates), serta pemeriksaan mutu (quality gates).
+Menyusun RPS dan materi per pertemuan matakuliah Teknik Elektro berbasis OBE.
 
-## Mulai cepat
+| Skill | Fungsi |
+|---|---|
+| susun-materi-obe (utama) | alur, aturan, referensi, skema, data |
+| impor-kurikulum | xlsx kurikulum → JSON + audit |
+| pemetaan-obe | matriks CPL–CPMK–Sub-CPMK, padanan FORTEI |
+| rps-pertemuan | 16 pertemuan sesuai bobot |
+| materi-pertemuan | bahan ajar satu pertemuan |
+| asesmen-rubrik | soal, kisi-kisi, rubrik, ketercapaian |
+| verifikasi-obe | pemeriksaan akhir |
 
-1. Salin `templates/course.yml` ke `courses/<kode-mk>/course.yml`.
-2. Nyatakan CPL, CPMK, indikator, asesmen, dan evidensi secara terukur.
-3. Susun modul memakai `templates/lesson.yml` dan jalankan workflow pada `docs/workflow.md`.
-4. Jalankan `npm run validate` sebelum meminta review.
+Semua berkas pendukung ada di `skills/susun-materi-obe/`: `references/`, `schemas/`, `data/`, `scripts/`, `examples/`.
 
-Contoh yang dapat dipelajari tersedia di `courses/sistem-linear/`.
+Contoh permintaan:
+- "Susun RPS Dasar Sistem Kendali"
+- "Buat materi pertemuan 4 Elektronika Analog"
+- "Petakan CPL dan CPMK matakuliah PLC"
+- "Buat kisi-kisi dan soal UTS Transmisi dan Distribusi"
 
-Untuk penyusunan materi berbasis dokumen prodi, lihat [acuan kurikulum 2025](docs/acuan-kurikulum-2025.md). Contoh Sistem Linear masih merupakan draf konseptual dan belum disahkan terhadap kurikulum.
+Skrip memerlukan Python 3, `openpyxl` (impor), dan `jsonschema` (opsional, pemeriksaan skema).
 
-## Struktur
-
-| Direktori | Peran |
-| --- | --- |
-| `rules/` | Kontrak OBE dan ambang quality gate yang dapat diaudit. |
-| `skills/` | Kontrak kerja modular untuk perencanaan, penulisan, validasi, dan reviewer AI/manusia. |
-| `templates/` | Template data course dan lesson yang dapat digunakan ulang. |
-| `courses/` | Paket mata kuliah dan bukti implementasinya. |
-| `docs/` | Arsitektur, workflow, dan panduan quality gate. |
-
-## Prinsip desain
-
-- **Evidence first:** setiap CPMK ditautkan pada aktivitas, asesmen, dan artefak bukti.
-- **Human accountable:** AI boleh menyusun draf; dosen penanggung jawab menyetujui substansi, keselamatan, dan nilai.
-- **Gated delivery:** sebuah modul tidak bergerak ke publikasi sebelum gate OBE, teknis, aksesibilitas, dan lisensi lulus.
-- **Portable:** rules dan template tidak bergantung pada satu LMS atau satu penyedia AI.
-
-Lihat [arsitektur](docs/architecture.md), [workflow](docs/workflow.md), dan [quality gates](docs/quality-gates.md).
+Sebelum dipakai resmi: sahkan `data/peta-cpl-66251.json` dan tindak lanjuti temuan di `references/kurikulum-66251.md`.

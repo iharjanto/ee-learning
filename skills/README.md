@@ -2,7 +2,7 @@
 
 Gunakan skill sebagai instruksi peran yang dapat diulang, bukan sebagai sumber otoritas akademik.
 
-Semua skill wajib memeriksa `references/fortei-2025/panduan-fortei-2025.pdf` pada bab yang relevan, menyertakan lokasi rujukan dan menandai asumsi serta konflik dengan dokumen prodi. Jangan mengubah contoh menjadi kewajiban. Keluaran tetap draf sampai diverifikasi pengampu.
+Semua skill wajib memeriksa [Dokumen Kurikulum FORTEI](..\references\fortei-2025) dan  [Dokumen Kurikulum Prodi](../references/kurikulum). Keluaran tetap draf sampai diverifikasi pengampu.
 
 ## `obe-mapper`
 Membuat matriks CPL–bahan kajian–MK–CPMK–indikator–asesmen; rujuk Bab 4–5. Bila CPL atau tingkat capaian belum tersedia, tandai pemetaan belum terverifikasi.

@@ -1,0 +1,257 @@
+{
+ "$schema": "https://json-schema.org/draft/2020-12/schema",
+ "title": "pertemuan",
+ "type": "object",
+ "properties": {
+  "kode_mk": {
+   "type": "string",
+   "minLength": 1
+  },
+  "minggu": {
+   "type": "integer",
+   "minimum": 1
+  },
+  "judul": {
+   "type": "string",
+   "minLength": 1
+  },
+  "cpl": {
+   "type": "array",
+   "items": {
+    "type": "string",
+    "minLength": 1
+   },
+   "minItems": 1
+  },
+  "cpmk": {
+   "type": "array",
+   "items": {
+    "type": "string",
+    "minLength": 1
+   },
+   "minItems": 1
+  },
+  "sub_cpmk": {
+   "type": "array",
+   "items": {
+    "type": "string",
+    "minLength": 1
+   },
+   "minItems": 1
+  },
+  "indikator": {
+   "type": "array",
+   "items": {
+    "type": "object",
+    "properties": {
+     "id": {
+      "type": "string",
+      "minLength": 1
+     },
+     "pernyataan": {
+      "type": "string",
+      "minLength": 1
+     },
+     "level": {
+      "enum": [
+       "C1",
+       "C2",
+       "C3",
+       "C4",
+       "C5",
+       "C6"
+      ]
+     },
+     "sub_cpmk": {
+      "type": "string",
+      "minLength": 1
+     }
+    },
+    "required": [
+     "id",
+     "pernyataan",
+     "level",
+     "sub_cpmk"
+    ]
+   },
+   "minItems": 1
+  },
+  "prasyarat_pengetahuan": {
+   "type": "array",
+   "items": {
+    "type": "string",
+    "minLength": 1
+   }
+  },
+  "pemantik": {
+   "type": "string",
+   "minLength": 1
+  },
+  "uraian": {
+   "type": "array",
+   "items": {
+    "type": "object",
+    "properties": {
+     "judul": {
+      "type": "string",
+      "minLength": 1
+     },
+     "isi": {
+      "type": "string",
+      "minLength": 1
+     },
+     "indikator": {
+      "type": "array",
+      "items": {
+       "type": "string",
+       "minLength": 1
+      },
+      "minItems": 1
+     }
+    },
+    "required": [
+     "judul",
+     "isi",
+     "indikator"
+    ]
+   },
+   "minItems": 1
+  },
+  "contoh_soal": {
+   "type": "array",
+   "items": {
+    "type": "object",
+    "properties": {
+     "soal": {
+      "type": "string",
+      "minLength": 1
+     },
+     "penyelesaian": {
+      "type": "string",
+      "minLength": 1
+     }
+    },
+    "required": [
+     "soal",
+     "penyelesaian"
+    ]
+   },
+   "minItems": 0
+  },
+  "latihan": {
+   "type": "array",
+   "items": {
+    "type": "object",
+    "properties": {
+     "soal": {
+      "type": "string",
+      "minLength": 1
+     },
+     "kunci": {
+      "type": "string",
+      "minLength": 1
+     },
+     "indikator": {
+      "type": "array",
+      "items": {
+       "type": "string",
+       "minLength": 1
+      },
+      "minItems": 1
+     }
+    },
+    "required": [
+     "soal",
+     "kunci",
+     "indikator"
+    ]
+   },
+   "minItems": 1
+  },
+  "praktikum": {
+   "anyOf": [
+    {
+     "type": "null"
+    },
+    {
+     "type": "object",
+     "properties": {
+      "alat": {
+       "type": "array",
+       "items": {
+        "type": "string",
+        "minLength": 1
+       },
+       "minItems": 1
+      },
+      "k3": {
+       "type": "array",
+       "items": {
+        "type": "string",
+        "minLength": 1
+       },
+       "minItems": 1
+      },
+      "langkah": {
+       "type": "array",
+       "items": {
+        "type": "string",
+        "minLength": 1
+       },
+       "minItems": 1
+      }
+     },
+     "required": [
+      "alat",
+      "k3",
+      "langkah"
+     ]
+    }
+   ]
+  },
+  "tugas_mandiri": {
+   "type": "array",
+   "items": {
+    "type": "string",
+    "minLength": 1
+   }
+  },
+  "referensi": {
+   "type": "array",
+   "items": {
+    "type": "object",
+    "properties": {
+     "teks": {
+      "type": "string",
+      "minLength": 1
+     },
+     "terverifikasi": {
+      "type": "boolean"
+     }
+    },
+    "required": [
+     "teks",
+     "terverifikasi"
+    ]
+   },
+   "minItems": 1
+  }
+ },
+ "required": [
+  "kode_mk",
+  "minggu",
+  "judul",
+  "cpl",
+  "cpmk",
+  "sub_cpmk",
+  "indikator",
+  "prasyarat_pengetahuan",
+  "pemantik",
+  "uraian",
+  "contoh_soal",
+  "latihan",
+  "praktikum",
+  "tugas_mandiri",
+  "referensi"
+ ]
+}

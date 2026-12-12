@@ -1,0 +1,198 @@
+{
+ "$schema": "https://json-schema.org/draft/2020-12/schema",
+ "title": "rps",
+ "type": "object",
+ "properties": {
+  "kode_mk": {
+   "type": "string",
+   "minLength": 1
+  },
+  "nama_mk": {
+   "type": "string",
+   "minLength": 1
+  },
+  "sks": {
+   "type": "integer",
+   "minimum": 0
+  },
+  "status": {
+   "enum": [
+    "draf",
+    "disetujui"
+   ]
+  },
+  "pertemuan": {
+   "type": "array",
+   "items": {
+    "type": "object",
+    "properties": {
+     "minggu": {
+      "type": "integer",
+      "minimum": 1
+     },
+     "jenis": {
+      "enum": [
+       "kuliah",
+       "uts",
+       "uas"
+      ]
+     },
+     "sub_cpmk": {
+      "type": "array",
+      "items": {
+       "type": "string",
+       "minLength": 1
+      }
+     },
+     "cpmk": {
+      "type": "array",
+      "items": {
+       "type": "string",
+       "minLength": 1
+      }
+     },
+     "cpl": {
+      "type": "array",
+      "items": {
+       "type": "string",
+       "minLength": 1
+      }
+     },
+     "asesmen": {
+      "type": "array",
+      "items": {
+       "type": "object",
+       "properties": {
+        "sub_cpmk": {
+         "type": "string",
+         "minLength": 1
+        },
+        "jenis": {
+         "enum": [
+          "Partisipasi",
+          "Kuis",
+          "Tugas",
+          "Proyek",
+          "UTS",
+          "UAS"
+         ]
+        },
+        "bobot": {
+         "type": "number",
+         "minimum": 0
+        }
+       },
+       "required": [
+        "sub_cpmk",
+        "jenis",
+        "bobot"
+       ]
+      },
+      "minItems": 0
+     },
+     "topik": {
+      "type": "string",
+      "minLength": 1
+     },
+     "indikator": {
+      "type": "array",
+      "items": {
+       "type": "string",
+       "minLength": 1
+      },
+      "minItems": 1
+     },
+     "bahan_kajian": {
+      "type": "array",
+      "items": {
+       "type": "string",
+       "minLength": 1
+      },
+      "minItems": 1
+     },
+     "metode": {
+      "type": "array",
+      "items": {
+       "type": "string",
+       "minLength": 1
+      },
+      "minItems": 1
+     },
+     "referensi": {
+      "type": "array",
+      "items": {
+       "type": "string",
+       "minLength": 1
+      },
+      "minItems": 1
+     },
+     "waktu_menit": {
+      "type": "object",
+      "properties": {
+       "tatap_muka": {
+        "type": "integer",
+        "minimum": 0
+       },
+       "terstruktur": {
+        "type": "integer",
+        "minimum": 0
+       },
+       "mandiri": {
+        "type": "integer",
+        "minimum": 0
+       },
+       "praktik": {
+        "type": "integer",
+        "minimum": 0
+       }
+      },
+      "required": [
+       "tatap_muka",
+       "terstruktur",
+       "mandiri",
+       "praktik"
+      ]
+     }
+    },
+    "required": [
+     "minggu",
+     "jenis",
+     "sub_cpmk",
+     "cpmk",
+     "cpl",
+     "asesmen"
+    ],
+    "if": {
+     "properties": {
+      "jenis": {
+       "const": "kuliah"
+      }
+     }
+    },
+    "then": {
+     "required": [
+      "topik",
+      "indikator",
+      "bahan_kajian",
+      "metode",
+      "referensi",
+      "waktu_menit"
+     ],
+     "properties": {
+      "sub_cpmk": {
+       "minItems": 1
+      }
+     }
+    }
+   },
+   "minItems": 1
+  }
+ },
+ "required": [
+  "kode_mk",
+  "nama_mk",
+  "sks",
+  "status",
+  "pertemuan"
+ ]
+}
